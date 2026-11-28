@@ -146,7 +146,9 @@ dv_has_:
 
 ## #has_/text_of_/abstract 
 
-> A **Ponzi Scheme** (Italian: [ˈpontsi]) is a form of fraud that lures investors and pays profits to earlier investors with funds from more recent investors. 
+> A **Ponzi Scheme** (Italian: [ˈpontsi]) is a form of fraud that lures investors and 
+> pays **profits to earlier investors with funds from more recent investors**. 
+> 
 > Named after Italian con artist Charles Ponzi, this type of scheme misleads investors by 
 > - either falsely suggesting that profits are derived from legitimate business activities (whereas the business activities are non-existent), 
 > - or by exaggerating the extent and profitability of the legitimate business activities, using new investments to fabricate or supplement these profits. 

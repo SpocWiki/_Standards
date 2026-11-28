@@ -95,6 +95,7 @@ dv_has_:
 # [[Riemann_Sphere]] 
 
 #is_/same_as :: [[../../WikiData/WD~Riemann_sphere,825857|WD~Riemann_sphere,825857]] 
+#is_a :: [[Riemann_Surface]] 
 
 ## #has_/text_of_/abstract 
 
@@ -142,76 +143,53 @@ stereographic projection from the north pole N onto the equatorial plane maps it
 
 Angles, point on the sphere and $z$ <a id="coordinates"></a>:
 
-| Angle | Min | Max | Point on the sphere | $z$ |
-| --- | --- | --- | --- | --- |
-| polar angle $θ$ from N | $0$ | $π$ | $(\sin θ \cos φ,\ \sin θ \sin φ,\ \cos θ)$ | $\cot(θ/2)\, e^{iφ}$ |
-| latitude $δ = π/2 - θ$ | $-π/2$ | $π/2$ | $(\cos δ \cos φ,\ \cos δ \sin φ,\ \sin δ)$ | $\tan(π/4 + δ/2)\, e^{iφ}$ |
-| Mercator $ψ = \operatorname{gd}^{-1}(δ)$ | $-∞$ | $∞$ | $(\operatorname{sech} ψ \cos φ,\ \operatorname{sech} ψ \sin φ,\ \tanh ψ)$ | $e^{ψ + iφ}$ |
+| Angle      | Angle                           | Min    | Max   | Point on the sphere                                                       | $z$                        |
+| ---------- | ------------------------------- | ------ | ----- | ------------------------------------------------------------------------- | -------------------------- |
+| polar  θ   | $θ$ from N                      | $0$    | $π$   | $(\sin θ \cos φ,\ \sin θ \sin φ,\ \cos θ)$                                | $\cot(θ/2)\, e^{iφ}$       |
+| latitude δ | $δ = π/2 - θ$                   | $-π/2$ | $π/2$ | $(\cos δ \cos φ,\ \cos δ \sin φ,\ \sin δ)$                                | $\tan(π/4 + δ/2)\, e^{iφ}$ |
+| Mercator ψ | $ψ = \operatorname{gd}^{-1}(δ)$ | $-∞$   | $∞$   | $(\operatorname{sech} ψ \cos φ,\ \operatorname{sech} ψ \sin φ,\ \tanh ψ)$ | $e^{ψ + iφ}$               |
 
-Latitude and Mercator coordinate are related by the inverse Gudermannian function: 
-
-$$\sin δ = \tanh ψ, \quad \cos δ = \operatorname{sech} ψ, \quad ψ = \operatorname{artanh}(\sin δ) = \ln \tan(π/4 + δ/2)$$
-
+Latitude and Mercator coordinate are related by the **inverse Gudermannian function**: 
+$$\LARGE
+\sin δ = \tanh ψ, \quad \cos δ = \operatorname{sech} ψ, \quad ψ = \operatorname{artanh}(\sin δ) = \ln \tan(π/4 + δ/2)
+$$
 From $z$ back to the sphere: 
-
-$$(x, y, h) = \frac{(2\,ℜ z,\ 2\,ℑ z,\ ∣z∣^2 - 1)}{∣z∣^2 + 1}, \qquad ψ = \ln ∣z∣, \qquad φ = \arg z$$
-
-So $\ln z = ψ + iφ$: 
+$$\LARGE
+(x, y, h) = \frac{(2\,ℜ z,\ 2\,ℑ z,\ ∣z∣^2 - 1)}{∣z∣^2 + 1}, \qquad ψ = \ln ∣z∣, \qquad φ = \arg z
+$$
+So $\LARGE \ln z = ψ + iφ$: 
 stereographic projection is the Mercator map followed by $\exp$. 
 Mercator coordinates are conformal, the spherical metric is the flat one times a factor: 
-
-$$ds^2 = \operatorname{sech}^2 ψ\,(dψ^2 + dφ^2) = \frac{4\,∣dz∣^2}{(1 + ∣z∣^2)^2}$$
+$$\LARGE
+ds^2 = \operatorname{sech}^2 ψ\,(dψ^2 + dφ^2) = \frac{4\,∣dz∣^2}{(1 + ∣z∣^2)^2}
+$$
 
 ### Maps in Mercator coordinates
 
 Maps that fix or swap 0 and ∞ become translations and reflections <a id="mercator-maps"></a>:
 
-| Map of $z$ | Image of $(ψ, φ)$ | Meaning on the sphere |
-| --- | --- | --- |
+| Map of $z$                 | Image of $(ψ, φ)$ | Meaning on the sphere                                       |
+| -------------------------- | ----------------- | ----------------------------------------------------------- |
 | $z ↦ a z,\ a = e^{α + iβ}$ | $(ψ + α,\ φ + β)$ | rotation about the N-S axis by $β$, with scaling by $e^{α}$ |
-| $z ↦ \bar z$ | $(ψ,\ -φ)$ | reflection in the plane of the real meridian |
-| $z ↦ 1/z$ | $(-ψ,\ -φ)$ | half turn about the real axis |
-| $z ↦ 1/\bar z$ | $(-ψ,\ φ)$ | reflection in the equatorial plane |
-| $z ↦ -1/\bar z$ | $(-ψ,\ φ + π)$ | antipodal map |
+| $z ↦ \bar z$               | $(ψ,\ -φ)$        | reflection in the plane of the real meridian                |
+| $z ↦ 1/z$                  | $(-ψ,\ -φ)$       | half turn about the real axis                               |
+| $z ↦ 1/\bar z$             | $(-ψ,\ φ)$        | reflection in the equatorial plane                          |
+| $z ↦ -1/\bar z$            | $(-ψ,\ φ + π)$    | antipodal map                                               |
 
 Limits: 
 the poles 0 and ∞ lie at $ψ = ∓∞$ and are reached only as limits, 
 $φ$ is defined only modulo $2π$ (a cylinder, $\ln z$ is multivalued), 
 and Möbius maps that move the poles, such as $z ↦ (z - 1)/(z + 1)$, stay simpler in $z$. 
 
-## Homogeneous coordinates
 
-A point is a pair $(z_1, z_2) ≠ (0, 0)$ of complex numbers up to a common factor, 
-that is a complex line through the origin of $ℂ^2$ (the projective line $P^1(ℂ)$): 
+*[Figure](Riemann_Sphere.excalidraw.md): unit sphere over the equatorial plane, 
+$z = ½(1 - i)$ (blue) and $w = -1 + i$ (red) with their antipodal images Z and W.* 
 
-$$[z_1 : z_2] = [λ z_1 : λ z_2], \qquad λ ∈ ℂ,\ λ ≠ 0$$
+![[Riemann_Sphere.excalidraw|700]]
 
-For $z_2 ≠ 0$ the point is $[z : 1]$ with $z = z_1 / z_2$; 
-the only point with $z_2 = 0$ is $[1 : 0] = ∞$, so ∞ needs no special case. 
-
-Objects in homogeneous coordinates <a id="homogeneous"></a>:
-
-| Object | Homogeneous form |
-| --- | --- |
-| point $z$, point ∞ | $[z : 1]$, $[1 : 0]$ |
-| Möbius map $z ↦ (a z + b)/(c z + d)$ | matrix $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ with $a d - b c ≠ 0$, up to a factor |
-| composition of Möbius maps | product of their matrices |
-| rotation of the sphere | $\begin{pmatrix} a & b \\ -\bar b & \bar a \end{pmatrix}$ with $∣a∣^2 + ∣b∣^2 = 1$, the group $SU(2)$ |
-| antipode | $[z_1 : z_2] ↦ [-\bar z_2 : \bar z_1]$ |
-| point on the sphere | $(x + i y,\ h) = \dfrac{(2 z_1 \bar z_2,\ ∣z_1∣^2 - ∣z_2∣^2)}{∣z_1∣^2 + ∣z_2∣^2}$ |
-
-The last row is the Hopf map from $ℂ^2$ onto the sphere. 
-The antipode $(-\bar z_2, \bar z_1)$ is orthogonal to $(z_1, z_2)$ under the Hermitian inner product; 
-with $z_2 = 1$ it is $[-1 : \bar z] = [-1/\bar z : 1]$, the same $w = -1/\bar z$ as below. 
-Matrices in $SU(2)$ keep orthogonal vectors orthogonal, so rotations map antipodes to antipodes. 
-
-Normalised to $∣z_1∣^2 + ∣z_2∣^2 = 1$, the pair is the qubit state $z_1 ∣0⟩ + z_2 ∣1⟩$ 
-and the sphere is the Bloch sphere; 
-with the projection used here $[1 : 0]$ lies at N, while physics usually puts $∣0⟩$ at N, 
-which swaps the roles of $z_1$ and $z_2$. 
-
-Mercator coordinates suit maps that fix or swap 0 and ∞, 
-homogeneous coordinates suit every Möbius map, including those that move the poles. 
+For the example: 
+$\sin δ = -1/3$, so $δ ≈ -19.47°$, $φ = -45°$ and $ψ = \ln(1/\sqrt 2) ≈ -0.347$ for Z; 
+W has $δ ≈ 19.47°$, $φ = 135°$ and $ψ ≈ 0.347$. 
 
 ## Antipodal points
 
@@ -225,15 +203,40 @@ $$(θ, φ) ↦ (π - θ,\ φ + π), \qquad (δ, φ) ↦ (-δ,\ φ + π), \qquad 
 Since $\tan(π/4 - δ/2) = 1/\tan(π/4 + δ/2)$, 
 $∣w∣ = 1/∣z∣$ and $\arg w = \arg z + π$, so $w = -1/\bar z$. 
 
-*[Figure](Riemann_Sphere.excalidraw.md): unit sphere over the equatorial plane, 
-$z = ½(1 - i)$ (blue) and $w = -1 + i$ (red) with their antipodal images Z and W.* 
+## Homogeneous coordinates
 
-![[Riemann_Sphere.excalidraw|700]]
+A point is a pair $(z_1, z_2) ≠ (0, 0)$ of complex numbers up to a common factor, 
+that is a complex line through the origin of $ℂ^2$ (the projective line $P^1(ℂ)$): 
+$$\LARGE
+[z_1 : z_2] = [λ z_1 : λ z_2], \qquad λ ∈ ℂ,\ λ ≠ 0
+$$
+For $z_2 ≠ 0$ the point is $[z : 1]$ with $z = z_1 / z_2$; 
+the only point with $z_2 = 0$ is $[1 : 0] = ∞$, so ∞ needs no special case. 
 
-For the example: 
-$\sin δ = -1/3$, so $δ ≈ -19.47°$, $φ = -45°$ and $ψ = \ln(1/\sqrt 2) ≈ -0.347$ for Z; 
-W has $δ ≈ 19.47°$, $φ = 135°$ and $ψ ≈ 0.347$. 
+Objects in homogeneous coordinates <a id="homogeneous"></a>:
 
+| Object                               | Homogeneous form                                                                                      |
+| ------------------------------------ | ----------------------------------------------------------------------------------------------------- |
+| point $z$                            | $[z : 1]$                                                                                             |
+| point ∞                              | $[1 : 0]$                                                                                             |
+| Möbius map $z ↦ (a z + b)/(c z + d)$ | matrix $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ with $a d - b c ≠ 0$, up to a factor            |
+| composition of Möbius maps           | product of their matrices                                                                             |
+| rotation of the sphere               | $\begin{pmatrix} a & b \\ -\bar b & \bar a \end{pmatrix}$ with $∣a∣^2 + ∣b∣^2 = 1$, the group $SU(2)$ |
+| antipode                             | $[z_1 : z_2] ↦ [-\bar z_2 : \bar z_1]$                                                                |
+| point on the sphere                  | $(x + i y,\ h) = \dfrac{(2 z_1 \bar z_2,\ ∣z_1∣^2 - ∣z_2∣^2)}{∣z_1∣^2 + ∣z_2∣^2}$                     |
+
+The last row is the Hopf map from $ℂ^2$ onto the sphere. 
+The antipode $(-\bar z_2, \bar z_1)$ is orthogonal to $(z_1, z_2)$ under the Hermitian inner product; 
+with $z_2 = 1$ it is $[-1 : \bar z] = [-1/\bar z : 1]$, the same $w = -1/\bar z$ as below. 
+Matrices in $SU(2)$ keep orthogonal vectors orthogonal, so rotations map antipodes to antipodes. 
+
+Normalised to $∣z_1∣^2 + ∣z_2∣^2 = 1$, the pair is the qubit state $z_1 ∣0⟩ + z_2 ∣1⟩$ 
+and the sphere is the Bloch sphere; 
+with the projection used here $[1 : 0]$ lies at N, while physics usually puts $∣0⟩$ at N, 
+which swaps the roles of $z_1$ and $z_2$. 
+
+Mercator coordinates suit maps that fix or swap 0 and ∞, 
+homogeneous coordinates suit every Möbius map, including those that move the poles. 
 
 ## Confidential Links & Embeds: 
 
