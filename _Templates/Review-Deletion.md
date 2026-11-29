@@ -1,0 +1,1 @@
+<%* const s = tp.file.selection(); const t = tp.date.now("YYYY_MM_DD_HH_mm"); tR += "==🟥~~" + s %><% tp.file.cursor(s ? 2 : 1) %><%* tR += "~~==^[-🟥MH_" + t + ": " %><% tp.file.cursor(s ? 1 : 2) %>]
