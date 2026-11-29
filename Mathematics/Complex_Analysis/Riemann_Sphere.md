@@ -199,6 +199,8 @@ meet in w = i − 1.
 The [real meridian](Riemann_Sphere.svg#meridian_re_front) runs from [N](Riemann_Sphere.svg#N) through −1 to [S](Riemann_Sphere.svg#S) 
 and [behind the sphere](Riemann_Sphere.svg#meridian_re_back) through 1 back to N; 
 it lies in the mirror plane of $z ↦ \bar z$ in the [Mercator maps](#mercator-maps) table. 
+The [imaginary meridian](Riemann_Sphere.svg#meridian_im_front) runs from N through −i to S 
+and [behind the sphere](Riemann_Sphere.svg#meridian_im_back) through i back to N, in the plane of the imaginary axis. 
 The [equator](Riemann_Sphere.svg#equator_front), with its [hidden half](Riemann_Sphere.svg#equator_back), is the unit circle of the plane. 
 The [ray from N through z](Riemann_Sphere.svg#ray_NZ) meets the sphere in Z, 
 the [ray from N to w](Riemann_Sphere.svg#ray_NW) meets it in W, 
