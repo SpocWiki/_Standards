@@ -34,5 +34,14 @@ image: http://commons.wikimedia.org/wiki/Special:FilePath/Survivorship-bias.svg
 >
 > [Wikipedia](https://en.wikipedia.org/wiki/Survivorship%20bias)  
 
-Any Publication of successful People confirms the Survivorship bias. 
+
+## #has_/examples 
+
+- Any Publication from or about successful People confirms the Survivorship bias. 
+- Excluding childhood mortality 
+  by considering only people who reached middle age. 
+	- see [[/_Standards/WikiData/WD~life_expectancy,188419]] 
+	- see [[life table]]  [[Survivorship_Table]] 
+	- 
+
 
