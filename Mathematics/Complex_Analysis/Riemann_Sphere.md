@@ -182,19 +182,40 @@ $φ$ is defined only modulo $2π$ (a cylinder, $\ln z$ is multivalued),
 and Möbius maps that move the poles, such as $z ↦ (z - 1)/(z + 1)$, stay simpler in $z$. 
 
 
-*[Figure](Riemann_Sphere.excalidraw.md): unit sphere over the equatorial plane, 
-$z = ½(1 - i)$ (blue) and $w = -1 + i$ (red) with their antipodal images Z and W.* 
+*[Figure](Riemann_Sphere.svg): unit [sphere](Riemann_Sphere.svg#sphere) 
+over the equatorial [plane](Riemann_Sphere.svg#plane) (a square of side 3), 
+[z](Riemann_Sphere.svg#z) $= ½(1 - i)$ (blue) and [w](Riemann_Sphere.svg#w) $= -1 + i$ (red) 
+with their antipodal images [Z](Riemann_Sphere.svg#Z) and [W](Riemann_Sphere.svg#W). 
+Source: [Riemann_Sphere.excalidraw](Riemann_Sphere.excalidraw).* 
 
-![[Riemann_Sphere.excalidraw|700]]
+![Unit sphere over the complex plane turned by 20°: z and w in the plane, their images Z and W on the sphere, the real meridian in orange](Riemann_Sphere.svg)
+
+The plane is turned by 20° about the [N-S axis](Riemann_Sphere.svg#axis_NS), 
+so the [real axis](Riemann_Sphere.svg#axis_re) and the [imaginary axis](Riemann_Sphere.svg#axis_im) 
+through [0](Riemann_Sphere.svg#origin) show [1](Riemann_Sphere.svg#one), [−1](Riemann_Sphere.svg#minus_1), 
+[i](Riemann_Sphere.svg#i) and [−i](Riemann_Sphere.svg#minus_i) apart from the poles. 
+The [dashed line from i](Riemann_Sphere.svg#line_i_w) and the [dashed line from −1](Riemann_Sphere.svg#line_minus_1_w) 
+meet in w = i − 1. 
+The [real meridian](Riemann_Sphere.svg#meridian_re_front) runs from [N](Riemann_Sphere.svg#N) through −1 to [S](Riemann_Sphere.svg#S) 
+and [behind the sphere](Riemann_Sphere.svg#meridian_re_back) through 1 back to N; 
+it lies in the mirror plane of $z ↦ \bar z$ in the [Mercator maps](#mercator-maps) table. 
+The [equator](Riemann_Sphere.svg#equator_front), with its [hidden half](Riemann_Sphere.svg#equator_back), is the unit circle of the plane. 
+The [ray from N through z](Riemann_Sphere.svg#ray_NZ) meets the sphere in Z, 
+the [ray from N to w](Riemann_Sphere.svg#ray_NW) meets it in W, 
+and Z and W are the ends of a [diameter](Riemann_Sphere.svg#diameter_ZW). 
 
 For the example: 
-$\sin δ = -1/3$, so $δ ≈ -19.47°$, $φ = -45°$ and $ψ = \ln(1/\sqrt 2) ≈ -0.347$ for Z; 
+the [longitude](Riemann_Sphere.svg#arc_phi) of Z is $φ = -45°$, along the equator from 1 to the point [E](Riemann_Sphere.svg#E) 
+at the end of the [radius](Riemann_Sphere.svg#radius_OE) below Z; 
+its [latitude](Riemann_Sphere.svg#arc_delta) has $\sin δ = -1/3$, so $δ ≈ -19.47°$, 
+its polar angle $θ ≈ 109.47°$ runs along the [meridian from N](Riemann_Sphere.svg#meridian_NE), 
+and $ψ = \ln(1/\sqrt 2) ≈ -0.347$. 
 W has $δ ≈ 19.47°$, $φ = 135°$ and $ψ ≈ 0.347$. 
 
 ## Antipodal points
 
 Under stereographic projection from the north pole N onto the equatorial plane, 
-the antipode of z is w = −1/z̄: 
+the antipode of [z](Riemann_Sphere.svg#z) is [w](Riemann_Sphere.svg#w) = −1/z̄: 
 the opposite ray through 0, at the reciprocal distance 1/|z|. 
 In each of the angles of the [coordinates table](#coordinates): 
 

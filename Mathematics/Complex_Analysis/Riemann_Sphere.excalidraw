@@ -1,69 +1,10 @@
----
-excalidraw-plugin: parsed
-tags:
-- excalidraw
----
-
-==⚠  Switch to EXCALIDRAW VIEW in the MORE OPTIONS menu of this document. ⚠== You can decompress Drawing data with the command palette: 'Decompress current Excalidraw file'. For more info check in plugin settings under 'Saving'
-
-
-# Excalidraw Data
-
-## Text Elements
-Riemann sphere: antipodes z and w = −1/z̄ ^txtTitl1
-
-N ↔ ∞ ^txtN0001
-
-S ↔ 0 ^txtS0001
-
-0 ^txtO0001
-
-1 ^txtOne01
-
-−1 ^txtMOne1
-
-i ^txtI0001
-
-−i ^txtMI001
-
-z ^txtZp001
-
-Z ^txtZs001
-
-w = i − 1 ^txtWp001
-
-W ^txtWs001
-
-Re ^txtRe001
-
-Im ^txtIm001
-
-z = (1 − i)/2   (blue, inside the unit circle)
-w = −1/z̄ = −1 + i   (red, outside the unit circle)
-
-Z, W: their images under stereographic projection from N,
-antipodal on the sphere (W = −Z), 
-joined by a diameter through the centre ^xS8xXWpF
-
-φ = −45° ^txtPhi01
-
-δ ≈ −19.5° ^txtDel01
-
-θ ≈ 109.5° ^txtThe01
-
-Angles of Z (green): longitude φ = −45°, latitude δ = arcsin(−1/3) ≈ −19.47°,
-polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347 ^txtAng01
-
-%%
-## Drawing
-```json
 {
   "type": "excalidraw",
   "version": 2,
   "source": "https://github.com/zsviczian/obsidian-excalidraw-plugin/releases/tag/2.29.4",
   "elements": [
     {
-      "id": "plane001",
+      "id": "plane",
       "type": "line",
       "x": 679.3017432380719,
       "y": 265.4201597682844,
@@ -121,7 +62,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       ]
     },
     {
-      "id": "sphOutl1",
+      "id": "sphere",
       "type": "ellipse",
       "x": 300,
       "y": 200,
@@ -151,7 +92,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "eqBack01",
+      "id": "equator_back",
       "type": "line",
       "x": 700,
       "y": 400,
@@ -241,7 +182,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "polygon": false
     },
     {
-      "id": "eqFront1",
+      "id": "equator_front",
       "type": "line",
       "x": 700,
       "y": 400,
@@ -331,7 +272,379 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "polygon": false
     },
     {
-      "id": "axisRe01",
+      "id": "meridian_re_back",
+      "type": "line",
+      "x": 361.3723666059815,
+      "y": 544.1609491491147,
+      "width": 326.39144342403176,
+      "height": 333.0326744716018,
+      "angle": 0,
+      "strokeColor": "#f08c00",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "opacity": 70,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1202,
+      "version": 1,
+      "versionNonce": 818885001,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1795985122910,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          11.587466349916212,
+          10.086857567006064
+        ],
+        [
+          24.14178507998821,
+          18.999796187530364
+        ],
+        [
+          37.56741024417522,
+          26.670983016891114
+        ],
+        [
+          51.76216472836364,
+          33.04203569132767
+        ],
+        [
+          66.61801787990191,
+          38.06446665304088
+        ],
+        [
+          82.02190768609711,
+          41.70005216978507
+        ],
+        [
+          97.85660124440125,
+          43.92112324055165
+        ],
+        [
+          114.00158697558629,
+          44.71077617337244
+        ],
+        [
+          130.33399178962912,
+          44.063001232623265
+        ],
+        [
+          146.72951622411892,
+          41.98272837674051
+        ],
+        [
+          163.0633804382211,
+          38.48578973826045
+        ],
+        [
+          179.21127386260935,
+          33.5987991317312
+        ],
+        [
+          195.05030127795953,
+          27.358949506514136
+        ],
+        [
+          210.45991812177465,
+          19.813729885981274
+        ],
+        [
+          225.32284790529206,
+          11.020563947373148
+        ],
+        [
+          239.52597475837695,
+          1.0463729929412011
+        ],
+        [
+          252.9612043095948,
+          -10.032933361570144
+        ],
+        [
+          265.52628634964765,
+          -22.133034904935016
+        ],
+        [
+          277.12559301720637,
+          -35.16184255816722
+        ],
+        [
+          287.6708465846782,
+          -49.02019922801645
+        ],
+        [
+          297.0817913050165,
+          -63.602634452320785
+        ],
+        [
+          305.28680420641547,
+          -78.79816709390798
+        ],
+        [
+          312.2234401863735,
+          -94.4911499740623
+        ],
+        [
+          317.83890725662775,
+          -110.56215001738337
+        ],
+        [
+          322.0904683220617,
+          -126.88885720960661
+        ],
+        [
+          324.9457664358048,
+          -143.3470154506639
+        ],
+        [
+          326.38307105513525,
+          -159.81136821863282
+        ],
+        [
+          326.39144342403176,
+          -176.15661184750132
+        ],
+        [
+          324.9708198237115,
+          -192.25834916372577
+        ],
+        [
+          322.132012057569,
+          -207.99403622383483
+        ],
+        [
+          317.8966251668236,
+          -223.24391494783345
+        ],
+        [
+          312.2968930031103,
+          -237.89192455050352
+        ],
+        [
+          305.37543290940596,
+          -251.82658483405874
+        ],
+        [
+          297.1849213763152,
+          -264.9418446197632
+        ],
+        [
+          287.78769314217095,
+          -277.1378888614375
+        ],
+        [
+          277.2552667880369,
+          -288.32189829822937
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a3X",
+      "created": null,
+      "hasTextLink": false,
+      "polygon": false
+    },
+    {
+      "id": "meridian_re_front",
+      "type": "line",
+      "x": 638.6276333940185,
+      "y": 255.83905085088537,
+      "width": 326.39144342403176,
+      "height": 333.0326744716018,
+      "angle": 0,
+      "strokeColor": "#f08c00",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1201,
+      "version": 1,
+      "versionNonce": 605842214,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1795985122910,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -11.587466349916212,
+          -10.08685756700612
+        ],
+        [
+          -24.141785079988267,
+          -18.99979618753042
+        ],
+        [
+          -37.56741024417522,
+          -26.67098301689117
+        ],
+        [
+          -51.7621647283637,
+          -33.042035691327754
+        ],
+        [
+          -66.61801787990191,
+          -38.06446665304088
+        ],
+        [
+          -82.02190768609705,
+          -41.70005216978518
+        ],
+        [
+          -97.85660124440119,
+          -43.92112324055168
+        ],
+        [
+          -114.00158697558629,
+          -44.71077617337252
+        ],
+        [
+          -130.333991789629,
+          -44.06300123262338
+        ],
+        [
+          -146.7295162241188,
+          -41.982728376740596
+        ],
+        [
+          -163.06338043822097,
+          -38.485789738260536
+        ],
+        [
+          -179.21127386260923,
+          -33.59879913173131
+        ],
+        [
+          -195.05030127795948,
+          -27.35894950651422
+        ],
+        [
+          -210.45991812177454,
+          -19.81372988598136
+        ],
+        [
+          -225.322847905292,
+          -11.020563947373205
+        ],
+        [
+          -239.5259747583769,
+          -1.046372992941258
+        ],
+        [
+          -252.96120430959485,
+          10.032933361570088
+        ],
+        [
+          -265.52628634964753,
+          22.133034904934846
+        ],
+        [
+          -277.1255930172063,
+          35.161842558166995
+        ],
+        [
+          -287.6708465846781,
+          49.02019922801628
+        ],
+        [
+          -297.0817913050164,
+          63.60263445232067
+        ],
+        [
+          -305.28680420641547,
+          78.79816709390792
+        ],
+        [
+          -312.2234401863735,
+          94.49114997406213
+        ],
+        [
+          -317.83890725662775,
+          110.56215001738326
+        ],
+        [
+          -322.0904683220617,
+          126.88885720960656
+        ],
+        [
+          -324.9457664358048,
+          143.34701545066372
+        ],
+        [
+          -326.38307105513525,
+          159.81136821863265
+        ],
+        [
+          -326.39144342403176,
+          176.1566118475011
+        ],
+        [
+          -324.9708198237115,
+          192.25834916372554
+        ],
+        [
+          -322.132012057569,
+          207.9940362238347
+        ],
+        [
+          -317.8966251668236,
+          223.24391494783333
+        ],
+        [
+          -312.2968930031104,
+          237.89192455050346
+        ],
+        [
+          -305.37543290940596,
+          251.82658483405862
+        ],
+        [
+          -297.1849213763152,
+          264.9418446197631
+        ],
+        [
+          -287.78769314217107,
+          277.1378888614374
+        ],
+        [
+          -277.25526678803703,
+          288.3218982982293
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "index": "a3V",
+      "created": null,
+      "hasTextLink": false,
+      "polygon": false
+    },
+    {
+      "id": "axis_re",
       "type": "arrow",
       "x": 171.10758272493206,
       "y": 441.8974675573944,
@@ -377,7 +690,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "axisIm01",
+      "id": "axis_im",
       "type": "arrow",
       "x": 619.707050163984,
       "y": 515.1123460462737,
@@ -423,7 +736,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "gridIW01",
+      "id": "line_i_w",
       "type": "line",
       "x": 431.59597133486625,
       "y": 334.2215165449864,
@@ -469,7 +782,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "gridMW01",
+      "id": "line_minus_1_w",
       "type": "line",
       "x": 312.0614758428183,
       "y": 423.9414100327968,
@@ -515,7 +828,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "axisNS01",
+      "id": "axis_NS",
       "type": "line",
       "x": 500,
       "y": 212.66,
@@ -561,7 +874,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "polygon": false
     },
     {
-      "id": "rayNZ001",
+      "id": "ray_NZ",
       "type": "line",
       "x": 500,
       "y": 212.65006004804806,
@@ -607,7 +920,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "polygon": false
     },
     {
-      "id": "rayNW001",
+      "id": "ray_NW",
       "type": "line",
       "x": 500,
       "y": 212.65006004804806,
@@ -653,7 +966,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "polygon": false
     },
     {
-      "id": "diamZW01",
+      "id": "diameter_ZW",
       "type": "line",
       "x": 329.10496478512306,
       "y": 309.65863773453816,
@@ -699,7 +1012,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "polygon": false
     },
     {
-      "id": "dotN0001",
+      "id": "N",
       "type": "ellipse",
       "x": 495,
       "y": 207.66,
@@ -729,7 +1042,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "dotS0001",
+      "id": "S",
       "type": "ellipse",
       "x": 495,
       "y": 582.34,
@@ -759,7 +1072,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "dotO0001",
+      "id": "origin",
       "type": "ellipse",
       "x": 496,
       "y": 396,
@@ -789,7 +1102,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "dotOne01",
+      "id": "one",
       "type": "ellipse",
       "x": 682.9385241571817,
       "y": 371.0585899672032,
@@ -819,7 +1132,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "dotMOne1",
+      "id": "minus_1",
       "type": "ellipse",
       "x": 307.0614758428183,
       "y": 418.9414100327968,
@@ -849,7 +1162,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "dotI0001",
+      "id": "i",
       "type": "ellipse",
       "x": 426.59597133486625,
       "y": 329.2215165449864,
@@ -879,7 +1192,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "dotMI001",
+      "id": "minus_i",
       "type": "ellipse",
       "x": 563.4040286651338,
       "y": 460.7784834550136,
@@ -909,7 +1222,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "dotZp001",
+      "id": "z",
       "type": "ellipse",
       "x": 623.1712764111577,
       "y": 415.9185367111084,
@@ -939,7 +1252,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "dotZs001",
+      "id": "Z",
       "type": "ellipse",
       "x": 665.895035214877,
       "y": 485.34136226546184,
@@ -969,7 +1282,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "dotWp001",
+      "id": "w",
       "type": "ellipse",
       "x": 238.65744717768456,
       "y": 353.1629265777832,
@@ -999,7 +1312,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "dotWs001",
+      "id": "W",
       "type": "ellipse",
       "x": 324.10496478512306,
       "y": 304.65863773453816,
@@ -1029,7 +1342,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "txtTitl1",
+      "id": "title",
       "type": "text",
       "x": 150,
       "y": 130,
@@ -1071,7 +1384,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtN0001",
+      "id": "N_label",
       "type": "text",
       "x": 512,
       "y": 180,
@@ -1113,7 +1426,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtS0001",
+      "id": "S_label",
       "type": "text",
       "x": 512,
       "y": 592,
@@ -1155,7 +1468,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtO0001",
+      "id": "origin_label",
       "type": "text",
       "x": 506,
       "y": 403,
@@ -1197,7 +1510,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtOne01",
+      "id": "one_label",
       "type": "text",
       "x": 693.9385241571817,
       "y": 350.0585899672032,
@@ -1239,7 +1552,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtMOne1",
+      "id": "minus_1_label",
       "type": "text",
       "x": 278.0614758428183,
       "y": 426.9414100327968,
@@ -1281,7 +1594,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtI0001",
+      "id": "i_label",
       "type": "text",
       "x": 439.59597133486625,
       "y": 308.2215165449864,
@@ -1323,7 +1636,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtMI001",
+      "id": "minus_i_label",
       "type": "text",
       "x": 576.4040286651338,
       "y": 467.7784834550136,
@@ -1365,7 +1678,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtZp001",
+      "id": "z_label",
       "type": "text",
       "x": 610.1712764111577,
       "y": 422.9185367111084,
@@ -1407,7 +1720,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtZs001",
+      "id": "Z_label",
       "type": "text",
       "x": 680.565035214877,
       "y": 481.2313622654618,
@@ -1449,7 +1762,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtWp001",
+      "id": "w_label",
       "type": "text",
       "x": 141.537436801708,
       "y": 332.1629265777832,
@@ -1491,7 +1804,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtWs001",
+      "id": "W_label",
       "type": "text",
       "x": 308.43496478512304,
       "y": 280.7686377345382,
@@ -1533,7 +1846,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtRe001",
+      "id": "axis_re_label",
       "type": "text",
       "x": 834.8924172750679,
       "y": 348.1025324426056,
@@ -1575,7 +1888,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtIm001",
+      "id": "axis_im_label",
       "type": "text",
       "x": 388.29294983601596,
       "y": 271.38765395372627,
@@ -1617,7 +1930,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "xS8xXWpF",
+      "id": "legend",
       "type": "text",
       "x": 150,
       "y": 640,
@@ -1659,7 +1972,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "link": null
     },
     {
-      "id": "radOE001",
+      "id": "radius_OE",
       "type": "line",
       "x": 500,
       "y": 400,
@@ -1705,7 +2018,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "polygon": false
     },
     {
-      "id": "merNE001",
+      "id": "meridian_NE",
       "type": "line",
       "x": 500,
       "y": 212.65006004804806,
@@ -1773,7 +2086,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "polygon": false
     },
     {
-      "id": "arcPhi01",
+      "id": "arc_phi",
       "type": "line",
       "x": 687.9385241571817,
       "y": 376.0585899672032,
@@ -1829,7 +2142,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "polygon": false
     },
     {
-      "id": "arcDel01",
+      "id": "arc_delta",
       "type": "line",
       "x": 681.26155740733,
       "y": 429.583278321849,
@@ -1889,7 +2202,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "polygon": false
     },
     {
-      "id": "dotE0001",
+      "id": "E",
       "type": "ellipse",
       "x": 677.26155740733,
       "y": 425.583278321849,
@@ -1919,7 +2232,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "hasTextLink": false
     },
     {
-      "id": "txtPhi01",
+      "id": "arc_phi_label",
       "type": "text",
       "x": 725.7564698455539,
       "y": 403.1553724366851,
@@ -1961,7 +2274,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtDel01",
+      "id": "arc_delta_label",
       "type": "text",
       "x": 689.2664448894774,
       "y": 450.3725967497353,
@@ -2003,7 +2316,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtThe01",
+      "id": "meridian_NE_label",
       "type": "text",
       "x": 640.1712764111577,
       "y": 275.9185367111084,
@@ -2045,7 +2358,7 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "baseFontSize": null
     },
     {
-      "id": "txtAng01",
+      "id": "angles_legend",
       "type": "text",
       "x": 150,
       "y": 790,
@@ -2153,5 +2466,3 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
   },
   "files": {}
 }
-```
-%%
