@@ -30,7 +30,7 @@ z ^txtZp001
 
 Z ^txtZs001
 
-w ^txtWp001
+w = i − 1 ^txtWp001
 
 W ^txtWs001
 
@@ -419,6 +419,98 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "endArrowhead": "arrow",
       "elbowed": false,
       "index": "a5",
+      "created": null,
+      "hasTextLink": false
+    },
+    {
+      "id": "gridIW01",
+      "type": "line",
+      "x": 431.59597133486625,
+      "y": 334.2215165449864,
+      "width": 187.9385241571817,
+      "height": 23.941410032796796,
+      "angle": 0,
+      "strokeColor": "#e03131",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1101,
+      "version": 1,
+      "versionNonce": 346677452,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1795984721181,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -187.9385241571817,
+          23.941410032796796
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "elbowed": false,
+      "index": "a5V",
+      "created": null,
+      "hasTextLink": false
+    },
+    {
+      "id": "gridMW01",
+      "type": "line",
+      "x": 312.0614758428183,
+      "y": 423.9414100327968,
+      "width": 68.40402866513375,
+      "height": 65.7784834550136,
+      "angle": 0,
+      "strokeColor": "#e03131",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1102,
+      "version": 1,
+      "versionNonce": 1356324918,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1795984721181,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -68.40402866513375,
+          -65.7784834550136
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "elbowed": false,
+      "index": "a5X",
       "created": null,
       "hasTextLink": false
     },
@@ -1359,9 +1451,9 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
     {
       "id": "txtWp001",
       "type": "text",
-      "x": 223.65744717768456,
+      "x": 141.537436801708,
       "y": 332.1629265777832,
-      "width": 16.879989624023438,
+      "width": 99,
       "height": 25,
       "angle": 0,
       "strokeColor": "#e03131",
@@ -1375,16 +1467,16 @@ polar angle θ = 90° − δ ≈ 109.47°, Mercator ψ = ln(1/√2) ≈ −0.347
       "frameId": null,
       "roundness": null,
       "seed": 1111,
-      "version": 3,
-      "versionNonce": 713366279,
+      "version": 4,
+      "versionNonce": 1883059048,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1795984496610,
+      "updated": 1795984721181,
       "link": null,
       "locked": false,
-      "text": "w",
-      "rawText": "w",
-      "originalText": "w",
+      "text": "w = i − 1",
+      "rawText": "w = i − 1",
+      "originalText": "w = i − 1",
       "fontSize": 20,
       "fontFamily": 6,
       "textAlign": "left",
