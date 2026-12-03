@@ -23,7 +23,7 @@ official_name: Schwarzwälder Apparate-Bau-Anstalt August Schwer Söhne GmbH
 
 # [[SABA(electronics_manufacturer)]] 
 
-#is_/same_as :: [[WD~SABA_(electronics_manufacturer),188115]]
+#is_/same_as :: [[WD~SABA_(electronics_manufacturer),188115]] 
 
 ## #has_/text_of_/abstract 
 
