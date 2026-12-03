@@ -155,8 +155,23 @@ correlations:
 
 #is_/similar_to :: [[./Personality~HEXACO|Personality~HEXACO]] 
 
-Cross-cultural linguistic Analysis **adds the Honesty-Humility** Dimension [[Personality~Big5(OCEAN)/Big6~HEXACO-Honesty_Humility|Big6~HEXACO-Honesty_Humility]]
-to the Big5 which were derived from English and related languages. 
+Cross-cultural linguistic Analysis **adds the Honesty-Humility** Dimension 
+[[Personality~Big5(OCEAN)/Big6~HEXACO-Honesty_Humility|Big6~HEXACO-Honesty_Humility]] to the Big5. 
+Both are derived from Linguistics in English and related languages. 
+
+## Autism and ADHD 
+
+Sensory hyper-reactivity is a diagnostic criterion for autism in DSM-5 
+and is common in ADHD too, so there is real overlap at the level of sensory experience.
+
+Clinical research uses separate dimensional frameworks alongside personality:  
+Much of what defines autism and ADHD sits in **exactly those excluded areas**: 
+- executive function, 
+- attention regulation, 
+- sensory processing, 
+- social cognition.
+
+## Correlation between OCEAN and HEXACO 
 
 | Attribute\                     | Honesty–<br>Humility    | Emotionality               | Extraversion            | Agreeableness              | Conscientious        | Openness                |
 | ------------------------------ | ----------------------- | -------------------------- | ----------------------- | -------------------------- | -------------------- | ----------------------- |
@@ -172,8 +187,10 @@ to the Big5 which were derived from English and related languages.
 | Political                      |                         | Conservative               |                         |                            | Conservative         | Progressive             |
 |                                |                         |                            |                         |                            |                      |                         |
 
+
 Conscientiousness and Honesty–Humility show the strongest **general benefits**.  
-All other dimensions exhibit advantages and disadvantages **depending on context** and extremity. 
+All other dimensions exhibit both advantages and disadvantages, 
+**depending on context** and extremity. 
 
 ```dataviewjs
 dv.view("_orga/JS/HeatMapTableMd", {keyed2D:dv.current().correlations, colors:["#FF0000","#FFFFFF","#00FF00"], scale:100, digits:0, rowHead:"Trait", colHead:"HEXACO%:", min:-100, max:100});
