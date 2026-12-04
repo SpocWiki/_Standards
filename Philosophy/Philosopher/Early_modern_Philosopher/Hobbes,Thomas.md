@@ -267,6 +267,8 @@ dv_has_:
 
 #is_a :: [[../../../../../../_Standards/Philosophy/Philosopher|Philosopher]] 
 
+#is_/different_from :: [[../Middle_Ages_Philosopher/More,Thomas|More,Thomas]] 
+
 #has_/created :: Opportunism, Individualism  
 #has_/created_/quote :: Krieg Aller gegen Alle 
 #has_/created_/quote :: Homo Homini Lupus est  
