@@ -428,7 +428,9 @@ dv_has_:
 
 ## #has_/text_of_/abstract 
 
-> A **Journalist** is a person who gathers information in the form of text, audio or pictures, processes it into a newsworthy form and disseminates it to the public. This is called journalism.
+> A **Journalist** is a person who gathers information in the form of text, audio or pictures, 
+> processes it into a newsworthy form and disseminates it to the public. 
+> This is called journalism.
 >
 > [Wikipedia](https://en.wikipedia.org/wiki/Journalist) 
 

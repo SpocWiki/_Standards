@@ -75,6 +75,10 @@ dv_has_:
 
 #is_/same_as :: [[/_Standards/WikiData/WD~Kessler_Syndrome,693564|WD~Kessler_Syndrome,693564]] 
 
+#has_/examples_/time :: 2021-11-15_05:00
+#has_/examples_/description :: Russia destroys own Satellite and creates debris endangering the [[../../Earth/Satellite/ISS(International_Space_Station)|International Space Station]], 3 Months before the [[2022_Russian_invasion_of_Ukraine]]. [[Maurer,Matthias]] was directly affected. 
+[[Kosmos_2553]] 
+
 ## #has_/text_of_/abstract 
 
 > The Kessler syndrome, also known as the Kessler effect, collisional cascading, or ablation cascade, 

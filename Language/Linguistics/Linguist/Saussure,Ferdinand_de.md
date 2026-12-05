@@ -255,9 +255,12 @@ dv_has_:
 
 #is_/same_as :: [[../../../WikiData/WD~Ferdinand_de_Saussure,13230|WD~Ferdinand_de_Saussure,13230]] 
 
+#has_/created :: [[../../../Society/Social_Science/Structuralism|Structuralism]] 
+#has_/created :: [[../../Linguistics|Linguistics]]  
+
 ## #has_/text_of_/abstract 
 
-> Ferdinand Mongin de Saussure (; French: [fɛʁdinɑ̃ də sosyʁ]; 26 November 1857 – 22 February 1913) 
+> Ferdinand Mongin de Saussure (French: [fɛʁdinɑ̃ də sosyʁ]; 26 November 1857 – 22 February 1913) 
 > was a Swiss linguist, semiotician and philosopher. 
 > His ideas laid a foundation for many significant developments 
 > in both linguistics and semiotics in the 20th century. 

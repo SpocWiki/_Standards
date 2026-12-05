@@ -463,6 +463,9 @@ dv_has_:
 # [[Buddha]] 
 
 #is_/same_as :: [[/_Standards/WikiData/WD~The_Buddha,9441|WD~The_Buddha,9441]] 
+#has_/contemporary :: [[../../../../../Philosopher/Ancient_Philosopher/Confucius|Confucius]] 
+#has_/contemporary :: [[../../../../../Philosopher/Ancient_Philosopher/Socrates|Socrates]] 
+#has_/contemporary :: [[Laozi]] 
 
 ## #has_/text_of_/abstract 
 
@@ -471,7 +474,8 @@ dv_has_:
 > during the 6th or 5th century BCE and founded Buddhism. 
 > 
 > According to Buddhist legends, he was born in Lumbini, in what is now Nepal, 
-> to royal parents of the Shakya clan, but renounced his home life to live as a wandering ascetic. 
+> to royal parents of the Shakya clan, 
+> but renounced his home life to live as a wandering ascetic. 
 > 
 > After leading a life of mendicancy, asceticism, and meditation, 
 > he attained nirvana at Bodh Gaya in what is now India. 
@@ -482,11 +486,41 @@ dv_has_:
 > Buddhist tradition holds he died in Kushinagar 
 > and reached parinirvana ("final release from conditioned existence").
 >
-> According to Buddhist tradition, the Buddha taught a Middle Way between sensual indulgence and severe asceticism, leading to freedom from ignorance, craving, rebirth, and suffering. His core teachings are summarised in the Four Noble Truths and the Noble Eightfold Path, a training of the mind that includes ethical training and kindness toward others, and meditative practices such as sense restraint, mindfulness, dhyana (meditation proper). Another key element of his teachings are the concepts of the five skandhas and dependent origination, describing how all dharmas (both mental states and concrete 'things') come into being, and cease to be, depending on other dharmas, lacking an existence on their own (svabhava).
+> According to Buddhist tradition, the Buddha 
+> taught a Middle Way between sensual indulgence and severe asceticism, 
+> leading to freedom from ignorance, craving, rebirth, and suffering. 
+> 
+> His core teachings are summarised in the Four Noble Truths and the Noble Eightfold Path, 
+> a training of the mind that includes 
+> - ethical training and kindness toward others, 
+> - and meditative practices such as sense restraint, mindfulness, dhyana (meditation proper). 
+> 
+> Another key element of his teachings are the concepts of 
+> the five skandhas and dependent origination, 
+> describing how all dharmas (both mental states and concrete 'things') come into being, 
+> and cease to be, depending on other dharmas, lacking an existence on their own (svabhava).
 >
-> While in the Nikayas, he frequently refers to himself as the Tathāgata; the earliest attestation of the title Buddha is from the 3rd century BCE, meaning 'Awakened One' or 'Enlightened One'. His teachings were compiled by the Buddhist community into the Vinaya Piṭaka, containing codes for monastic discipline, and the Sūtra Piṭaka, a collection of discourses attributed to him. These were passed down in Middle Indo-Aryan dialects through an oral tradition. Later generations composed additional texts, such as systematic treatises known as Abhidharma, biographies of the Buddha, collections of stories about his past lives known as Jataka tales, and additional discourses, i.e., the Mahāyāna sūtras.
+> While in the Nikayas, he frequently refers to himself as the Tathāgata; 
+> the earliest attestation of the title Buddha is from the 3rd century BCE, 
+> meaning 'Awakened One' or 'Enlightened One'. 
+> 
+> His teachings were compiled by the Buddhist community into 
+> - the Vinaya Piṭaka, containing codes for monastic discipline, and 
+> - the Sūtra Piṭaka, a collection of discourses attributed to him. 
+> 
+> These were passed down in Middle Indo-Aryan dialects through an oral tradition. 
+> Later generations composed additional texts, such as systematic treatises known as 
+> - Abhidharma, biographies of the Buddha, 
+> 	- collections of stories about his past lives known as Jataka tales, 
+> - and additional discourses, i.e., the Mahāyāna sūtras.
 >
-> Buddhism evolved into a variety of traditions and practices, represented by Theravāda, Mahāyāna and Vajrayāna, and spread beyond the Indian subcontinent. While Buddhism declined in India, and mostly disappeared after the 8th century CE due to a lack of popular and economic support, Buddhism has grown more prominent in Southeast and East Asia.
+> Buddhism evolved into a variety of traditions and practices, 
+> represented by Theravāda, Mahāyāna and Vajrayāna, 
+> and spread beyond the Indian subcontinent. 
+> 
+> While Buddhism declined in India, and mostly disappeared after the 8th century CE 
+> due to a lack of popular and economic support, 
+> Buddhism has grown more prominent in Southeast and East Asia.
 >
 > [Wikipedia](https://en.wikipedia.org/wiki/The%20Buddha) 
 

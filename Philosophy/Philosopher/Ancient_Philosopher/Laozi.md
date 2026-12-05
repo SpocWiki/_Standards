@@ -318,6 +318,9 @@ dv_has_:
 
 #has_/created :: [[../../Metaphysic/Religion/Nontheism/Natural_Law_Religion/Taoism|Taoism]] 
 #is_/same_as :: [[../../../WikiData/WD~Laozi,9333|WD~Laozi,9333]] 
+#has_/contemporary :: [[../../../../../Philosopher/Ancient_Philosopher/Confucius|Confucius]] 
+#has_/contemporary :: [[../../../../../Philosopher/Ancient_Philosopher/Socrates|Socrates]] 
+#has_/contemporary :: [[../../Metaphysic/Religion/Nontheism/Natural_Law_Religion/Buddhism/Buddha|Buddha]] 
 
 ## #has_/text_of_/abstract 
 
@@ -329,11 +332,33 @@ dv_has_:
 > was likely intended to portray an archaic anonymity that could converse with Confucianism. 
 > 
 > Modern scholarship generally regards his biographical details as later inventions, 
-> and his opus a collaboration. Traditional accounts addend him as Li Er,  born in the 6th-century BC state of Chu during China's Spring and Autumn period (c. 770 – c. 481 BC). Serving as the royal archivist for the Zhou court at Wangcheng (modern Luoyang), he met and impressed Confucius (c. 551 – c. 479 BC) on one occasion, composing the Tao Te Ching in a single session before retiring into the western wilderness.
+> and his opus a collaboration. 
+> 
+> Traditional accounts addend him as Li Er,  born in the 6th-century BC state of Chu 
+> during China's Spring and Autumn period (c. 770 – c. 481 BC). 
+> 
+> Serving as the royal archivist for the Zhou court at Wangcheng (modern Luoyang), 
+> **he met and impressed Confucius** (c. 551 – c. 479 BC) on one occasion, 
+> composing the Tao Te Ching in a single session before retiring into the western wilderness.
 >
-> A central figure in Chinese culture, Laozi is generally considered the founder of Taoism. He was claimed and revered as the ancestor of the Tang dynasty (618–907) and is similarly honored in modern China as the progenitor of the popular surname Li. In some sects of Taoism, Chinese Buddhism, Confucianism, and Chinese folk religion, it is held that he then became an immortal hermit. Certain Taoist devotees held that the Tao Te Ching was the avatar – embodied as a book – of the god Laojun, one of the Three Pure Ones of the Taoist pantheon, though few philosophers believe this. 
+> A central figure in Chinese culture, Laozi is generally considered the founder of Taoism. 
+> He was claimed and revered as the ancestor of the Tang dynasty (618–907) 
+> and is similarly honored in modern China as the progenitor of the popular surname Li. 
+> 
+> In some sects of Taoism, Chinese Buddhism, Confucianism, and Chinese folk religion, 
+> it is held that he then became an immortal hermit. 
+> Certain Taoist devotees held that 
+> the Tao Te Ching was the avatar – embodied as a book – of the god Laojun, 
+> one of the Three Pure Ones of the Taoist pantheon, though few philosophers believe this. 
 >
-> The Tao Te Ching had a profound influence on Chinese religious movements and on subsequent Chinese philosophers, who annotated, commended, and criticized the texts extensively. In the 20th century, textual criticism by historians led to theories questioning Laozi's timing or even existence, positing that the received text of the Tao Te Ching was not composed until the Warring States period (c. 475 – 221 BC), and was the product of multiple authors.
+> The Tao Te Ching had a profound influence on Chinese religious movements 
+> and on subsequent Chinese philosophers, 
+> who annotated, commended, and criticized the texts extensively. 
+> 
+> In the 20th century, textual criticism by historians 
+> led to theories questioning Laozi's timing or even existence, 
+> positing that the received text of the Tao Te Ching was not composed 
+> until the Warring States period (c. 475 – 221 BC), and was the product of multiple authors.
 >
 > [Wikipedia](https://en.wikipedia.org/wiki/Laozi) 
 

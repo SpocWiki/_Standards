@@ -409,6 +409,9 @@ dv_has_:
 
 #has_/next_/item :: [[Plato]] 
 #is_/same_as :: [[../../../WikiData/WD~Socrates,913|WD~Socrates,913]] 
+#has_/contemporary :: [[../../Metaphysic/Religion/Nontheism/Natural_Law_Religion/Buddhism/Buddha|Buddha]] 
+#has_/contemporary :: [[../../../../../Philosopher/Ancient_Philosopher/Confucius|Confucius]] 
+#has_/contemporary :: [[Laozi]] 
 
 [[Pericles]] stirbt  429 BC und Athen verliert den 2 Peleponnesischen Krieg. 
 In dieser Situation taucht Sokrates auf. 

@@ -543,12 +543,14 @@ dv_has_:
 # [[Confucius]] 
 
 #is_/same_as :: [[../../../WikiData/WD~Confucius,4604|WD~Confucius,4604]] 
-
+#has_/contemporary :: [[../../Metaphysic/Religion/Nontheism/Natural_Law_Religion/Buddhism/Buddha|Buddha]] 
+#has_/contemporary :: [[../../../../../Philosopher/Ancient_Philosopher/Socrates|Socrates]] 
+#has_/contemporary :: [[Laozi]] 
 
 There are no original Texts from Confucius. 
 His lessons were compiled only centuries later, 
 but he was propagating living a 'decent' life, 
-to improve other's lifes and lead by example. 
+to **improve other's lifes and lead by example**. 
 The [[Analects]] 
 
 Later his teachings were made more concrete by the so-called 'Legalists', 
