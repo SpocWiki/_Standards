@@ -1,5 +1,6 @@
 ---
 aliases:
+- Frege
 - Frege,Gottlob
 - Friedrich Ludwig Gottlob Frege
 - Gotlobs Frēge
@@ -203,7 +204,7 @@ dv_has_:
 > and is understood by many to be the father of analytic philosophy, 
 > concentrating on the philosophy of language, logic, and mathematics. 
 > 
-> Though he was largely ignored during his lifetime, [[Peano,Giuseppe]] (1858–1932), 
+> Though he was **largely ignored during his lifetime**, [[Peano,Giuseppe]] (1858–1932), 
 > [[../../../_Standards/Mathematics/Mathematician/Russell,Bertrand|Bertrand Russell]] (1872–1970), and, to some extent, [[../../Philosophy/Philosopher/Modern_Philosopher/Wittgenstein,Ludwig|Ludwig Wittgenstein]] (1889–1951) 
 > introduced his work to later generations of philosophers. 
 > 

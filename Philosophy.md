@@ -558,27 +558,6 @@ Unicode_character: Φ
 > [Wikipedia](https://en.wikipedia.org/wiki/Philosophy) 
 
 
-One of the most fundamental Questions is that of Existence. 
-As [[Descartes]] proved, no Existence can be proven except ones own. ([[cogito_ergo_sum]]). 
-Therefore [[everyone_is_an_island]]. 
-
-This also emphasizes the importance of preserving conscious life:  
-It may well be possible that the whole universe is only a construct of the conscious mind. 
-[[God_dreams_the_universe]] 
-Related, but more specific is the Question "If a tree falls in a forest and no one is around to hear it, does it make a sound?". 
-
-
-## All Contents
-
-
-```folderv
-```
-
-```ccard
-type: folder_brief_live
-``` 
-
-
 ## Confidential Links & Embeds: 
 
 ### #is_/same_as :: [[/_Standards/Philosophy|Philosophy]] 
