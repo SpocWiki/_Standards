@@ -410,7 +410,7 @@ Tag Instances like this:
 #is_/same_as :: [[../../WikiData/WD~Virus,808|WD~Virus,808]]
 
 
-![Scanning electron micrograph of human immunodeficiency virus (HIV)](Virus/HIVSEM.jpg)  ![ ](Virus/Ebola.jpg)  ![ ](Virus/Herpes_simplex.jpg) 
+![Scanning electron micrograph of human immunodeficiency virus (HIV)](Virus/HIVSEM.jpg)  ![ ](Virus/Single-stranded_Negative_RNA_Virus/Ebolavirus/Ebola.jpg)  ![ ](Virus/Herpes_simplex.jpg) 
 
 
 ## #has_/text_of_/abstract 
@@ -570,7 +570,7 @@ specimen_condition ::  Dead Specimen
 Source Collection    [Public Health Image Library](http://phil.cdc.gov/Phil/default.asp)
 
 --------------------------------------------------------
-![](Virus/Ebola.jpg)
+![](Virus/Single-stranded_Negative_RNA_Virus/Ebolavirus/Ebola.jpg)
 scientific_name ::     Ebolavirus
 Comments             Transmission electron micrograph of the ebola virus, hemorrhagic fever.
 Creator              C. Goldsmith (Center for Disease Control)
