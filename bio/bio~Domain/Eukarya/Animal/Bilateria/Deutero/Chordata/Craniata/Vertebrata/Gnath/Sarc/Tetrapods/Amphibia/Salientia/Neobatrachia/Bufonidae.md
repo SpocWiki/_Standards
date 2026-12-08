@@ -172,6 +172,8 @@ dv_has_:
 
 # [[Bufonidae]]
 
+#is_/same_as :: [[WD~Bufonidae,55372|WD~Bufonidae,55372]]
+
 True Toads 
 
  ![Atelopus varius](Bufonidae/atelopus.jpg)  ![Bufo](Bufonidae/bufo.jpg)  ![Leptophryne](Bufonidae/leptophryne.jpg) 
