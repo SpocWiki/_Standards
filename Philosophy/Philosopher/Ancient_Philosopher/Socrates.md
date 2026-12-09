@@ -416,6 +416,13 @@ dv_has_:
 [[Pericles]] stirbt  429 BC und Athen verliert den 2 Peleponnesischen Krieg. 
 In dieser Situation taucht Sokrates auf. 
 
+Socrates has 3 objections to Writing in _Phaedrus_:
+
+| Source | Quote                                                                                      |
+| ------ | ------------------------------------------------------------------------------------------ |
+| 275c–d | Writing can remind, but cannot provide genuine **understanding**.                          |
+| 275d–e | Written words cannot **answer questions or defend** themselves.                            |
+| 276a–b | Genuine knowledge develops through **dialogue** and is internalised in the learner's mind. |
 
 ## #has_/text_of_/abstract 
 

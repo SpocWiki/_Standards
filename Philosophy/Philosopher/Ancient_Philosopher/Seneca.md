@@ -275,6 +275,13 @@ dv_has_:
 
 #is_/same_as :: [[../../../WikiData/WD~Seneca,2054|WD~Seneca,2054]]  
 
+#has_/created_/quote_/source :: _De tranquillitate animi_ 9.4 
+#has_/created_/quote_/text :: Too many books burden rather than educate.
+
+#has_/created_/quote_/source :: _Epistulae Morales_ 2.3–4
+#has_/created_/quote_/text :: Too many books distract; select and digest a limited number.
+
+#is_/similar_to :: [[Socrates]] 
 
 ## #has_/text_of_/abstract 
 
