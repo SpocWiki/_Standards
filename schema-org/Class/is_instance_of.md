@@ -70,6 +70,9 @@ dv_is_same_as:
   - "[[/_private/schema-org/Class/is_instance_of.private|is_instance_of.private]]"
   - "[[/_personal/schema-org/Class/is_instance_of.personal|is_instance_of.personal]]"
   - "[[/_secret/schema-org/Class/is_instance_of.secret|is_instance_of.secret]]"
+dv_has_key_path: is_/instance_of
+dv_has_cardinality_max: n
+dv_has_equivalent_property: type
 ---
 
 # [[is_instance_of]] 

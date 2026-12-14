@@ -67,6 +67,8 @@ dv_is_same_as:
   - "[[/_private/schema-org/Relation/is_same_as.private|is_same_as.private]]"
   - "[[/_personal/schema-org/Relation/is_same_as.personal|is_same_as.personal]]"
   - "[[/_secret/schema-org/Relation/is_same_as.secret|is_same_as.secret]]"
+dv_has_key_path: is_/same_as
+dv_has_cardinality_max: n
 ---
 
 # [[is_same_as]] 
