@@ -27,7 +27,7 @@ has_cardinality_max = `=this.dv_has_cardinality_max`
 has_equivalent_property = `=this.dv_has_equivalent_property` 
 
 Plain front matter keys that hold the same field as this property, read as 1 field and kept in sync by `bse fields-normalize`: 
-[[is_instance_of]] names `type`, so `type: City` and `dv_is_instance_of: City` are the same statement. 
+[[../Class/is_instance_of|is_instance_of]] names `type`, so `type: City` and `dv_is_instance_of: City` are the same statement. 
 A property may have several equivalents, so this note's own maximum is `n`. 
 
 Standards: OWL `owl:equivalentProperty`, schema.org `equivalentProperty`. 
