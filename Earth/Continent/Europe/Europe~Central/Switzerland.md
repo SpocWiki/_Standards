@@ -1224,7 +1224,7 @@ Population in 1000s as of @2024
 
 ^cities
 
-Cities with their canton's population and output per head, joined on the canton link <a id="cities-by-canton"></a>: 
+### Cities with their canton's population and output per head, joined on the canton link <a id="cities-by-canton"></a>: 
 
 ```dataview
 TABLE WITHOUT ID c.City AS City, c["Pop/k"] AS "City k", k["Pop/k"] AS "Canton k", round(100 * c["Pop/k"] / k["Pop/k"]) AS "%", k["GRDPpP/kCHF"] AS GRDPpP
