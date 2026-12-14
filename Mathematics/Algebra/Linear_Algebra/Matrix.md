@@ -218,6 +218,10 @@ dv_has_:
 
 #is_/same_as :: [[/_Standards/WikiData/WD~Matrix,44337|WD~Matrix,44337]] 
 
+2026-11 [[../../../../_internal/Technology/IT/AI(Artificial_Intelligence)/AGI(Artificial_general_Intelligence)/Companies~AGI/OpenAI|OpenAI]] published an Algorithm formalized in [[Lean(proof_assistant)]] that proved 
+Matrix-Multiplication to be not an N³ but N^(9/8) = N^(2.25),
+a major improvement over the [[Matrix/Strassen_Algorithm]] . 
+
 ## #has_/text_of_/abstract 
 
 > In mathematics, a **Matrix** (pl.: matrices) is a rectangular array of numbers 
@@ -226,7 +230,8 @@ dv_has_:
 > For example, 
 >      ${\begin{bmatrix}1&9&-13\\20&5&-6\end{bmatrix}}$ 
 > denotes a matrix with two rows and three columns. 
-> This is often referred to as a "two-by-three matrix", a 2 × 3 matrix", or a matrix of dimension 2 × 3.
+> This is often referred to as a "two-by-three matrix", a 2 × 3 matrix", 
+> or a matrix of dimension 2 × 3.
 >
 > In linear algebra, matrices are used as linear maps. 
 > In geometry, matrices are used for geometric transformations 

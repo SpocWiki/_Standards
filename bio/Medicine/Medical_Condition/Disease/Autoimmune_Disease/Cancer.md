@@ -423,23 +423,108 @@ dv_has_:
 
 #is_/same_as :: [[../../../../../WikiData/WD~Cancer,12078|WD~Cancer,12078]] 
 
+Every day ca. 10_000 Cells develop Cancer and are intercepted by the [[../../../Anatomy/Immune_System|Immune_System]]. 
+
 ## #has_/text_of_/abstract 
 
 > **Cancer** is a group of diseases involving abnormal cell growth 
 > with the potential to invade or spread to other parts of the body. 
 > These contrast with benign tumors, which do not spread. 
 >
-> Possible signs and symptoms include a lump, abnormal bleeding, prolonged cough, unexplained weight loss, and a change in bowel movements. While these symptoms may indicate cancer, they can also have other causes. Over 100 types of cancers affect humans.
+> Possible signs and symptoms include 
+> - a lump, 
+> - abnormal bleeding, 
+> - prolonged cough, 
+> - unexplained weight loss, and 
+> - a change in bowel movements. 
+> While these symptoms may indicate cancer, they can also have other causes. 
+> Over 100 types of cancers affect humans.
 >
-> Tobacco use is the cause of about 22% of cancer deaths. Another 10% are due to obesity, poor diet, lack of physical activity or excessive alcohol consumption. Other factors include certain infections, exposure to ionizing radiation, and environmental pollutants. Infection with specific viruses, bacteria and parasites is an environmental factor causing approximately 16–18% of cancers worldwide.  These infectious agents include Helicobacter pylori, hepatitis B, hepatitis C, human papillomavirus infection, Epstein–Barr virus, Human T-lymphotropic virus 1, Kaposi's sarcoma-associated herpesvirus and Merkel cell polyomavirus.  Human immunodeficiency virus (HIV) does not directly cause cancer but it causes immune deficiency that can magnify the risk due to other infections, sometimes up to several thousandfold (in the case of Kaposi's sarcoma). Importantly, vaccination against hepatitis B and human papillomavirus have been shown to nearly eliminate risk of cancers caused by these viruses in persons successfully vaccinated prior to infection.
+> Tobacco use is the cause of about 22% of cancer deaths. 
+> Another 10% are due to obesity, poor diet, lack of physical activity 
+> or excessive alcohol consumption. 
+> Other factors include certain infections, exposure to ionizing radiation, 
+> and environmental pollutants. 
+> Infection with specific viruses, bacteria and parasites is an environmental factor 
+> causing approximately 16–18% of cancers worldwide.  
+> These infectious agents include 
+> - Helicobacter pylori, 
+> - hepatitis B, 
+> - hepatitis C, 
+> - human papillomavirus infection, 
+> - Epstein–Barr virus, 
+> - Human T-lymphotropic virus 1, 
+> - Kaposi's sarcoma-associated herpesvirus and 
+> - Merkel cell polyomavirus.  
+> Human immunodeficiency virus (HIV) does not directly cause cancer 
+> but it causes immune deficiency that can magnify the risk due to other infections, 
+> sometimes up to several thousandfold (in the case of Kaposi's sarcoma). 
+> 
+> Importantly, vaccination against hepatitis B and human papillomavirus have been 
+> shown to nearly eliminate risk of cancers caused by these viruses 
+> in persons successfully vaccinated prior to infection.
 >
-> These environmental factors act, at least partly, by changing the genes of a cell. Typically, many genetic changes are required before cancer develops. Approximately 5–10% of cancers are due to inherited genetic defects. Cancer can be detected by certain signs and symptoms or screening tests. It is then typically further investigated by medical imaging and confirmed by biopsy.
+> These environmental factors act, at least partly, by **changing the genes of a cell**. 
+> Typically, many genetic changes are required before cancer develops. 
+> Approximately 5–10% of cancers are due to inherited genetic defects. 
+> Cancer can be detected by certain signs and symptoms or screening tests. 
+> It is then typically further investigated by medical imaging and confirmed by biopsy.
 >
-> The risk of developing certain cancers can be reduced by not smoking, maintaining a healthy weight, limiting alcohol intake, eating plenty of vegetables, fruits, and whole grains, vaccination against certain infectious diseases, limiting consumption of processed meat and red meat, and limiting exposure to direct sunlight. Early detection through screening is useful for cervical and colorectal cancer. The benefits of screening for breast cancer are controversial. Cancer is often treated with some combination of radiation therapy, surgery, chemotherapy and targeted therapy. More personalized therapies that harness a patient's immune system are emerging in the field of cancer immunotherapy. Pain and symptom management are an important part of care. Palliative care is particularly important in people with advanced disease. The chance of survival depends on the type of cancer and extent of disease at the start of treatment. In children under 15 at diagnosis, the five-year survival rate in the developed world is on average 80%. For cancer in the United States, the average five-year survival rate is 66% for all ages.
+> The risk of developing certain cancers can be reduced by 
+> - not smoking, 
+> - maintaining a healthy weight, 
+> - limiting alcohol intake, 
+> - eating plenty of vegetables, fruits, and whole grains, 
+> - vaccination against certain infectious diseases, 
+> - limiting consumption of processed meat and red meat, and 
+> - limiting exposure to direct sunlight. 
+> 
+> Early detection through screening is useful for cervical and colorectal cancer. 
+> The benefits of screening for breast cancer are controversial. 
+> 
+> Cancer is often treated with some combination of 
+> - radiation therapy, 
+> - surgery, 
+> - chemotherapy and 
+> - targeted therapy. 
+> More personalized therapies that harness a patient's immune system 
+> are emerging in the field of cancer immunotherapy. 
+> Pain and symptom management are an important part of care. 
+> Palliative care is particularly important in people with advanced disease. 
+> The chance of survival depends on the type of cancer 
+> and extent of disease at the start of treatment. 
+> In children under 15 at diagnosis, 
+> the five-year survival rate in the developed world is on average 80%. 
+> For cancer in the United States, the average five-year survival rate is 66% for all ages.
 >
 > In 2015, about 90.5 million people worldwide had cancer. In 2019, annual cancer cases grew by 23.6 million people, and there were 10 million deaths worldwide, representing over the previous decade increases of 26% and 21%, respectively.
 >
-> The most common types of cancer in males are lung cancer, prostate cancer, colorectal cancer, and stomach cancer. In females, the most common types are breast cancer, colorectal cancer, lung cancer, and cervical cancer. If skin cancer other than melanoma were included in total new cancer cases each year, it would account for around 40% of cases. In children, acute lymphoblastic leukemia and brain tumors are most common, except in Africa, where non-Hodgkin lymphoma occurs more often. In 2012, about 165,000 children under 15 years of age were diagnosed with cancer. The risk of cancer increases significantly with age, and many cancers occur more commonly in developed countries. Rates are increasing as more people live to an old age and as lifestyle changes occur in the developing world. The global total economic costs of cancer were estimated at US$1.16 trillion (equivalent to $1.62 trillion in 2023) per year as of 2010.
+> The most common types of cancer in males are 
+> - lung cancer, 
+> - prostate cancer, 
+> - colorectal cancer, and 
+> - stomach cancer. 
+> 
+> In females, the most common types are 
+> - breast cancer, 
+> - colorectal cancer, 
+> - lung cancer, and 
+> - cervical cancer. 
+> If skin cancer other than melanoma were included in total new cancer cases each year, 
+> it would account for around 40% of cases. 
+> 
+> In children, acute lymphoblastic leukemia and brain tumors are most common, 
+> except in Africa, where non-Hodgkin lymphoma occurs more often. 
+> 
+> In 2012, about 165,000 children under 15 years of age were diagnosed with cancer. 
+> The risk of cancer **increases significantly with age**, 
+> and many cancers occur more commonly in developed countries. 
+> 
+> Rates are increasing as more people live to an old age 
+> and as lifestyle changes occur in the developing world. 
+> 
+> The global total economic costs of cancer were estimated at US$1.16 trillion 
+> (equivalent to $1.62 trillion in 2023) per year as of 2010.
 >
 > [Wikipedia](https://en.wikipedia.org/wiki/Cancer) 
 
