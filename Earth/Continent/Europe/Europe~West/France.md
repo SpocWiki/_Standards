@@ -1358,6 +1358,8 @@ has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
 
 Numbers are of 2022-06 
 
+Regions <a id="regions"></a>: 
+
 | Region                                                                           |  Pop/M |   kkm² |    GDP/G€ | GDPpP/k€ | HDI   | Notable Properties                                      |
 | -------------------------------------------------------------------------------- | -----: | -----: | --------: | -------: | ----- | ------------------------------------------------------- |
 | [[France/regions~France/Île-de-France\|Île-de-France]]                           | 12.300 | 12.012 | 1,000.000 |   81.300 | 0.960 | Capital region; economic and cultural hub               |
@@ -1379,6 +1381,8 @@ Numbers are of 2022-06
 | [[../../America~South/Guianas/French_Guiana\|French Guiana]]                             |  0.300 | 83.846 |     6.767 |   22.556 | 0.850 | Amazon rainforest; spaceport location                   |
 | [[../../Africa/Africa~East/Mayotte\|Mayotte]]                                    |  0.270 |  0.374 |     4.965 |   18.389 | 0.800 | Indian Ocean island; youngest French department         |
 
+^regions
+
 
 ### #has_/image_for_/flag 
 
@@ -1389,6 +1393,8 @@ has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
 
 
 Population in 1000s as of @2019
+
+Cities <a id="cities"></a>: 
 
 | City                                                                                                                                                               | Region                                                                           |  Pop/k |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- | --------: |
@@ -1402,6 +1408,8 @@ Population in 1000s as of @2019
 | [[France/regions~France/Grand_Est/departments~Grand_Est/Bas-Rhin/communes~Bas-Rhin/Strasbourg-Ville/cities~Strasbourg-Ville/Strasbourg~Elsass\|Strasbourg~Elsass]] | [[France/regions~France/Grand_Est\|Grand_Est]]                                   |  287.228 |
 | [[France/regions~France/Nouvelle-Aquitaine/departments~Aquitaine/Gironde/communes~Gironde/Bordeaux,Commune/cities~Bordeaux/Bordeaux,City\|Bordeaux]]                            | [[France/regions~France/Nouvelle-Aquitaine\|Nouvelle-Aquitaine]]                 |  260.958 |
 |                                                                                                                                                                    |                                                                                  |          |
+
+^cities
 
 
 ## #has_/text_of_/abstract  

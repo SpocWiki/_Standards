@@ -1625,6 +1625,8 @@ Below is a comprehensive table of all 85 federal subjects of Russia,
 which includes oblasts, republics, krais, autonomous okrugs, the autonomous oblast, 
 and cities of federal significance. Numbers are of 2022-06 
 
+Federal subjects <a id="federal-subjects"></a>: 
+
 | Federal Subject                                                                                 | Pop/k |   kkm² | GRP/GRUB | GRPpP/kRUB | HDI   | Notable Properties                                                     |
 | ----------------------------------------------------------------------------------------------- | ----: | -----: | -------: | ---------: | ----- | ---------------------------------------------------------------------- |
 | [[Russia/Russia~South/Adygea~Republic\|Republic of Adygea]]                                     |   467 |    7.6 |    136.7 |      292.5 | 0.821 | Rich in natural landscapes,  populated by Adyghe people                |
@@ -1697,6 +1699,8 @@ and cities of federal significance. Numbers are of 2022-06
 | [[Russia/Russia~NorthWest/St.Petersburg,City\|St.Petersburg]]                                   |  5400 |    1.4 |     4889 |      905.3 | 0.934 | Historical and cultural capital of Russia                              |
 | [[Russia/Russia~Central/Moscow_Oblast\|Moscow]]                                                 | 12600 |    2.5 |    23396 |     1857.6 | 0.957 | Capital of Russia, largest economic and political center               |
 | [[Ukraine/Regions~Ukraine/Sevastopol\|Sevastopol]]                                              |   497 |     .8 |       50 |      100.8 | -     | Strategic location in Crimea, naval base                               |
+
+^federal-subjects
 
 This table contains statistical data compiled from various sources as of 2021/22, including population estimates, gross regional product (GRP), and other economic indicators. Please verify this information using credible government and statistical sources, given the dynamic nature of demographic and economic data. 
 

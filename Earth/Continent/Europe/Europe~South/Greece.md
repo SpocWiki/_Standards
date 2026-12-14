@@ -1242,6 +1242,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 List of Constituent States
 with numbers as of 2023-06 
 
+Regions <a id="regions"></a>: 
+
 | Region                                                                       | Pop/k |   kkm² |  GDP/G€ | GDPpP/k€ | HDI   | Notable Properties                            |
 | ---------------------------------------------------------------------------- | ----: | -----: | ------: | -------: | ----- | --------------------------------------------- |
 | [[Greece/Regions-Greek/Attica\|Attica]]                                                                       |  3784 |  3.808 | 367.000 |   97.030 | 0.918 | Capital region; economic and political center |
@@ -1258,10 +1260,14 @@ with numbers as of 2023-06
 | [[Greece/Regions-Greek/Aegean~North\|North Aegean]]                          |   201 |  3.836 |   0.544 |    2.704 | 0.870 | Island region; challenges in connectivity     |
 | [[Greece/Regions-Greek/Ionian_Islands\|Ionian Islands]]                      |   200 |  2.307 |   0.671 |    3.343 | 0.872 | Island region; tourism and agriculture        |
 
+^regions
+
 
 ## #has_/place_/city   
 
 Population in 1000s as of @2019
+
+Cities <a id="cities"></a>: 
 
 | Name                                                                                           | Region                                                        | Pop/k |
 | ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------- | ----: |
@@ -1277,6 +1283,8 @@ Population in 1000s as of @2019
 | Kalamaria                                                                                      | [[Greece/Regions-Greek/Macedonia~Central\|Central Macedonia]] |    92 |
 | Glyfada                                                                                        | [[Greece/Regions-Greek/Attica\|Attica]]                       |    90 |
 | Nikaia                                                                                         | [[Greece/Regions-Greek/Attica\|Attica]]                       |    88 |
+
+^cities
 
 
 ## #has_/text_of_/abstract 

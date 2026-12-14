@@ -1221,6 +1221,8 @@ with numbers as of 2020-06
 
 Below is a comprehensive table detailing the 19 regions of Finland (known as "maakunnat" in Finnish).
 
+Regions <a id="regions"></a>: 
+
 | Region                                                                                                            | Pop/k |    kkm² | GRDP/G€ |  pP/k€ | Notable Properties                                                                                |
 | ----------------------------------------------------------------------------------------------------------------- | ----: | ------: | ------: | -----: | ------------------------------------------------------------------------------------------------- |
 | [[Åland-Islands\|Åland Islands]]                                                                                  |    30 |   1.552 |     1.4 | 46.667 | Autonomous region, unique cultural identity                                                       |
@@ -1242,6 +1244,8 @@ Below is a comprehensive table detailing the 19 regions of Finland (known as "ma
 | [[Finland/Provinces~Finland/Southwest_Finland\|Varsinais-Suomi]] (Southwest Finland)                              |   479 |  20.537 |    20.1 | 41.960 | Known for maritime industry, city of [[Finland/Provinces~Finland/Southwest_Finland/Turku\|Turku]] |
 | [[Finland/Provinces~Finland/Oulu/counties~Oulu/Kainuu\|Kainuu]]                                                   |    31 |   3.710 |     1.1 | 35.484 | Sparse population, natural beauty and forest resources                                            |
 | [[Finland/Provinces~Finland/Western_Finland/counties~Western_Finland/Satakunta\|Satakunta]]                       |   350 |   7.142 |    14.1 | 40.286 | Industrial and cultural significance, coastline                                                   |
+
+^regions
 
 
 ## Memberships 
@@ -1341,6 +1345,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 
 ## Major Cities 
 
+Cities <a id="cities"></a>: 
+
 | City                                                                                                   | Region                                                                                                  |   Pop/k |
 | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- | ------: |
 | [[Finland/City/Helsinki\|Helsinki]]                                                                    | [[Finland/Provinces~Finland/Southern_Finland/counties~Southern_Finland/Uusimaa\|Uusimaa]]               | 674.500 |
@@ -1352,6 +1358,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 | Jyväskylä                                                                                              | Central Finland                                                                                         | 147.746 |
 | Kuopio                                                                                                 | Northern Savonia                                                                                        | 124.021 |
 | [[Finland/Provinces~Finland/Southern_Finland/counties~Southern_Finland/Päijät-Häme/City/Lahti\|Lahti]] | [[Finland/Provinces~Finland/Southern_Finland/counties~Southern_Finland/Päijät-Häme\|Päijät-Häme]]       | 120.693 |
+
+^cities
 
 
 ## #has_/text_of_/abstract 

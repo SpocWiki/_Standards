@@ -990,12 +990,16 @@ has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
 List of Constituent States
 with numbers as of 2021-06 
 
+Provinces <a id="provinces"></a>: 
+
 | Province                                         | Pop/M |   kkm² | GVA/G€ |  pP/k€ | Notable Properties                                                                                                                 |
 | ------------------------------------------------ | ----: | -----: | -----: | -----: | ---------------------------------------------------------------------------------------------------------------------------------- |
 | [[Ireland/Provinces~Ireland/Leinster\|Leinster]] | 2.858 | 19.774 |    213 | 74.537 | Includes [[Ireland/Ireland,Provinces/Leinster/Dublin,County/counties~Dublin/Dublin,City\|Dublin]], the capital and economic center |
 | [[Ireland/Provinces~Ireland/Munster\|Munster]]   | 1.390 | 24.675 |     78 | 56.115 | Known for its cultural heritage and natural landscapes                                                                             |
 | [[Ireland/Provinces~Ireland/Connacht\|Connacht]] | 0.550 | 17.711 |     20 | 36.364 | Rich in history and scenic beauty, lower population density                                                                        |
 | [[Ireland/Provinces~Ireland/Ulster\|Ulster]]     | 2.101 | 22.967 |     46 | 21.899 | Known for its cultural diversity and historical significance                                                                       |
+
+^provinces
 
 ISO4217-currency_alphabetic = `=this.dv_ISO4217-currency_alphabetic`
 ISO4217-currency_name = `=this.dv_ISO4217-currency_name`
@@ -1122,6 +1126,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 
 Major Cities with Population in 1000s as of @2022
 
+Cities <a id="cities"></a>: 
+
 | City                                                                                       | County                                                                                                                         |    Pop/k |
 | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ | -------: |
 | [[Ireland/Ireland,Provinces/Leinster/Dublin,County/counties~Dublin/Dublin,City\|Dublin]]             | [[Ireland/Ireland,Provinces/Leinster/Dublin,County\|County Dublin]], County [[Ireland/Ireland,Provinces/Leinster/Meath\|Meath]]                    | 1263.219 |
@@ -1133,6 +1139,8 @@ Major Cities with Population in 1000s as of @2022
 | [[Ireland/Ireland,Provinces/Leinster/Louth/City/Dundalk\|Dundalk]]                                   | County [[Ireland/Ireland,Provinces/Leinster/Louth\|Louth]]                                                                               |   43.112 |
 | [[Ireland/Ireland,Provinces/Leinster/Dublin,County/counties~Dublin/Fingal/Swords,Dublin\|Swords,Dublin]]               | County [[Ireland/Ireland,Provinces/Leinster/Dublin,County\|Dublin]]                                                                      |   40.776 |
 | [[Ireland/Ireland,Provinces/Leinster/Meath/counties~Meath/Navan\|Navan]]                             | County [[Ireland/Ireland,Provinces/Leinster/Meath\|Meath]]                                                                               |   33.886 |
+
+^cities
 
 
 ![[Coat_of_arms_of_Ireland.svg|350]]

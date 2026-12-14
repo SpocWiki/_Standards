@@ -1606,6 +1606,8 @@ value: dv.current().hist_area_km2
 
 Major Cities with Population in 1000s as of @2020
 
+Cities <a id="cities"></a>: 
+
 | City                                                                                                                      | State                                              |  Pop/k |
 | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | -------: |
 | [[USA/USA~Eastern/New_York,State/counties~New_York/New_York,City\|New York,City]]                                         | [[USA/USA~Eastern/New_York,State\|New York,State]] | 8804.190 |
@@ -1645,9 +1647,13 @@ Major Cities with Population in 1000s as of @2020
 | Mesa                                                                                                                      | [[USA/USA~Mountain/Arizona\|Arizona]]              |  504.258 |
 |                                                                                                                           |                                                    |            |
 
+^cities
+
 ## #has_/parts  
 
 List of Constituent States with Data of 2024 
+
+States <a id="states"></a>: 
 
 | State                                                                        |  Popltn/k | Area/kkm² |   GDP/G$ | GDPpP/k$ | Notable Properties                                                        |
 | ---------------------------------------------------------------------------- | --------: | --------: | -------: | -------: | ------------------------------------------------------------------------- |
@@ -1702,6 +1708,8 @@ List of Constituent States with Data of 2024
 | [[USA/USA~Eastern/New_England/Vermont\|Vermont]]                                         |   643.077 |    24.906 |   45.707 |   70.131 | Tourism and manufacturing                                                 |
 | [[USA/USA~Mountain/Wyoming\|Wyoming]]                                        |   576.851 |   253.600 |   52.946 |   90.335 | Energy production; agriculture                                            |
 | [[USA/USA~Eastern/District_of_Columbia\|District of Columbia]]               |   714.153 |     0.177 |  184.916 |  263.220 | Federal government; legal and lobbying industries                         |
+
+^states
 
 *Note: Population and GDP figures are based on the most recent data available as of 2024. 
 Sources:

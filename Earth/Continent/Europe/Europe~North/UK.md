@@ -1195,6 +1195,8 @@ with numbers as of 2020-06
 
 Below is a comprehensive table detailing the 12 regions of the United Kingdom.
 
+Regions <a id="regions"></a>: 
+
 | Region                                                                            | Pop/M |   kkm² | GVA/G£ |  pP/k£ | Notable Properties                                          |
 | --------------------------------------------------------------------------------- | ----: | -----: | -----: | -----: | ----------------------------------------------------------- |
 | [[UK/England/Regions~England/East_Midlands\|East Midlands]]                       | 4.864 | 15.627 |    120 | 24.683 | Known for engineering, manufacturing, and agriculture       |
@@ -1210,10 +1212,14 @@ Below is a comprehensive table detailing the 12 regions of the United Kingdom.
 | [[UK/England/Regions~England/West_Midlands,Region\|West Midlands]]                | 5.961 | 13.004 |    166 | 27.855 | Automotive industry, diverse services sector                |
 | [[UK/England/Regions~England/Yorkshire_and_the_Humber\|Yorkshire and the Humber]] | 5.502 | 15.420 |    134 | 24.363 | Historical industries, growing digital tech and culture     |
 
+^regions
+
 
 ## #has_/place_/city   
 
 Major Cities with Population in 1000s as of @2020
+
+Cities <a id="cities"></a>: 
 
 | City                                                                                                                                                                                      | County                                                                     | Pop/k |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ----: |
@@ -1245,6 +1251,8 @@ Major Cities with Population in 1000s as of @2020
 | [[UK/Wales/counties~Wales/Newport,County/Newport,City\|Newport,City]]                                                                                                                     | [[UK/Wales/counties~Wales/Newport,County\|Newport,County]]                 |  323 |
 | [[UK/England/Regions~England/East_of_England/Essex/cities~Essex/Southend-on-Sea\|Southend-on-Sea]]                                                                                                       | [[UK/England/Regions~England/East_of_England/Essex\|Essex]]                               |  321 |
 | [[UK/Wales/counties~Wales/Swansea,County/Swansea,City\|Swansea,City]]                                                                                                                     | [[UK/Wales/counties~Wales/Swansea,County\|Swansea,County]]                 |  318 |
+
+^cities
 
 
 ### #has_/image_for_/flag 

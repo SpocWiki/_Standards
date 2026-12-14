@@ -1259,6 +1259,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 
 ## Major Cities 
 
+Cities <a id="cities"></a>: 
+
 | City                                                                                                                        | Province                                                                     | Pop@2024 |
 | --------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | -------- |
 | [[Netherlands/Provinces~Netherlands/Noord-Holland/counties~Noord-Holland/Amsterdam\|Amsterdam]]                                               | [[Netherlands/Provinces~Netherlands/Noord-Holland\|North Holland]]           | 933,680  |
@@ -1270,6 +1272,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 | [[Netherlands/Provinces~Netherlands/Groningen,Province/counties~Groningen/Groningen-county/Groningen,City\|Groningen,City]] | [[Netherlands/Provinces~Netherlands/Groningen,Province\|Groningen,Province]] | 233,218  |
 | [[Netherlands/Provinces~Netherlands/Flevoland/counties~Flevoland/Almere\|Almere]]                                           | [[Netherlands/Provinces~Netherlands/Flevoland\|Flevoland]]                   | 216,000  |
 | [[Netherlands/Provinces~Netherlands/Noord-Brabant/City/Breda\|Breda]]                                                       | [[Netherlands/Provinces~Netherlands/Noord-Brabant\|North Brabant]]           | 184,000  |
+
+^cities
 
 
 

@@ -1233,6 +1233,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 List of Constituent States
 with numbers as of 2022-06 
 
+Regions <a id="regions"></a>: 
+
 | Region                     | Pop/k |   kkm² | GDP/G€ | GDPpP/k€ |   HDI | Notable Properties                                 |
 | -------------------------- | ----: | -----: | -----: | -------: | ----: | -------------------------------------------------- |
 | [[Denmark/Regions~Denmark/Zealand/Hovedstaden\|Capital Region of Denmark]]  |  1910 |  2.568 |  161.1 |     84.3 | 0.970 | Includes Copenhagen; economic and political center |
@@ -1241,9 +1243,13 @@ with numbers as of 2022-06
 | [[Denmark/Regions~Denmark/Jutland/Syddanmark\|Region of Southern Denmark]] |  1223 | 12.191 |   55.9 |     45.7 | 0.940 | Includes Odense; strong manufacturing base         |
 | [[Denmark/Regions~Denmark/Zealand/Sjælland\|Region Zealand]]             |   835 |  7.273 |   36.2 |     43.4 | 0.938 | Surrounds Copenhagen; mix of urban and rural areas |
 
+^regions
+
 ## #has_/place_/city   
 
 Major Cities with Population in 1000s as of @2024
+
+Cities <a id="cities"></a>: 
 
 | City                                                                | Region                                                             |    Pop/k |
 | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ | -------: |
@@ -1256,6 +1262,8 @@ Major Cities with Population in 1000s as of @2024
 | [[Horsens]]                                                         | [[Denmark/Regions~Denmark/Jutland/Midtjylland\|Central Denmark Region]]    |   63.903 |
 | [[Kolding]]                                                         | [[Denmark/Regions~Denmark/Jutland/Syddanmark\|Region of Southern Denmark]] |   62.444 |
 | [[Denmark/Regions~Denmark/Jutland/Syddanmark/counties~Syddanmark/Vejle,County/Vejle,City\|Vejle]]            | [[Denmark/Regions~Denmark/Jutland/Syddanmark\|Region of Southern Denmark]] |   61.706 |
+
+^cities
 
 
 ## #has_/text_of_/abstract 

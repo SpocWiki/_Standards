@@ -1200,6 +1200,8 @@ has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
 
 Numbers are of 2022-06 
 
+Autonomous communities <a id="communities"></a>: 
+
 | Community                                                        | Pop/M |    km² | GDP/G€ | GDPpP/k€ | HDI   | Notable Properties                                        |
 | ---------------------------------------------------------------- | ----: | -----: | -----: | -------: | ----- | --------------------------------------------------------- |
 | [[Spain/Provinces~Spain/Andalusia\|Andalusia]]                   | 8.631 | 87.268 |  160.0 |   23.218 | 0.853 | Rich cultural heritage; major agricultural producer       |
@@ -1222,6 +1224,8 @@ Numbers are of 2022-06
 | [[Spain/Provinces~Spain/Andalusia/Ceuta\|Ceuta]]                 | 0.083 |   18.5 |    1.9 |   22.751 | 0.846 | Spanish enclave in North Africa; strategic port           |
 | [[Spain/Provinces~Spain/Andalusia/Melilla\|Melilla]]             | 0.085 |   12.3 |    1.8 |   20.479 | 0.827 | Spanish enclave in North Africa; multicultural population |
 
+^communities
+
 ### #has_/image_for_/flag 
 
 has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
@@ -1230,6 +1234,8 @@ has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
 ## Major Cities 
 
 Population @2024 in 1000s. 
+
+Cities <a id="cities"></a>: 
 
 | City                                                                                                                       | Autonomous Community                                       |    Pop/k |
 | -------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- | -------: |
@@ -1242,6 +1248,8 @@ Population @2024 in 1000s.
 | [[Spain/Provinces~Spain/Murcia.Region/City/Murcia\|Murcia]]                                                                | Region of Murcia                                           |  471.982 |
 | [[Spain/Provinces~Spain/Baleares/counties~Islas_Baleares/Baleares/cities~Baleares/Palma~Mallorca\|Palma~Mallorca]]         | [[Spain/Provinces~Spain/Baleares\|Baleares]]               |  438.234 |
 | [[Spain/Provinces~Spain/Canary-Islands/counties~Islas_Canarias/Las_Palmas\|Las_Palmas]]                                    | [[Spain/Provinces~Spain/Canary-Islands\|Canary-Islands]]   |  383.516 |
+
+^cities
 
 
 

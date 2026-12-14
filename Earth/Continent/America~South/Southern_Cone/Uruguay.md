@@ -1062,6 +1062,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 ## #has_/place_/city   
 
 
+Cities <a id="cities"></a>: 
+
 | City               |    Pop/k | Department  |
 | ------------------ | -------: | ----------- |
 | Montevideo         | 1319.108 | [[Uruguay/departments~Uruguay/Montevideo\|Montevideo]]  |
@@ -1074,7 +1076,11 @@ has_place_latitude = `=this.dv_has_place_latitude`
 | Tacuarembó         |   54.757 | [[Uruguay/departments~Uruguay/Tacuarembó\|Tacuarembó]]  |
 | Melo               |   51.830 | Cerro Largo |
 
+^cities
+
 ## #has_/parts  
+
+Departments <a id="departments"></a>: 
 
 | Department                                                     | Capital           |    Pop/k | Area/kkm² |   HDI | Notable Properties               |
 | -------------------------------------------------------------- | ----------------- | -------: | --------: | ----: | -------------------------------- |
@@ -1097,6 +1103,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 | [[Uruguay/departments~Uruguay/Soriano\|Soriano]]               | Mercedes          |   82.594 |     9.008 | 0.777 | Grain Production, Industrial     |
 | [[Uruguay/departments~Uruguay/Tacuarembó\|Tacuarembó]]         | Tacuarembó        |   90.053 |    15.438 | 0.742 | Carnevala, Gaucho Culture        |
 | [[Uruguay/departments~Uruguay/Treinta_y_Tres\|Treinta y Tres]] | Treinta y Tres    |   48.134 |     9.529 | 0.743 | Rural Landscape, Cultural Events |
+
+^departments
 
 
 ## Economy 

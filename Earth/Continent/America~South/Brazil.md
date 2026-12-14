@@ -1445,6 +1445,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 
 ## #has_/place_/city 
 
+Cities <a id="cities"></a>: 
+
 | City                                                              |  Pop/M | State (UF)                                                         | Notes on Importance                               |
 | ----------------------------------------------------------------- | -----: | ------------------------------------------------------------------ | ------------------------------------------------- |
 | [[Brazil/states~Brazil/São_Paulo/City/Sao_Paulo,City\|São Paulo]] | 11.451 | [[Brazil/states~Brazil/São_Paulo\|São Paulo]] (SP)                 | Financial and economic capital                    |
@@ -1457,8 +1459,12 @@ has_place_latitude = `=this.dv_has_place_latitude`
 | Curitiba                                                          |  1.963 | [[Brazil/states~Brazil/Paraná\|Paraná]] (PR)                       | Model for urban planning and sustainability       |
 | Recife                                                            |  1.661 | [[Brazil/states~Brazil/Pernambuco\|Pernambuco]] (PE)               | Important port and tech development hub           |
 
+^cities
+
 
 ## #has_/parts 
+
+States <a id="states"></a>: 
 
 | State               | Capital        | Population (2022–2024) | Area (km²) | HDI          | Notable Features                                                            |
 | ------------------- | -------------- | ---------------------- | ---------- | ------------ | --------------------------------------------------------------------------- |
@@ -1489,6 +1495,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 | [[Brazil/states~Brazil/São_Paulo\|São Paulo]]           | [[Brazil/states~Brazil/São_Paulo/City/Sao_Paulo,City\|São Paulo]]      | 46 649 130 inhab.      | 248 223    | ~0.780–0.786 | Economic powerhouse (~50 % of national GDP); leading R&D and infrastructure |
 | [[Brazil/states~Brazil/Sergipe\|Sergipe]]             | Aracaju        | 2 210 004 inhab.       | 21 910     | ~0.702       | Smallest state; coastal oil and gas                                         |
 | [[Brazil/states~Brazil/Tocantins\|Tocantins]]           | Palmas         | 1 607 360 inhab.       | 277 721    | ~0.748       | Newly created (1988); agribusiness corridor                                 |
+
+^states
 
 
 ## #has_/text_of_/abstract 

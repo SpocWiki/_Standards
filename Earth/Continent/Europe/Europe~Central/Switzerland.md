@@ -1164,6 +1164,8 @@ has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
 
 Numbers are of 2022-06 
 
+Cantons <a id="cantons"></a>: 
+
 | Canton                                                                             | Pop/k |  km² | GRDP/ GCHF | GRDPpP/kCHF | HDI   | Notable Properties                                                         |
 | ---------------------------------------------------------------------------------- | ----: | ---: | ---------: | ----------: | ----- | -------------------------------------------------------------------------- |
 | [[Switzerland/Switzerland~Cantons/Zürich,Canton\|Zürich]]                          |  1560 | 1729 |    164.495 |     104.620 | 0.994 | Financial and economic center; home to major banks and insurance companies |
@@ -1193,6 +1195,8 @@ Numbers are of 2022-06
 | [[Switzerland/Switzerland~Cantons/Uri,Canton\|Uri]]                                |    36 | 1076 |      2.171 |      58.392 | 0.949 | Alpine canton; Gotthard Pass and tunnel                                    |
 | [[Switzerland/Switzerland~Cantons/Appenzell_Innerrhoden\|Appenzell Innerrhoden]]   |    16 |  173 |      1.238 |      75.526 | 0.949 | Smallest population; traditional customs                                   |
 
+^cantons
+
 
 ### #has_/image_for_/flag 
 
@@ -1203,6 +1207,8 @@ has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
 
 
 Population in 1000s as of @2024
+
+Cities <a id="cities"></a>: 
 
 | City                                                                                                                              | Canton                                                                 | Pop/k |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------: |
@@ -1215,6 +1221,8 @@ Population in 1000s as of @2024
 | [[Switzerland/Switzerland~Cantons/Lucerne,Canton/districts~Lucerne/Lucerne,City\|Luzern,City]]                                     | [[Switzerland/Switzerland~Cantons/Lucerne,Canton\|Lucerne]]            |     82.257 |
 | [[Switzerland/Switzerland~Cantons/St.Gallen,Canton/districts~St_Gallen/St.Gallen,District\|St.Gallen]]                                                    | [[Switzerland/Switzerland~Cantons/St.Gallen,Canton\|St.Gallen,Canton]] |     76.090 |
 | [[Switzerland/Switzerland~Cantons/Ticino/districts~Ticino/Lugano\|Lugano]]                                                                    | [[Switzerland/Switzerland~Cantons/Ticino\|Ticino]]                     |     62.615 |
+
+^cities
 
 ## #has_/text_of_/abstract  
 

@@ -1419,6 +1419,8 @@ value: dv.current().hist_area_km2
 
 Numbers are of 2022-06 
 
+Regions <a id="regions"></a>: 
+
 | Region                                                 |  Pop/M |   kkm² |  GDP/G€ | GDPpP/k€ | HDI   | Notable Properties                                         |
 | ------------------------------------------------------ | -----: | -----: | ------: | -------: | ----- | ---------------------------------------------------------- |
 | [[Italy/regions~Italy/Lombardy\|Lombardy]]             | 10.342 | 23.864 | 388.800 |   38.600 | 0.912 | Economic powerhouse; major industrial and financial center |
@@ -1442,6 +1444,8 @@ Numbers are of 2022-06
 | [[Italy/regions~Italy/Molise\|Molise]]                 |  0.324 |  4.461 |   6.500 |   20.900 | 0.872 | Smallest region; agriculture and services                  |
 | [[Italy/regions~Italy/Aosta_Valley\|Aosta]] Valley     |  0.143 |  3.261 |   4.900 |   38.900 | 0.887 | Smallest population; autonomous region                     |
 
+^regions
+
 ### #has_/image_for_/flag 
 
 has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
@@ -1451,6 +1455,8 @@ has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
 
 Population in 1000s as of @2024
 The population figures are based on data from 2024. ([statta.com](https://wwwtista.com/statistics/589331/largest-cities-in-italy-by-population/?utm_source=chatgpt.com))
+
+Cities <a id="cities"></a>: 
 
 | City                                                                          | Region                                                 | Pop/k |
 | ----------------------------------------------------------------------------- | ------------------------------------------------------ | ----: |
@@ -1463,6 +1469,8 @@ The population figures are based on data from 2024. ([statta.com](https://wwwtis
 | [[Italy/regions~Italy/Emilia-Romagna/Bologna,Province/City/Bologna\|Bologna]] | [[Italy/regions~Italy/Emilia-Romagna\|Emilia-Romagna]] |   390 |
 | [[Italy/regions~Italy/Tuscany/Firenze.Province/City/Firenze,City\|Florenz]]   | [[Italy/regions~Italy/Tuscany\|Tuscany]]               |   370 |
 | [[Italy/City/Bari|Bari]]                                                                      | [[Italy/regions~Italy/Apulia\|Apulia]]                 |   320 |
+
+^cities
 
 
 ## #has_/text_of_/abstract  

@@ -1110,6 +1110,8 @@ has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
 List of Constituent States
 with numbers as of 2022-06 
 
+Counties <a id="counties"></a>: 
+
 | County                                                                                                               | Pop/k |   kkm² | GDP/GNOK | GDPpP/kNOK | HDI   | Notable Properties                                                                                                                           |
 | -------------------------------------------------------------------------------------------------------------------- | ----: | -----: | -------: | ---------: | ----- | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | [[Norway/Counties~Norway/Viken/Oslo,County\|Oslo]]                                                                   |  1032 |  0.454 |  721.287 |   1032.741 | 0.982 | Capital city; economic and political center                                                                                                  |
@@ -1123,6 +1125,8 @@ with numbers as of 2022-06
 | [[Norway/Counties~Norway/Møre_og_Romsdal\|Møre og Romsdal]]                                                          |   265 | 15.104 |  145.277 |    546.770 | 0.963 | Fjords and mountains; maritime industries                                                                                                    |
 | [[Norway/Counties~Norway/Troms\|Troms]] og [[Norway/Counties~Norway/Finnmark\|Finnmark]]                             |   244 | 74.831 |  134.145 |    554.434 | 0.950 | Northernmost county; Arctic climate and indigenous Sami population                                                                           |
 | [[Norway/Counties~Norway/Nordland\|Nordland]]                                                                        |   239 | 38.456 |  131.210 |    546.093 | 0.950 | Long coastline; fisheries and aquaculture                                                                                                    |
+
+^counties
 
 ## #has_/properties 
 
@@ -1246,6 +1250,8 @@ Capital = `=this.dv_Capital`
 
 Major Cities with Population in 1000s as of @2024
 
+Cities <a id="cities"></a>: 
+
 | City                                                                                        | County                                                  |    Pop/k |
 | ------------------------------------------------------------------------------------------- | ------------------------------------------------------- | -------: |
 | [[Norway/Counties~Norway/Viken/Oslo,County/City/Oslo,City\|Oslo,City]]                            | [[Norway/Counties~Norway/Viken/Oslo,County\|Oslo,County]]     | 1098.061 |
@@ -1257,6 +1263,8 @@ Major Cities with Population in 1000s as of @2024
 | [[Porsgrunn]]/[[Norway/Counties~Norway/Telemark/City/Skien\|Skien]]                         | [[Norway/Counties~Norway/Telemark\|Telemark]]           |   96.695 |
 | [[Norway/Counties~Norway/Agder/Vest-Agder/City/Kristiansand\|Kristiansand]]                                                  | [[Norway/Counties~Norway/Agder/Vest-Agder\|Vest-Agder]]       |   67.372 |
 | [[Tønsberg]]                                                                                | [[Norway/Counties~Norway/Vestfold\|Vestfold]]           |   55.939 |
+
+^cities
 
 
 ## #has_/text_of_/abstract 

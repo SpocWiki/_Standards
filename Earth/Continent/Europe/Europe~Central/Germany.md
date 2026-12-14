@@ -1548,6 +1548,8 @@ has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
 
 Major Cities with Population in 1000s as of @2020
 
+Cities <a id="cities"></a>: 
+
 | Name                                                                                                    | Region                                                               | Pop/k |
 | ------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- | ----: |
 | [[Germany/Germany~East/Berlin,State/cities~Berlin/Berlin,City\|Berlin]]                                 | Berlin                                                               |  3769 |
@@ -1561,11 +1563,15 @@ Major Cities with Population in 1000s as of @2020
 | [[Germany/Germany~West/Nordrhein-Westfalen/counties~NW/Dortmund\|Dortmund]]                             | [[Germany/Germany~West/Nordrhein-Westfalen\|North Rhine-Westphalia]] |   588 |
 | Essen                                                                                                   | [[Germany/Germany~West/Nordrhein-Westfalen\|North Rhine-Westphalia]] |   583 |
 
+^cities
+
 
 ## #has_/parts  
 
 List of Constituent States
 with numbers as of 2023-06 
+
+States <a id="states"></a>: 
 
 | State                                                                   | Popltn / k | Area / kkm² | GDP / G€ | GDPpP  / k€ | HDI   | Notable Properties                                                     |
 | ----------------------------------------------------------------------- | ---------: | ----------: | -------: | ----------: | ----- | ---------------------------------------------------------------------- |
@@ -1585,6 +1591,8 @@ with numbers as of 2023-06
 | [[Germany/Germany~East/Sachsen-Anhalt\|Saxony-Anhalt]]                  |      2.144 |      20.464 |       77 |      35.911 | 0.921 | Rich in history; undergoing economic transformation                    |
 | [[Germany/Germany~West/Schleswig-Holstein\|Schleswig-Holstein]]         |      2.953 |      15.804 |      118 |      40.090 | 0.929 | Coastal state; significant in renewable energy                         |
 | [[Germany/Germany~East/Thüringen\|Thuringia]]                           |      2.114 |      16.202 |       75 |      35.715 | 0.928 | Central location; known for forests and cultural sites                 |
+
+^states
 
 
 ## #has_/text_of_/abstract  

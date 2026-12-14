@@ -1240,6 +1240,8 @@ has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
 
 Population in 1000s as of @2024
 
+Cities <a id="cities"></a>: 
+
 | City                                                                                                                                         | Voivodeship                                                          | Pop/k |
 | -------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- | ---: |
 | [[Poland/Provinces~Poland/Masovian/counties~Mazowieckie/Warszawa\|Warszawa]]                                                                 | [[Poland/Provinces~Poland/Masovian\|Masovian]]                       | 1860 |
@@ -1251,6 +1253,8 @@ Population in 1000s as of @2024
 | [[Poland/Provinces~Poland/West_Pomeranian/counties~Zachodniopomorskie/Szczecin,County/Stettin\|Szczecin]]                                    | [[Poland/Provinces~Poland/West_Pomeranian\|West_Pomeranian]]         |  400 |
 | [[Poland/Provinces~Poland/Kuyavian-Pomeranian/counties~Kujawsko-Pomorskie/Bydgoszcz,County/cities~Bydgoszcz/Bydgoszcz~City\|Bydgoszcz~City]] | [[Poland/Provinces~Poland/Kuyavian-Pomeranian\|Kuyavian-Pomeranian]] |  350 |
 | [[Poland/Provinces~Poland/Lublin,Province/counties~Lubelskie/Lublin,County/cities~Lublin/Lublin~City\|Lublin~City]]                          | [[Poland/Provinces~Poland/Lublin,Province\|Lublin,Province]]         |  340 |
+
+^cities
 
 
 ## #has_/text_of_/abstract  

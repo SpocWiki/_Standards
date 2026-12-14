@@ -1109,6 +1109,8 @@ has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
 
 Numbers are of 2022-06 
 
+Provinces <a id="provinces"></a>: 
+
 | Province/Territory                                                           | Popl/k | kkm² | GDP/ G$CAD | GDPpP/ k$CAD | HDI   | Notable Properties                                                    |
 | ---------------------------------------------------------------------------- | -----: | ---: | ---------: | -----------: | ----- | --------------------------------------------------------------------- |
 | [[Canada/provinces~Canada/Ontario\|Ontario]]                                 | 15.623 | 1076 |   1119.545 |       71.659 | 0.942 | Canada's most populous province; economic hub with diverse industries |
@@ -1124,6 +1126,8 @@ Numbers are of 2022-06
 | [[Canada/provinces~Canada/Northwest_Territories\|Northwest Territories]]     |     44 | 1346 |      5.478 |      122.602 | 0.922 | Rich in minerals; sparse population                                   |
 | [[Canada/provinces~Canada/Yukon_Territory\|Yukon]]                                                                        |     45 |  482 |      4.330 |       95.242 | 0.922 | Mining industry; scenic landscapes                                    |
 | [[Canada/provinces~Canada/Nunavut\|Nunavut]]                                 |     40 | 2093 |      4.825 |      118.550 | 0.922 | Largest territory by area; predominantly Indigenous population        |
+
+^provinces
 
 
 ## #has_/text_of_/abstract  
@@ -1181,6 +1185,8 @@ Numbers are of 2022-06
 
 Major Cities with Population in 1000s as of @2021
 
+Cities <a id="cities"></a>: 
+
 | City                                                                       | Province                                                       | Pop/k |
 | -------------------------------------------------------------------------- | -------------------------------------------------------------- | ----: |
 | [[Canada/provinces~Canada/Ontario/counties~Ontario/Toronto\|Toronto]]                  | [[Canada/provinces~Canada/Ontario\|Ontario]]                   |  2794 |
@@ -1203,6 +1209,8 @@ Major Cities with Population in 1000s as of @2021
 | Gatineau                                                                   | [[Canada/provinces~Canada/Quebec,Province\|Quebec]]            |   291 |
 | Saskatoon                                                                  | [[Canada/provinces~Canada/Saskatchewan\|Saskatchewan]]         |   266 |
 | Kitchener                                                                  | [[Canada/provinces~Canada/Ontario\|Ontario]]                   |   256 |
+
+^cities
 
 
 ## Maps and Flags 

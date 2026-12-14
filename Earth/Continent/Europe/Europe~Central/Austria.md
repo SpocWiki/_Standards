@@ -1036,6 +1036,8 @@ has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
 List of Constituent States
 with numbers as of 2023-06 
 
+States <a id="states"></a>: 
+
 | State                                                       |  Pop / k | Area / km² |  GDP/G€ | GDPpP/k€ | HDI   | Notable Properties                                           |
 | ----------------------------------------------------------- | -------: | ---------: | ------: | -------: | ----- | ------------------------------------------------------------ |
 | [[Austria/Austrias_States/Wien,State\|Vienna]]              |    1.867 |      0.415 | 110.992 |     56.6 | 0.948 | Capital city; cultural and political center                  |
@@ -1048,6 +1050,8 @@ with numbers as of 2023-06
 | [[Austria/Austrias_States/Vorarlberg\|Vorarlberg]]          |      388 |      2.601 |  23.588 |     58.3 | 0.917 | Westernmost state; strong textile and electronics industries |
 | [[Austria/Austrias_States/Burgenland\|Burgenland]]          |      291 |      3.965 |  10.454 |     34.9 | 0.890 | Wine production; renewable energy initiatives                |
 
+^states
+
 
 ### #has_/image_for_/flag 
 
@@ -1058,6 +1062,8 @@ has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
 
 Major Cities with Population in 1000s as of @2020
 
+Cities <a id="cities"></a>: 
+
 | City                                                                                        | Federal State                                    | Pop/k | Notable Attributes                                                        |
 | ------------------------------------------------------------------------------------------- | ------------------------------------------------ | ----: | ------------------------------------------------------------------------- |
 | [[Austria/Austrias_States/Wien,State/Wien,City\|Vienna]]                                              | [[Austria/Austrias_States/Wien,State\|Vienna,State]]       | 1900 | National capital, political, economic, and cultural hub                   |
@@ -1065,6 +1071,8 @@ Major Cities with Population in 1000s as of @2020
 | [[Austria/Austrias_States/Oberösterreich/counties~OÖ/Linz,District/cities~Linz/Linz,City\|Linz,City]] | [[Austria/Austrias_States/Oberösterreich\|Upper Austria]]  |  210 | Industrial, technological, and innovation center                          |
 | [[Austria/Austrias_States/Salzburg,State/counties~Salzburg/Salzburg,City\|Salzburg]]                               | [[Austria/Austrias_States/Salzburg,State\|Salzburg,State]] |  155 | Internationally renowned for cultural heritage and tourism                |
 | [[Austria/Austrias_States/Tirol/counties~Tirol/Innsbruck\|Innsbruck]]                                           | [[Austria/Austrias_States/Tirol\|Tyrol]]                   |  130 | Key center for winter sports and tourism with significant economic impact |
+
+^cities
 
 
 ## #has_/map  

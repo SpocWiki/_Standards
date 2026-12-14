@@ -1160,6 +1160,8 @@ has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
 List of Constituent States
 with numbers as of 2022-06 
 
+Counties <a id="counties"></a>: 
+
 | County                                                     | Pop/k |   kkm² | GDP/GSEK | GDPpP/kSEK) | HDI (2022) | Notable Properties                                                      |
 | ---------------------------------------------------------- | ----: | -----: | -------: | ----------: | ---------- | ----------------------------------------------------------------------- |
 | [[Sweden/Provinces~Sweden/Stockholm,Province\|Stockholm]]  |  2440 |  6.519 | 1340.350 |         729 | 0.970      | Capital region; economic and political center                           |
@@ -1183,6 +1185,8 @@ with numbers as of 2022-06
 | [[Sweden/Provinces~Sweden/Blekinge\|Blekinge]]             |   159 |  2.930 |   52.847 |         433 | 0.935      | Smallest county by area; naval base and IT industry                     |
 | [[Sweden/Provinces~Sweden/Jämtland\|Jämtland]]             |   132 | 49.443 |   43.073 |         422 | 0.930      | Mountainous; tourism and renewable energy                               |
 | [[Sweden/Provinces~Sweden/Gotland\|Gotland]]               |    61 |  3.140 |   18.810 |         379 | 0.930      | Island county; tourism and agriculture                                  |
+
+^counties
 
 ## #has_/properties 
 
@@ -1313,6 +1317,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 
 ## Major Cities 
 
+Cities <a id="cities"></a>: 
+
 | City                                                                                                              | County                                                                                               |   Pop/k |
 | ----------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------: |
 | [[Sweden/Provinces~Sweden/Stockholm,Province/counties~Stockholm/Stockholm,County/Stockholm,City\|Stockholm,City]] | [[Sweden/Provinces~Sweden/Stockholm,Province/counties~Stockholm/Stockholm,County\|Stockholm,County]] | 988.943 |
@@ -1324,6 +1330,8 @@ has_place_latitude = `=this.dv_has_place_latitude`
 | [[Sweden/Provinces~Sweden/Orebro,Province/counties~Orebro/Örebro,County/Örebro,City\|Örebro,City]]                | [[Sweden/Provinces~Sweden/Orebro,Province\|Örebro,Province]]                                         | 159.348 |
 | [[Sweden/Provinces~Sweden/Skåne/counties~Skåne/Helsingborg/Helsingborg,City\|Helsingborg]]                        | [[Sweden/Provinces~Sweden/Skåne\|Skåne]]                                                             | 151.306 |
 | [[Sweden/Provinces~Sweden/Jönköping,Province/counties~Jönköping/Jönköping-county/Jönköping,City\|Jönköping,City]] | [[Sweden/Provinces~Sweden/Jönköping,Province\|Jönköping,Province]]                                   | 146.161 |
+
+^cities
 
 
 ## #has_/text_of_/abstract 
