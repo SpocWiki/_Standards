@@ -1164,7 +1164,7 @@ has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
 
 Numbers are of 2022-06 
 
-Cantons <a id="cantons"></a>: 
+### Cantons <a id="cantons"></a>: 
 
 | Canton                                                                             | Pop/k |  km² | GRDP/ GCHF | GRDPpP/kCHF | HDI   | Notable Properties                                                         |
 | ---------------------------------------------------------------------------------- | ----: | ---: | ---------: | ----------: | ----- | -------------------------------------------------------------------------- |
@@ -1181,12 +1181,12 @@ Cantons <a id="cantons"></a>:
 | [[Switzerland/Switzerland~Cantons/Zug,Canton\|Zug]]                                |   130 |  239 |     25.176 |     192.958 | 0.961 | Low tax rates attract multinational corporations                           |
 | [[Switzerland/Switzerland~Cantons/Valais\|Valais]]                                 |   350 | 5224 |     21.807 |      61.387 | 0.949 | Alpine region; hydroelectric power and tourism                             |
 | [[Switzerland/Switzerland~Cantons/Fribourg\|Fribourg]]                             |   330 | 1671 |     21.424 |      64.502 | 0.957 | Bilingual canton; agriculture and education                                |
-| [[Switzerland/Switzerland~Cantons/Solothurn,Canton\|Solothurn]]                           |   280 |  791 |     20.763 |      73.803 | 0.957 | Industrial sector; watchmaking and precision instruments                   |
+| [[Switzerland/Switzerland~Cantons/Solothurn,Canton\|Solothurn]]                    |   280 |  791 |     20.763 |      73.803 | 0.957 | Industrial sector; watchmaking and precision instruments                   |
 | [[Switzerland/Switzerland~Cantons/Thurgau\|Thurgau]]                               |   280 |  991 |     20.292 |      70.504 | 0.949 | Agriculture and manufacturing; Lake Constance region                       |
-| [[Switzerland/Switzerland~Cantons/Neuchâtel,Canton\|Neuchâtel]]                           |   180 |  803 |     18.724 |     106.165 | 0.949 | Watchmaking industry; research and development                             |
+| [[Switzerland/Switzerland~Cantons/Neuchâtel,Canton\|Neuchâtel]]                    |   180 |  803 |     18.724 |     106.165 | 0.949 | Watchmaking industry; research and development                             |
 | Grisons ([[Switzerland/Switzerland~Cantons/Graubünden\|Graubünden]])               |   200 | 7105 |     16.726 |      82.817 | 0.949 | Largest canton by area; tourism and multilingualism                        |
 | [[Switzerland/Switzerland~Cantons/Schwyz,Canton\|Schwyz]]                          |   160 |  908 |     11.623 |      70.739 | 0.961 | Historical significance; finance and services                              |
-| [[Switzerland/Switzerland~Cantons/Schaffhausen,Canton\|Schaffhausen]]                     |    80 |  298 |      8.542 |     100.959 | 0.949 | Industrial base; Rhine Falls tourist attraction                            |
+| [[Switzerland/Switzerland~Cantons/Schaffhausen,Canton\|Schaffhausen]]              |    80 |  298 |      8.542 |     100.959 | 0.949 | Industrial base; Rhine Falls tourist attraction                            |
 | [[Switzerland/Switzerland~Cantons/Jura,Canton\|Jura]]                              |    75 |  839 |      5.799 |      78.546 | 0.949 | Youngest canton; watchmaking and agriculture                               |
 | [[Switzerland/Switzerland~Cantons/Appenzell_Ausserrhoden\|Appenzell Ausserrhoden]] |    55 |  243 |      3.749 |      67.341 | 0.949 | Textile industry; rural landscapes                                         |
 | [[Switzerland/Switzerland~Cantons/Nidwalden\|Nidwalden]]                           |    45 |  276 |      3.310 |      74.952 | 0.961 | Aerospace industry; central location                                       |
@@ -1208,7 +1208,7 @@ has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
 
 Population in 1000s as of @2024
 
-Cities <a id="cities"></a>: 
+### Cities <a id="cities"></a>: 
 
 | City                                                                                                                              | Canton                                                                 | Pop/k |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------: |
@@ -1223,6 +1223,19 @@ Cities <a id="cities"></a>:
 | [[Switzerland/Switzerland~Cantons/Ticino/districts~Ticino/Lugano\|Lugano]]                                                                    | [[Switzerland/Switzerland~Cantons/Ticino\|Ticino]]                     |     62.615 |
 
 ^cities
+
+Cities with their canton's population and output per head, joined on the canton link <a id="cities-by-canton"></a>: 
+
+```dataview
+TABLE WITHOUT ID c.City AS City, c["Pop/k"] AS "City k", k["Pop/k"] AS "Canton k", round(100 * c["Pop/k"] / k["Pop/k"]) AS "%", k["GRDPpP/kCHF"] AS GRDPpP
+WHERE file.path = this.file.path
+FLATTEN tableRows("#^cities") AS c
+FLATTEN tableRows("#^cantons") AS k
+WHERE regexreplace(c.Canton, "[|].*$", "") = regexreplace(k.Canton, "[|].*$", "")
+SORT k["GRDPpP/kCHF"] DESC
+```
+
+Geneva and St. Gallen are missing, since their cells in the canton table are plain text, not links. 
 
 ## #has_/text_of_/abstract  
 
