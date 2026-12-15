@@ -161,7 +161,7 @@ dv_has_:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Caliber|Caliber]] 
+### #is_/same_as :: [[Caliber|Caliber]] 
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Caliber.public|Caliber.public]] 
 

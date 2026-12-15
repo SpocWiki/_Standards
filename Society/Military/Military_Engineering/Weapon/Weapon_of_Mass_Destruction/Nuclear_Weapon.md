@@ -371,7 +371,7 @@ dv_has_:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Nuclear_Weapon|Nuclear_Weapon]] 
+### #is_/same_as :: [[Nuclear_Weapon|Nuclear_Weapon]] 
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Nuclear_Weapon.public|Nuclear_Weapon.public]] 
 

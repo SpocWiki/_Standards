@@ -87,7 +87,7 @@ dv_has_:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Incendiary_Weapon|Incendiary_Weapon]] 
+### #is_/same_as :: [[Incendiary_Weapon|Incendiary_Weapon]] 
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Incendiary_Weapon.public|Incendiary_Weapon.public]] 
 

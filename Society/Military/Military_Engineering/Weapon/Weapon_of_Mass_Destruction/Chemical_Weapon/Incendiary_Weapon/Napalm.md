@@ -162,7 +162,7 @@ dv_has_:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Incendiary_Weapon/Napalm|Napalm]] 
+### #is_/same_as :: [[Napalm|Napalm]] 
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Incendiary_Weapon/Napalm.public|Napalm.public]] 
 

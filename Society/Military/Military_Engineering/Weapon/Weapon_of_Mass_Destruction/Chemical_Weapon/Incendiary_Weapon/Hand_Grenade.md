@@ -207,7 +207,7 @@ dv_has_:
 
 ## #has_/text_of_/abstract 
 
-> A grenade is a small explosive [[../../../Weapon|weapon]] typically thrown by hand (also called hand grenade), 
+> A grenade is a small explosive [[../../../../Weapon|weapon]] typically thrown by hand (also called hand grenade), 
 > but can also refer to a shell (explosive projectile) shot from the muzzle of a rifle 
 > (as a rifle grenade) or a grenade launcher. 
 > 
@@ -251,7 +251,7 @@ dv_has_:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Incendiary_Weapon/Hand_Grenade|Hand_Grenade]] 
+### #is_/same_as :: [[Hand_Grenade|Hand_Grenade]] 
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Incendiary_Weapon/Hand_Grenade.public|Hand_Grenade.public]] 
 

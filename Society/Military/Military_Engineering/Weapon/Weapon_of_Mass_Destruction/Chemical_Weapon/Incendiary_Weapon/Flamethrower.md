@@ -133,7 +133,7 @@ aliases:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Incendiary_Weapon/Flamethrower|Flamethrower]] 
+### #is_/same_as :: [[Flamethrower|Flamethrower]] 
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Incendiary_Weapon/Flamethrower.public|Flamethrower.public]] 
 

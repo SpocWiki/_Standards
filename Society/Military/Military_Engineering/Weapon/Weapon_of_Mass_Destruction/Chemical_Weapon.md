@@ -229,7 +229,7 @@ dv_has_:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Chemical_Weapon|Chemical_Weapon]] 
+### #is_/same_as :: [[Chemical_Weapon|Chemical_Weapon]] 
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Chemical_Weapon.public|Chemical_Weapon.public]] 
 

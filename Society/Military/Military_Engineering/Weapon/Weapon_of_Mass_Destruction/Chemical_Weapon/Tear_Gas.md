@@ -219,7 +219,7 @@ dv_has_:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Tear_Gas|Tear_Gas]] 
+### #is_/same_as :: [[Tear_Gas|Tear_Gas]] 
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Tear_Gas.public|Tear_Gas.public]] 
 

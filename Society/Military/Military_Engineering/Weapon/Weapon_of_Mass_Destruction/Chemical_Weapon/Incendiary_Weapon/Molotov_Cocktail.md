@@ -179,7 +179,7 @@ dv_has_:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Incendiary_Weapon/Molotov_Cocktail|Molotov_Cocktail]] 
+### #is_/same_as :: [[Molotov_Cocktail|Molotov_Cocktail]] 
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Chemical_Weapon/Incendiary_Weapon/Molotov_Cocktail.public|Molotov_Cocktail.public]] 
 

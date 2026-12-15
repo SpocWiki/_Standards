@@ -197,7 +197,7 @@ dv_has_:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Nuclear_Weapon/Thermonuclear_Weapon|Thermonuclear_Weapon]] 
+### #is_/same_as :: [[Thermonuclear_Weapon|Thermonuclear_Weapon]] 
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Nuclear_Weapon/Thermonuclear_Weapon.public|Thermonuclear_Weapon.public]] 
 

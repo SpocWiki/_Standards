@@ -75,7 +75,7 @@ Die vierte Bombe geht verloren.
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Nuclear_Weapon/Broken_Arrow|Broken_Arrow]] 
+### #is_/same_as :: [[Broken_Arrow|Broken_Arrow]] 
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Nuclear_Weapon/Broken_Arrow.public|Broken_Arrow.public]] 
 
