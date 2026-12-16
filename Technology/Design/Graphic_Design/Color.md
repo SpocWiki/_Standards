@@ -594,25 +594,29 @@ Obsidian provides 6 Color Highlighting:
 > [Wikipedia](https://en.wikipedia.org/wiki/Color) 
 
 
-### proposed Semantics 
+### Semantics 
 
 Color is a much stronger signal than Text, so you should use it to guide attention. 
 This is a proposed Semantics to apply through the whole Vault for Consistency. 
 
-| Color   |  C  |  S  |  H  | association                                                  | semantics                                   | Software               | IEC 60073                  |
-| ------- | :-: | :-: | :-: | ------------------------------------------------------------ | ------------------------------------------- | ---------------------- | -------------------------- |
-| Red     | 🔴  | 🟥  | ❤️  | ==🔴Fire, blood, danger==                                    | Critical / Failed / Blocked                 | Error / Critical       | Danger / Emergency / Fault |
-| Orange  | 🟠  | 🟧  | 🧡  | ==🟠Fire, heat, alertness==                                  | Elevated warning / Attention                | —                      | —                          |
-| Yellow  | 🟡  | 🟨  | 💛  | ==🟡Sunlight, caution==                                      | Warning / Attention required                | Warning / Pending      | Warning / Abnormal         |
-| Green   | 🟢  | 🟩  | 💚  | ==🟢Nature, vegetation, growth==                             | Completed / Valid / Healthy                 | Success / Healthy      | Safe / Normal              |
-| Blue    | 🔵  | 🟦  | 💙  | ==🔵Sky, water, calm==                                       | Information / Documented                    | Information / Neutral  | Mandatory significance     |
-| Purple  | 🟣  | 🟪  | 💜  | ==🟣Royalty, mystery, creativity==                           | Special / Experimental                      | —                      | —                          |
-| Brown   | 🟤  | 🟫  | 🤎  | ==🟤Earth, wood, soil==                                      | Archived / Historical / Legacy              | —                      | —                          |
-| White   |  ⚪  |  ⬜  | 🤍  | ==⚪Purity, emptiness, cleanliness==                          | Unknown / Unspecified / Unassigned          | Default / Background   | —                          |
-| Gray    |     |     | 🩶  | ==🩶Ash, stone, clouds, Neutrality, ambiguity, uncertainty== | Inactive / Unknown / Not evaluated          | Inactive / Unknown     | —                          |
-| Black   |  ⚫  |  ⬛  | 🖤  | ==🖤Darkness, absence, formality==                           | Inactive / Disabled / Excluded              | Disabled / Dark / Text | —                          |
-| Lt Blue |     |     | 🩵  | ==🩵Sky, ice, water, clarity==                               | Clarity, transparency, openness             |                        |                            |
-| Pink    |     |     | 🩷  | ==🩷Romance, affection, tenderness==                         | Preference, appreciation, personal affinity |                        |                            |
+| Color   |  C  |  S  |  H  | Obsidian callouts                                                     | association                                                  | semantics                                   | Software               | IEC 60073                  |
+| ------- | :-: | :-: | :-: | --------------------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------- | ---------------------- | -------------------------- |
+| Red     | 🔴  | 🟥  | ❤️  | ==🔴failure danger bug== `fail` `missing` `error`                     | ==🔴Fire, blood, danger==                                    | Critical / Failed / Blocked                 | Error / Critical       | Danger / Emergency / Fault |
+| Orange  | 🟠  | 🟧  | 🧡  | ==🟠warning question== `caution` `attention` `help` `faq`             | ==🟠Fire, heat, alertness==                                  | Elevated warning / Attention                | —                      | —                          |
+| Yellow  | 🟡  | 🟨  | 💛  | —                                                                     | ==🟡Sunlight, caution==                                      | Warning / Attention required                | Warning / Pending      | Warning / Abnormal         |
+| Green   | 🟢  | 🟩  | 💚  | ==🟢success==`check` `done`                                           | ==🟢Nature, vegetation, growth==                             | Completed / Valid / Healthy                 | Success / Healthy      | Safe / Normal              |
+| Blue    | 🔵  | 🟦  | 💙  | ==🔵note info help todo== (and any unknown type)                      | ==🔵Sky, water, calm==                                       | Information / Documented                    | Information / Neutral  | Mandatory significance     |
+| Purple  | 🟣  | 🟪  | 💜  | ==🟣example==                                                         | ==🟣Royalty, mystery, creativity==                           | Special / Experimental                      | —                      | —                          |
+| Gray    |     |     | 🩶  | `quote` `cite`                                                        | ==🩶Ash, stone, clouds, Neutrality, ambiguity, uncertainty== | Inactive / Unknown / Not evaluated          | Inactive / Unknown     | —                          |
+| Lt Blue |     |     | 🩵  | `abstract` `summary` `tldr` `tip` `hint` `important` (`--color-cyan`) | ==🩵Sky, ice, water, clarity==                               | Clarity, transparency, openness             |                        |                            |
+| Brown   | 🟤  | 🟫  | 🤎  | —                                                                     | ==🟤Earth, wood, soil==                                      | Archived / Historical / Legacy              | —                      | —                          |
+| White   |  ⚪  |  ⬜  | 🤍  | —                                                                     | ==⚪Purity, emptiness, cleanliness==                          | Unknown / Unspecified / Unassigned          | Default / Background   | —                          |
+| Black   |  ⚫  |  ⬛  | 🖤  | —                                                                     | ==🖤Darkness, absence, formality==                           | Inactive / Disabled / Excluded              | Disabled / Dark / Text | —                          |
+| Pink    |     |     | 🩷  | —                                                                     | ==🩷Romance, affection, tenderness==                         | Preference, appreciation, personal affinity |                        |                            |
+
+- **Yellow:** Obsidian has no yellow callout. `warning` is orange, so it clashes with both your Yellow/Warning row and IEC 60073. If you want yellow, brown, white, black or pink callouts, you need a CSS snippet such as `.callout[data-callout=pending] { --callout-color: var(--color-yellow); }`.
+- **Lt Blue:** I put the cyan callouts in this row. Obsidian calls the colour `--color-cyan`, not "light blue".
+- **Themes:** These are the default theme's values. A community theme can redefine `--color-*` or `--callout-*` and change the mapping.
 
 One distinction worth preserving: 
 **Gray and white should ideally have separate visual representations** if both are needed. 

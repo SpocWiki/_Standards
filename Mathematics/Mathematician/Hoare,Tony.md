@@ -86,12 +86,12 @@ aliases:
 - 찰스 앤터니 리처드 호어
 ---
 
-# [[Tony_Hoare]]  
+# [[Hoare,Tony]]  
 
 ## #has_/text_of_/abstract 
 
 > Sir Charles Antony Richard Hoare , also known as Tony Hoare or by his initials C. A. R. Hoare 
-> (; born 11 January 1934) is a British computer scientist 
+> (born 11 January 1934) is a British computer scientist 
 > who has made foundational contributions to programming languages, algorithms, 
 > operating systems, formal verification, and concurrent computing. 
 > His work earned him the Turing Award, 
@@ -193,7 +193,7 @@ aliases:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Mathematics/Mathematician/Tony_Hoare|Tony_Hoare]] 
+### #is_/same_as :: [[Hoare,Tony|Hoare,Tony]] 
 
 ### #is_/same_as :: [[/_public/Mathematics/Mathematician/Tony_Hoare.public|Tony_Hoare.public]] 
 

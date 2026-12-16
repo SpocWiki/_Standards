@@ -5,7 +5,7 @@ has_id_wikidata: Q1141011
 different_from: "[[/_Standards/WikiData/WD~Psi,1370443]]"
 ---
 
-# [[Proliferation Security Initiative]]
+# [[Proliferation_Security_Initiative]]
 
 #is_/same_as :: [[WD~Proliferation Security Initiative,1141011|WD~Proliferation Security Initiative,1141011]]
 #is_/similar_to :: [[Nuclear Proliferation]]
@@ -37,7 +37,7 @@ because the Graphics Chips can be created only in a handful of Fabs/Foundries.
 
 ## Confidential Links & Embeds:
 
-### #is_/same_as :: [[/_Standards/Society/Military/Military_Engineering/Weapon/Weapon_of_Mass_Destruction/Proliferation Security Initiative|Proliferation Security Initiative]]
+### #is_/same_as :: [[Proliferation_Security_Initiative|Proliferation_Security_Initiative]]
 
 ### #is_/same_as :: [[/_public/Society/Military/Military_Engineering/Weapon/Weapon_of_Mass_Destruction/Proliferation Security Initiative.public|Proliferation Security Initiative.public]]
 

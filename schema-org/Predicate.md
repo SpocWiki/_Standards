@@ -92,6 +92,84 @@ you can promote consistent Naming.
 
 Derived from [Schema.org](https://schema.org/docs/developers.html) 
 
+```dataviewjs
+// Scope: '' = whole vault, or a Dataview source such as '"Projects"' or '#tag'
+const source = '';
+const minTotal = 10;                     // show rows with totalCount > 9
+const path = 'property-types.tsv';       // export target, relative to the vault root
+const kinds = ['text', 'list', 'number', 'checkbox', 'date', 'datetime', 'empty', 'object'];
+const listTypes = new Set(['multitext', 'tags', 'aliases']);
+const mtm = app.metadataTypeManager;
+
+// Obsidian property type of one raw YAML value
+const kindOf = v => {
+  if (v === null || v === undefined || v === '') return 'empty';
+  if (Array.isArray(v)) return 'list';
+  if (typeof v === 'boolean') return 'checkbox';
+  if (typeof v === 'number') return 'number';
+  if (v instanceof Date) return 'date';
+  if (typeof v === 'object') return 'object';
+  const s = String(v);
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return 'date';
+  if (/^\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}/.test(s)) return 'datetime';
+  return 'text';
+};
+
+// Type assigned in Properties view (types.json), normalised to the kinds above
+const assignedOf = key => {
+  const k = key.toLowerCase();
+  const t = mtm?.getAssignedType?.(k) ?? mtm?.types?.[k]?.type ?? '';
+  return listTypes.has(t) ? 'list' : t;
+};
+
+// Count values per property and type
+const stats = new Map();
+for (const page of dv.pages(source)) {
+  const fm = app.metadataCache.getCache(page.file.path)?.frontmatter;
+  if (!fm) continue;
+  for (const [key, value] of Object.entries(fm)) {
+    if (key === 'position' && value?.start) continue; // older Obsidian: internal field
+    const id = key.toLowerCase();                     // Obsidian property names ignore case
+    const row = stats.get(id) ?? { name: key, ...Object.fromEntries(kinds.map(k => [k, 0])) };
+    row[kindOf(value)]++;
+    stats.set(id, row);
+  }
+}
+
+// Build rows: totalCount = sum over all type columns
+const all = [...stats.values()].map(r => {
+  const totalCount = kinds.reduce((n, k) => n + r[k], 0);
+  const assigned = assignedOf(r.name);
+  const mismatch = assigned
+    ? kinds.filter(k => k !== 'empty' && k !== assigned).reduce((n, k) => n + r[k], 0)
+    : '';
+  return { name: r.name, totalCount, counts: kinds.map(k => r[k] || ''), mismatch: mismatch || '', assigned };
+});
+const shown = all
+  .filter(r => r.totalCount >= minTotal)
+  .sort((a, b) => b.totalCount - a.totalCount || a.name.localeCompare(b.name));
+const rows = shown.map(r => [r.name, r.totalCount, ...r.counts, r.mismatch, r.assigned]);
+const header = ['Property', 'totalCount', ...kinds, 'Mismatch', 'Assigned'];
+
+dv.paragraph(`${shown.length} of ${all.length} properties with totalCount > ${minTotal - 1}`);
+dv.table(header, rows);
+
+// TSV export: quote a cell only when it holds a tab or line break, doubling inner quotes
+const cell = v => {
+  const s = String(v ?? '');
+  return /[\t\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+};
+const tsv = [header, ...rows].map(r => r.map(cell).join('\t')).join('\n') + '\n';
+
+const btn = dv.el('button', `Export ${rows.length} rows to ${path}`);
+btn.onclick = async () => {
+  await app.vault.adapter.write(path, tsv);
+  await navigator.clipboard.writeText(tsv);
+  btn.textContent = `Wrote ${rows.length} rows to ${path} (also on clipboard) at ${new Date().toLocaleTimeString()}`;
+};
+```
+
+
 
 ## Confidential Links & Embeds: 
 
