@@ -92,22 +92,30 @@ you can promote consistent Naming.
 
 Derived from [Schema.org](https://schema.org/docs/developers.html) 
 
+
 ```dataviewjs
 // Scope: '' = whole vault, or a Dataview source such as '"Projects"' or '#tag'
 const source = '';
 const minTotal = 10;                     // show rows with totalCount > 9
 const path = 'property-types.tsv';       // export target, relative to the vault root
-const kinds = ['text', 'list', 'number', 'checkbox', 'date', 'datetime', 'empty', 'object'];
+const kinds = ['text', 'list', 'number', 'checkbox', 'date', 'datetime', 'link', 'duration', 'empty', 'object'];
 const listTypes = new Set(['multitext', 'tags', 'aliases']);
 const mtm = app.metadataTypeManager;
 
-// Obsidian property type of one raw YAML value
+// Dataview's key normalisation (canonicalizeVarName): whitespace -> '-', drop other symbols, lowercase
+const canon = k => k.replace(/\s/gu, '-')
+  .replace(/[^0-9\p{Letter}_\-\p{Extended_Pictographic}]/gu, '').toLocaleLowerCase();
+
+// Type of one value: raw YAML (frontmatter) or Dataview-parsed (inline)
 const kindOf = v => {
   if (v === null || v === undefined || v === '') return 'empty';
-  if (Array.isArray(v)) return 'list';
+  if (Array.isArray(v) || (typeof v?.array === 'function' && Array.isArray(v.values))) return 'list';
   if (typeof v === 'boolean') return 'checkbox';
   if (typeof v === 'number') return 'number';
   if (v instanceof Date) return 'date';
+  if (v?.isLuxonDateTime) return (v.hour || v.minute || v.second) ? 'datetime' : 'date';
+  if (v?.isLuxonDuration) return 'duration';
+  if (typeof v?.markdown === 'function' && v.path !== undefined) return 'link';
   if (typeof v === 'object') return 'object';
   const s = String(v);
   if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return 'date';
@@ -122,36 +130,50 @@ const assignedOf = key => {
   return listTypes.has(t) ? 'list' : t;
 };
 
-// Count values per property and type
 const stats = new Map();
+const count = (key, value, origin) => {
+  const id = key.toLowerCase();                      // Obsidian property names ignore case
+  const row = stats.get(id) ?? { name: key, fm: 0, inline: 0, mismatch: 0, ...Object.fromEntries(kinds.map(k => [k, 0])) };
+  const kind = kindOf(value);
+  row[kind]++;
+  row[origin]++;
+  if (origin === 'fm') {
+    const assigned = assignedOf(key);
+    if (assigned && kind !== 'empty' && kind !== assigned) row.mismatch++;
+  }
+  stats.set(id, row);
+};
+
 for (const page of dv.pages(source)) {
-  const fm = app.metadataCache.getCache(page.file.path)?.frontmatter;
-  if (!fm) continue;
+  // Frontmatter: raw YAML from Obsidian's cache
+  const fm = app.metadataCache.getCache(page.file.path)?.frontmatter ?? {};
+  const fmKeys = new Set();
   for (const [key, value] of Object.entries(fm)) {
     if (key === 'position' && value?.start) continue; // older Obsidian: internal field
-    const id = key.toLowerCase();                     // Obsidian property names ignore case
-    const row = stats.get(id) ?? { name: key, ...Object.fromEntries(kinds.map(k => [k, 0])) };
-    row[kindOf(value)]++;
-    stats.set(id, row);
+    fmKeys.add(key).add(canon(key));
+    count(key, value, 'fm');
+  }
+  // Inline fields: Dataview page keys that are not frontmatter, raw keys only
+  const keys = Object.keys(page).filter(k => k !== 'file' && !fmKeys.has(k));
+  for (const key of keys) {
+    const isNormalisedCopy = keys.some(other => other !== key && canon(other) === key);
+    if (!isNormalisedCopy) count(key, page[key], 'inline');
   }
 }
 
-// Build rows: totalCount = sum over all type columns
-const all = [...stats.values()].map(r => {
-  const totalCount = kinds.reduce((n, k) => n + r[k], 0);
-  const assigned = assignedOf(r.name);
-  const mismatch = assigned
-    ? kinds.filter(k => k !== 'empty' && k !== assigned).reduce((n, k) => n + r[k], 0)
-    : '';
-  return { name: r.name, totalCount, counts: kinds.map(k => r[k] || ''), mismatch: mismatch || '', assigned };
-});
+const all = [...stats.values()].map(r => ({
+  ...r,
+  totalCount: kinds.reduce((n, k) => n + r[k], 0),
+  source: r.fm && r.inline ? 'fm+inline' : r.fm ? 'fm' : 'inline',
+  assigned: assignedOf(r.name),
+}));
 const shown = all
   .filter(r => r.totalCount >= minTotal)
   .sort((a, b) => b.totalCount - a.totalCount || a.name.localeCompare(b.name));
-const rows = shown.map(r => [r.name, r.totalCount, ...r.counts, r.mismatch, r.assigned]);
-const header = ['Property', 'totalCount', ...kinds, 'Mismatch', 'Assigned'];
+const header = ['Property', 'totalCount', 'Query key', ...kinds, 'Mismatch', 'Source', 'Assigned'];
+const rows = shown.map(r => [r.name, r.totalCount, canon(r.name), ...kinds.map(k => r[k] || ''), r.mismatch || '', r.source, r.assigned]);
 
-dv.paragraph(`${shown.length} of ${all.length} properties with totalCount > ${minTotal - 1}`);
+dv.paragraph(`${shown.length} of ${all.length} fields with totalCount > ${minTotal - 1}`);
 dv.table(header, rows);
 
 // TSV export: quote a cell only when it holds a tab or line break, doubling inner quotes
@@ -169,6 +191,10 @@ btn.onclick = async () => {
 };
 ```
 
+
+
+
+#has_/Pros 
 
 
 ## Confidential Links & Embeds: 
