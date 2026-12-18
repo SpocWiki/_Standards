@@ -58,7 +58,7 @@ aliases:
 - 林登約翰遜
 - 린든 B. 존슨
 has_id_wikidata: Q9640
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

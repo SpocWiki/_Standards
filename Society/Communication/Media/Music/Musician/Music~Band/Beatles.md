@@ -180,7 +180,7 @@ topic_s_main_Wikimedia_portal: '[[/_Standards/WikiData/WD~Portal_The_Beatles,133
 wears: '[[/_Standards/WikiData/WD~Beatle_boot,2911851|WD~Beatle_boot,2911851]]'
 work_period_end_: 1970-04-10T00:00:00Z
 work_period_start_: 1960-01-01T00:00:00Z
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

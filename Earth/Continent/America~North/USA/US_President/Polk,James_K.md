@@ -51,7 +51,7 @@ aliases:
 - 詹姆斯·诺克斯·波尔克
 - 제임스 K. 포크
 has_id_wikidata: Q11891
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

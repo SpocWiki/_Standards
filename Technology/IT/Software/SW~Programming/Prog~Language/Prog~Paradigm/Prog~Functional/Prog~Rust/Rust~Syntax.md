@@ -2,7 +2,7 @@
 aliases:
   - Rust~Syntax
   - ''
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

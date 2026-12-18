@@ -73,7 +73,7 @@ aliases:
 has_id_wikidata: Q25497
 title:
   Bovidae: ''
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

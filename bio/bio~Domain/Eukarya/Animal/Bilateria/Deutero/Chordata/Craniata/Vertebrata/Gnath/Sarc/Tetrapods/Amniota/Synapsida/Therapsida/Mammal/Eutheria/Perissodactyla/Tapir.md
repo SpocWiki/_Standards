@@ -57,7 +57,7 @@ aliases:
 - 貘屬
 - 맥
 has_id_wikidata: Q128001
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

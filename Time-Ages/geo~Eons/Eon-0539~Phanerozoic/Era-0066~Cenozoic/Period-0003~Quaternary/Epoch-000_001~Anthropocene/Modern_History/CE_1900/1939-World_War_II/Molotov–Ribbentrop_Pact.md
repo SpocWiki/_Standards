@@ -120,7 +120,7 @@ effective_date: 1939-08-31T00:00:00Z
 point_in_time: 1939-08-23T00:00:00Z
 start_time: 1939-08-23T00:00:00Z
 inception: 1939-01-01T00:00:00Z
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

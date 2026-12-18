@@ -45,7 +45,7 @@ aliases:
 - 柯立芝
 - 캘빈 쿨리지
 has_id_wikidata: Q36023
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

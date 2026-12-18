@@ -4,7 +4,7 @@ aliases:
   - Mihaly Robert Csikszentmihalyi
   - Mihaly Csikszentmihalyi
   - Csikszentmihalyi
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Csikszentmihalyi,Mihaly
 title: Csikszentmihalyi,Mihaly

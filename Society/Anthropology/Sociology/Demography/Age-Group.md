@@ -2,7 +2,7 @@
 aliases:
   - Population-Groups
   - ""
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

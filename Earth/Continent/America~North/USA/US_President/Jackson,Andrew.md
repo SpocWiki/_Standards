@@ -51,7 +51,7 @@ aliases:
 - 安祖積遜
 - 앤드루 잭슨
 has_id_wikidata: Q11817
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

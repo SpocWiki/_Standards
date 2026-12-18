@@ -130,7 +130,7 @@ aliases:
 - "\U00010344\U00010334\U00010345\U00010330\U0001033D\U00010349\U0001033C\U0001033E\U00010330"
 has_id_wikidata: Q11398
 Commons_category: Taxonomy
-confidential: private
+confidential: public
 cssclasses:
 - note
 - private

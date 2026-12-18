@@ -1,6 +1,6 @@
 ---
 aliases:
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

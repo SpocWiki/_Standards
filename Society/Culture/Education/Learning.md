@@ -153,7 +153,7 @@ MeSH_tree_code:
 - F02.784.629.529
 Commons_category: Learning
 Krugosvet_article_archived_: nauka_i_tehnika/biologiya/NAUCHENIE.html
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

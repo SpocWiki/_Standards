@@ -14,7 +14,7 @@ aliases:
   - rdfs~subPropertyOf
   - is sub property of
   - "{ newTitle: }":
-confidential: private
+confidential: public
 cssclasses:
   - Predicate
   - Relation

@@ -60,7 +60,7 @@ aliases:
 - 죠지 H. W. 부쉬
 - "\U00010333\U0001033E\U00010330\U0001033F\U00010342\U00010333\U00010336 \U00010337.\U00010345. \U00010331\U0001033F\U00010343\U0001033E"
 has_id_wikidata: Q23505
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

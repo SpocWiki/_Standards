@@ -313,7 +313,7 @@ image: http://commons.wikimedia.org/wiki/Special:FilePath/Doutielt3.jpg
 P8189: 987007283124505200
 Wolfram_Language_entity_code: Entity["HistoricalEvent", "BlackDeath"]
 Krugosvet_article: istoriya/CHERNAYA_SMERT.html
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: 1346-Black_Death+1353
 title: 1346-Black_Death+1353

@@ -1,7 +1,7 @@
 ---
 aliases:
   - Brizendine,Louann
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Brizendine,Louann
 title: Brizendine,Louann

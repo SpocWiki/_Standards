@@ -89,7 +89,7 @@ aliases:
 has_id_wikidata: Q35277
 Colon_Classification: R3
 Commons_category: Metaphysics
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

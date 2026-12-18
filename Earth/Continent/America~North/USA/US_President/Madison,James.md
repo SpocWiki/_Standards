@@ -52,7 +52,7 @@ aliases:
 - 詹姆斯·麥迪遜
 - 제임스 매디슨
 has_id_wikidata: Q11813
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

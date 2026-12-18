@@ -48,7 +48,7 @@ aliases:
 - 詹姆斯·布坎南
 - 제임스 뷰캐넌
 has_id_wikidata: Q12325
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

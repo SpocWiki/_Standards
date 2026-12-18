@@ -2,7 +2,7 @@
 aliases:
   - Structure~Switch
   - ''
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

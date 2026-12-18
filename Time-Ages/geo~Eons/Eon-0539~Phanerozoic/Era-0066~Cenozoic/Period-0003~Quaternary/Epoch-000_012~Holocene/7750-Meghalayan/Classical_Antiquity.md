@@ -84,7 +84,7 @@ aliases:
 - 고전 고대
 has_id_wikidata: Q486761
 Commons_category: Ancient history
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

@@ -129,7 +129,7 @@ aliases:
 - 电影导演
 - 電影導演
 - 영화 감독
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

@@ -40,7 +40,7 @@ aliases:
   - 最後通牒賽局
   - 최후통첩 게임
   - Ultimatum_Game
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Ultimatum_Game
 title: Ultimatum_Game

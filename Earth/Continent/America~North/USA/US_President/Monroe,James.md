@@ -42,7 +42,7 @@ aliases:
 - 詹姆斯·门罗
 - 제임스 먼로
 has_id_wikidata: Q11815
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

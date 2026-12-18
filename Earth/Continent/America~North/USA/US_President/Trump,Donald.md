@@ -81,7 +81,7 @@ aliases:
 - 도널드 트럼프
 - "\U00010333\U00010330\U0001033F\U0001033D\U00010330\U0001033B\U00010333 \U00010344\U00010342\U00010330\U0001033C\U00010340"
 has_id_wikidata: Q22686
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

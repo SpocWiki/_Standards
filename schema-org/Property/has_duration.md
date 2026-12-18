@@ -8,7 +8,7 @@ aliases:
   - has duration
 Unicode_character: ⏱️
 icon: luc_timer_reset
-confidential: private
+confidential: public
 cssclasses:
   - Predicate
   - Duration

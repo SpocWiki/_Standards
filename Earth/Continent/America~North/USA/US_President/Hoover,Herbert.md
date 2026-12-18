@@ -44,7 +44,7 @@ aliases:
 - 赫伯特·胡佛
 - 허버트 후버
 has_id_wikidata: Q35236
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

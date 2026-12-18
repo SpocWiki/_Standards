@@ -73,7 +73,7 @@ aliases:
 - 로널드 레이건
 - "\U00010342\U00010349\U0001033D\U00010330\U0001033B\U00010333 \U00010342\U00010334\U00010330\U00010332\U00010330\U0001033D"
 has_id_wikidata: Q9960
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

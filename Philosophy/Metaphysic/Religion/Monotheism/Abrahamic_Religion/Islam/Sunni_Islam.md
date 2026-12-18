@@ -340,7 +340,7 @@ dv_has_:
     zh-hant: 遜尼派
     zh-hk: 遜尼派
     zh-tw: 遜尼派
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Sunni_Islam
 title: Sunni_Islam

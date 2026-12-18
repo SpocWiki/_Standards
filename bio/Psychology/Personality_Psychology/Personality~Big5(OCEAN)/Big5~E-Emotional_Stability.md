@@ -24,7 +24,7 @@ aliases:
 - 宁静
 - 寧靜
 - 放下
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

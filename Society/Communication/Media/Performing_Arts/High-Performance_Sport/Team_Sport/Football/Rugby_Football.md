@@ -77,7 +77,7 @@ aliases:
 - 欖球類運動
 - 럭비
 has_id_wikidata: Q5378
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

@@ -2,7 +2,7 @@
 aliases:
   - ''
   - SW~Discourse
-confidential: private
+confidential: public
 cssclasses: ''
 has_creator: '[[Atwood~Jeff]]'
 has_location_created: ''

@@ -205,7 +205,7 @@ dv_has_:
     zh_cn: 软骨鱼纲
     zh_hans: 软骨鱼纲
     zh_tw: 軟骨魚綱
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Cartilaginous_Fish
 title: Cartilaginous_Fish

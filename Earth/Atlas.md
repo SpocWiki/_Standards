@@ -60,7 +60,7 @@ aliases:
 - 地圖集
 - 지도책
 has_id_wikidata: Q162827
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

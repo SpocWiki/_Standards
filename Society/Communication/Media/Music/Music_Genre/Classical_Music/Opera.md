@@ -120,7 +120,7 @@ subreddit: opera
 PhilPapers_topic: opera
 image: http://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Paolo%20Pannini%20-%20F%C3%AAte%20musicale%20-%201747.jpg
 equivalent_class: http://dbpedia.org/ontology/Opera
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

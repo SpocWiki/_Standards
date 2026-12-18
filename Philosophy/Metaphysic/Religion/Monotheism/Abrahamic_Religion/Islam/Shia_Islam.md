@@ -310,7 +310,7 @@ dv_has_:
     zh-hans: 什叶派
     zh-hant: 什葉派
     zh-tw: 什葉派
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Shia_Islam
 title: Shia_Islam

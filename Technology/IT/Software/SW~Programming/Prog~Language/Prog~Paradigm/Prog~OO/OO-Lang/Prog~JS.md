@@ -119,7 +119,7 @@ pronunciation_audio:
 logo_image: http://commons.wikimedia.org/wiki/Special:FilePath/Unofficial%20JavaScript%20logo%202.svg
 Stack_Exchange_tag: https://stackoverflow.com/tags/javascript
 official_website: https://www.ecma-international.org/publications-and-standards/standards/ecma-262/
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

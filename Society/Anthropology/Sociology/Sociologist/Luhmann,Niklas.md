@@ -136,7 +136,7 @@ dv_has_:
     tr: Niklas Luhmann
     uk: Ніклас Луман
     zh: 尼克拉斯·卢曼
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Luhmann,Niklas
 title: Luhmann,Niklas

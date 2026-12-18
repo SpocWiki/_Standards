@@ -4,7 +4,7 @@ aliases:
   - ''
   - Praunheim,Rosa_von
   - Praunheim,Rosa von
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

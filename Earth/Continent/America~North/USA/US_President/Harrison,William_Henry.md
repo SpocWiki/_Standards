@@ -48,7 +48,7 @@ aliases:
 - 威廉亨利哈里臣
 - 윌리엄 헨리 해리슨
 has_id_wikidata: Q11869
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

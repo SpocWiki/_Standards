@@ -57,7 +57,7 @@ aliases:
 - 老亞當斯
 - 존 애덤스
 has_id_wikidata: Q11806
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

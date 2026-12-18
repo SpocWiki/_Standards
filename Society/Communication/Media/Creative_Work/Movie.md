@@ -3,7 +3,7 @@ aliases:
   - movie
   - Movie
   - is_a_movie
-confidential: private
+confidential: public
 cssclasses:
   - Type
   - private

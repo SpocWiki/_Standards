@@ -94,7 +94,7 @@ based_on:
 - '[[/_Standards/WikiData/WD~private_property,555911|WD~private_property,555911]]'
 - '[[/_Standards/WikiData/WD~economic_profit,26911|WD~economic_profit,26911]]'
 Commons_category: Capitalism
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

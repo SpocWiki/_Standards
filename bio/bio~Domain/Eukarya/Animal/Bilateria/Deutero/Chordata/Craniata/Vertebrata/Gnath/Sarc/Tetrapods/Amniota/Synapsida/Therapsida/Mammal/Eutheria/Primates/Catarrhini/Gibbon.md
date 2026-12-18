@@ -100,7 +100,7 @@ MeSH_tree_code: B01.050.150.900.649.313.988.400.112.420
 UMLS_CUI:
 - C0085234
 - C0086979
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

@@ -49,7 +49,7 @@ aliases:
 - 马丁·范布伦
 - 마틴 밴 뷰런
 has_id_wikidata: Q11820
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

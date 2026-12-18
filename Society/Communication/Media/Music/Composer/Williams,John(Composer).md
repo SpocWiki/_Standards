@@ -38,7 +38,7 @@ aliases:
 - 约翰·威廉斯
 - 존 윌리엄스
 has_id_wikidata: Q131285
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

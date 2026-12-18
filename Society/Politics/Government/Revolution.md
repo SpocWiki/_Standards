@@ -93,7 +93,7 @@ aliases:
   - 革命
   - 혁명
   - Revolution
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

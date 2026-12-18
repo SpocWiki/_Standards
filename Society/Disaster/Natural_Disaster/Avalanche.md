@@ -141,7 +141,7 @@ UMLS_CUI: C0337014
 U_S_National_Archives_Identifier: 10640731
 video:
 - http://commons.wikimedia.org/wiki/Special:FilePath/Avalanche%20on%20Mount%20Rainier.webm
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

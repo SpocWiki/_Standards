@@ -70,7 +70,7 @@ child:
 Commons_category: Frank Lloyd Wright
 Commons_Creator_page: Frank Lloyd Wright
 Commons_gallery: Frank Lloyd Wright
-confidential: private
+confidential: public
 copyright_representative: '[[/_Standards/WikiData/WD~reproduction_right_represented_by_CISAC-member,71528227|WD~reproduction_right_represented_by_CISAC-member,71528227]]'
 copyright_status_as_a_creator: '[[/_Standards/WikiData/WD~works_protected_by_copyrights,73555012|WD~works_protected_by_copyrights,73555012]]'
 country_of_citizenship: '[[/_Standards/WikiData/WD~United_States,30|WD~United_States,30]]'

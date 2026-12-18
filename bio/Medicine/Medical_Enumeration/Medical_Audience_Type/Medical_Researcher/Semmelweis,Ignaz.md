@@ -40,7 +40,7 @@ aliases:
 - 伊格納茲·菲利普·塞麥爾維斯
 - 伊格纳兹·塞麦尔维斯
 - 이그나츠 제멜바이스
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

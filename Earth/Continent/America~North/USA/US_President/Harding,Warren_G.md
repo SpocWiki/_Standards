@@ -45,7 +45,7 @@ aliases:
 - 沃伦·盖玛利尔·哈定
 - 워런 G. 하딩
 has_id_wikidata: Q35286
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

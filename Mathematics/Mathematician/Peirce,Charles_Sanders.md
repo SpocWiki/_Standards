@@ -37,7 +37,7 @@ aliases:
 - 查尔斯·桑德斯·皮尔士
 - 查爾斯·桑德斯·皮爾士
 - 찰스 샌더스 퍼스
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

@@ -49,7 +49,7 @@ Commons_category: Bashkirian
 coordinate_location: Point(-114.7778 36.7333)
 sRGB_color_hex_triplet: 99C2B5
 start_time: -323200000-01-01T00:00:00Z
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

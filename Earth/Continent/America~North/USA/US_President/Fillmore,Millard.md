@@ -40,7 +40,7 @@ aliases:
 - 米勒德菲爾莫爾
 - 밀러드 필모어
 has_id_wikidata: Q12306
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

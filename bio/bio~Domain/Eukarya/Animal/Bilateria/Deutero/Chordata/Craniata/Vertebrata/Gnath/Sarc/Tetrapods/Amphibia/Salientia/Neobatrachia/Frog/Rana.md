@@ -4,7 +4,7 @@ aliases:
   - Rana
 title:
   Rana: ''
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

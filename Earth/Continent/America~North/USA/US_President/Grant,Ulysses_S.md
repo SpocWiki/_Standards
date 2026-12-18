@@ -56,7 +56,7 @@ aliases:
 - 율리시스 S. 그랜트
 - "\U0001033F\U0001033B\U00010339\U00010343\U00010343\U00010339\U00010343 \U00010343. \U00010332\U00010342\U00010330\U0001033D\U00010344"
 has_id_wikidata: Q34836
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

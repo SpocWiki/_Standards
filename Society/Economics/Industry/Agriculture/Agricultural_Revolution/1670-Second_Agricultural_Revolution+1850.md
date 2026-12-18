@@ -24,7 +24,7 @@ aliases:
 - การปฏิวัติเกษตรกรรมในอังกฤษ
 - イギリス農業革命
 - 英國農業革命
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

@@ -176,7 +176,7 @@ used_by:
 - '[[/_Standards/WikiData/WD~typing_hand,65768893|WD~typing_hand,65768893]]'
 Wikidata_property: writing system
 Wolfram_Language_entity_type: WritingScript
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

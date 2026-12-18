@@ -56,7 +56,7 @@ aliases:
 - 国富论
 - 國富論
 - 국부론
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

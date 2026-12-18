@@ -39,7 +39,7 @@ aliases:
 - 富蘭克林皮爾斯
 - 프랭클린 피어스
 has_id_wikidata: Q12312
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

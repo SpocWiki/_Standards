@@ -33,7 +33,7 @@ dv_is_same_as:
   - "[[/_private/schema-org/Relation/has/has_result_negative.private|has_result_negative.private]]"
   - "[[/_personal/schema-org/Relation/has/has_result_negative.personal|has_result_negative.personal]]"
   - "[[/_secret/schema-org/Relation/has/has_result_negative.secret|has_result_negative.secret]]"
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

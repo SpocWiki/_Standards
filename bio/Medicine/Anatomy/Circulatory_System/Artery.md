@@ -114,7 +114,7 @@ P8189: 987007294976705171
 Krugosvet_article: BBCbitesize.com
 UMLS_CUI: C0003842
 MeSH_tree_code: A07.015.114
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

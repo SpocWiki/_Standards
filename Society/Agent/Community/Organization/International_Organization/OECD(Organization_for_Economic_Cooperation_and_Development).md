@@ -185,7 +185,7 @@ DPLA_subject_term: Organisation for Economic Co-operation and Development
 image: http://commons.wikimedia.org/wiki/Special:FilePath/Au%C3%9Fenministerin%20Karin%20Kneissl%20nimmt%20am%20Ministerial%20Council%20Meeting%20der%20OECD%20in%20Paris%20teil.%20%2827619529467%29.jpg
 logo_image: http://commons.wikimedia.org/wiki/Special:FilePath/OECD%20logo.svg
 locator_map_image: http://commons.wikimedia.org/wiki/Special:FilePath/OECD%20member%20states%20map.svg
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

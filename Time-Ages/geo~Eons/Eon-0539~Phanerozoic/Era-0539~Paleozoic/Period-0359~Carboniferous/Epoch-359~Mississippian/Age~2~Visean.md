@@ -41,7 +41,7 @@ aliases:
 - 韦宪期
 has_id_wikidata: Q647290
 ischart: MiddleMississippian
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

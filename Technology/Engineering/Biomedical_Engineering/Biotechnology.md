@@ -94,7 +94,7 @@ aliases:
 - 生物科技
 - 생명공학기술
 has_id_wikidata: Q7108
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

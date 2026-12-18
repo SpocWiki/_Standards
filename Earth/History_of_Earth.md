@@ -203,7 +203,7 @@ dv_has_:
     zh_hk: 地球歷史
     zh_sg: 地球历史
     zh_tw: 地球歷史
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: History_of_Earth
 title: History_of_Earth

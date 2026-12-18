@@ -79,7 +79,7 @@ aliases:
 - 正規分布
 - 정규 분포
 has_id_wikidata: Q133871
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

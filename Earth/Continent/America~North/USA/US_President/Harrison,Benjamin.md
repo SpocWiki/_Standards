@@ -46,7 +46,7 @@ aliases:
 - 벤쟈민 해리슨
 - 벤저민 해리슨
 has_id_wikidata: Q35678
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

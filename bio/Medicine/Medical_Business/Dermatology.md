@@ -65,7 +65,7 @@ aliases:
 - 皮膚科学
 - 피부과
 has_id_wikidata: Q171171
-confidential: private
+confidential: public
 cssclasses:
 - Type
 - private

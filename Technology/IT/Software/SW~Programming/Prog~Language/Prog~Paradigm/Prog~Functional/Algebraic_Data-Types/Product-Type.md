@@ -3,7 +3,7 @@ aliases:
   - Product-Type
   - record(IT)
   - struct
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

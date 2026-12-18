@@ -72,7 +72,7 @@ dv_has_:
     zh_hk: 拉爾夫·巴克希
     zh_sg: 拉尔夫·巴克希
     zh_tw: 拉爾夫·巴克希
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

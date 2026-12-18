@@ -45,7 +45,7 @@ aliases:
 - 麥金利
 - 윌리엄 매킨리
 has_id_wikidata: Q35041
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

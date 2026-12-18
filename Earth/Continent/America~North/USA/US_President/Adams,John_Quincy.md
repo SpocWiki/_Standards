@@ -53,7 +53,7 @@ aliases:
 - 존 퀸시 애덤스
 - 죤 퀸씨 아담즈
 has_id_wikidata: Q11816
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

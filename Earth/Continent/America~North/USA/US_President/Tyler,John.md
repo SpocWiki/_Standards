@@ -45,7 +45,7 @@ aliases:
 - 约翰·泰勒
 - 존 타일러
 has_id_wikidata: Q11881
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

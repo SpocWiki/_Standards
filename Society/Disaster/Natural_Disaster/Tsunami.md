@@ -123,7 +123,7 @@ U_S_National_Archives_Identifier: 10648584
 video:
 - http://commons.wikimedia.org/wiki/Special:FilePath/NOAA%20Tsunami%20Animation-2016.webm
 - http://commons.wikimedia.org/wiki/Special:FilePath/Tsunami%2020110311%20Kita-Ibaraki%20Japan.ogv
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

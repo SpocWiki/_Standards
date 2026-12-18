@@ -60,7 +60,7 @@ aliases:
 - 外向性与内向性
 - 外向性與內向性
 - 외향성과 내향성
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

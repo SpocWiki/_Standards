@@ -108,7 +108,7 @@ aliases:
 - 허구
 has_id_wikidata: Q8253
 Commons_category: Fiction
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

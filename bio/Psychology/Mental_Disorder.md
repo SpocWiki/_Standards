@@ -188,7 +188,7 @@ UMLS_CUI:
 - C0029516
 - C0376338
 - C4046029
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

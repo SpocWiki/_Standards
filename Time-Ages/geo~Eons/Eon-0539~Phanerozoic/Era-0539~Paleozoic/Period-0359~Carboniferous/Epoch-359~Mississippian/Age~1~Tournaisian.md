@@ -35,7 +35,7 @@ aliases:
 - 杜内期
 has_id_wikidata: Q940381
 ischart: LowerMississippian
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

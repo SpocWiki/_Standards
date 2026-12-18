@@ -1,7 +1,7 @@
 ---
 aliases:
   - CC-Licenses
-confidential: private
+confidential: public
 cssclasses: ''
 draft: false
 expiryDate: ''

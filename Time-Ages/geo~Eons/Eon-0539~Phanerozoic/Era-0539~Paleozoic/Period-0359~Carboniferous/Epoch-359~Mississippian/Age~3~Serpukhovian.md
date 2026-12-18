@@ -36,7 +36,7 @@ aliases:
 - 谢尔普霍夫期
 has_id_wikidata: Q1068088
 ischart: UpperMississippian
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

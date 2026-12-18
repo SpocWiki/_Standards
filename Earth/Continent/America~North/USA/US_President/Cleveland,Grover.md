@@ -45,7 +45,7 @@ aliases:
 - 格羅弗克里夫蘭
 - 그로버 클리블랜드
 has_id_wikidata: Q35171
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

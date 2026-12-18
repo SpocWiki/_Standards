@@ -74,7 +74,7 @@ aliases:
 - 新石器革命
 - 신석기 문화
 has_id_wikidata: Q180548
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

@@ -28,7 +28,7 @@ aliases:
 - 經驗開放度
 - 经验开放性
 - 경험 개방성
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

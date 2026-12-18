@@ -3,7 +3,7 @@ aliases:
   - StackOverflow-Question
   - ''
   - StackOverflow~Question
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

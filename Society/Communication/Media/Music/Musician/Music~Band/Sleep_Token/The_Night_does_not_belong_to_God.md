@@ -3,7 +3,7 @@ aliases:
   - The_Night_does_not_belong_to_God
   - ''
   - The Night does not belong to God
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

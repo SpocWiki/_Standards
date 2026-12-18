@@ -108,7 +108,7 @@ Baidu_Tieba_name: 奥斯卡
 Commons_category: Academy Awards
 Commons_gallery: Academy Awards
 conferred_by: '[[/_Standards/WikiData/WD~Academy_of_Motion_Picture_Arts_and_Sciences,212329|WD~Academy_of_Motion_Picture_Arts_and_Sciences,212329]]'
-confidential: private
+confidential: public
 country: '[[/_Standards/WikiData/WD~United_States,30|WD~United_States,30]]'
 cssclasses:
 - private

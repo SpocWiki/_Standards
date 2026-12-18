@@ -61,7 +61,7 @@ aliases:
 - 杜魯門
 - 해리 S. 트루먼
 has_id_wikidata: Q11613
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

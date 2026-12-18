@@ -47,7 +47,7 @@ aliases:
 - 拉瑟福德伯查德海斯
 - 러더퍼드 B. 헤이스
 has_id_wikidata: Q35686
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

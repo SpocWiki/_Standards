@@ -15,7 +15,7 @@ aliases:
 - アビイ・ロード
 - 艾比路
 - 阿比路
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

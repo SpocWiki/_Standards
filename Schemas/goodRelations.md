@@ -2,7 +2,7 @@
 aliases:
 - goodRelations
 - ''
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

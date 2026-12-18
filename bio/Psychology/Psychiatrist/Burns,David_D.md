@@ -3,7 +3,7 @@ aliases:
   - Burns,David_D
   - David D. Burns
 has_id_wikidata: Q5232764
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Burns,David_D
 title: Burns,David_D

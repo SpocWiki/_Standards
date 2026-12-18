@@ -3,7 +3,7 @@ aliases:
   - Arthur,Chester_A
   - ""
   - Arthur,Chester A
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ""

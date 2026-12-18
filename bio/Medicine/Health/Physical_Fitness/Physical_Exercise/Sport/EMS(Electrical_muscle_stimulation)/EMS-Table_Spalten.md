@@ -1,7 +1,7 @@
 ---
 aliases:
   - "{ newTitle: }":
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

@@ -5,7 +5,7 @@ aliases:
   - Tagged Union
   - choice type
   - disjoint union
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

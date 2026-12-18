@@ -45,7 +45,7 @@ aliases:
 - 安祖莊臣
 - 앤드루 존슨
 has_id_wikidata: Q8612
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

@@ -4,7 +4,7 @@ aliases:
   - Nathaniel Branden
   - Nathan Blumenthal
 has_id_wikidata: Q741456
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Branden,Nathaniel
 title: Branden,Nathaniel

@@ -1,13 +1,13 @@
 ﻿---
 aliases:
 - 
-confidential: private
+confidential: public
 cssclasses: 
 has_creator: '[[Atwood~Jeff]]'
 has_time_created: 
 isDeleted: false
 isReadOnly: false
-confidential: private
+confidential: public
 Key: Value
 lang: en
 Predicate: '[[Object]]'

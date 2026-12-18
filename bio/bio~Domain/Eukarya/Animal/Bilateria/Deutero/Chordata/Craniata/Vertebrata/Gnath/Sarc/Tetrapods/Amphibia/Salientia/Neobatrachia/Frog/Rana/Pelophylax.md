@@ -25,7 +25,7 @@ aliases:
 - 참개구리속
 title:
   Pelophylax: ''
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

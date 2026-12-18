@@ -32,7 +32,7 @@ aliases:
   - 親和性
   - 우호성
   - Amicability
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

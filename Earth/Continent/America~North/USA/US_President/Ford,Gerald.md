@@ -48,7 +48,7 @@ aliases:
 - 謝拉特·福特
 - 제럴드 포드
 has_id_wikidata: Q9582
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

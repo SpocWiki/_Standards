@@ -55,7 +55,7 @@ aliases:
 - 實用主義
 - 실용주의
 has_id_wikidata: Q126692
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

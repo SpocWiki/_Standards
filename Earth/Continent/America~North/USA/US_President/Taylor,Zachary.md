@@ -48,7 +48,7 @@ aliases:
 - 扎卡里泰勒
 - 재커리 테일러
 has_id_wikidata: Q11896
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

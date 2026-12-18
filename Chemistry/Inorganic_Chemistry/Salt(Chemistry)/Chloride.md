@@ -59,7 +59,7 @@ UMLS_CUI:
 MeSH_tree_code:
 - D01.210.450.150
 - D01.248.497.158.215
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

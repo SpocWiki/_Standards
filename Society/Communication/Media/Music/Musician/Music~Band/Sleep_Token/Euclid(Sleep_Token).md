@@ -2,7 +2,7 @@
 aliases:
   - Euclid(Sleep_Token)
   - Euclid(Sleep Token)
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

@@ -2,7 +2,7 @@
 aliases:
   - Ethanal
   - Acetaldehyd
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

@@ -85,7 +85,7 @@ aliases:
 - 藥物
 - 약
 has_id_wikidata: Q8386
-confidential: private
+confidential: public
 cssclasses:
 - Type
 - private

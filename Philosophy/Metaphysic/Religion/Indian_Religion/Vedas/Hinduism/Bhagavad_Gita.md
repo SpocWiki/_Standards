@@ -263,7 +263,7 @@ dv_has_:
     xmf: ბჰაგავადგიტა
     yue: 薄伽梵歌
     zh: 薄伽梵譚
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Bhagavad_Gita
 cssclasses:

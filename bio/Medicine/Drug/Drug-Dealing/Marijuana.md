@@ -7,7 +7,7 @@ aliases:
   - pot
   - hemp
   - Marijuana
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

@@ -111,7 +111,7 @@ image:
 equivalent_class: http://dbpedia.org/ontology/Contest
 UMLS_CUI: C0009495
 MeSH_tree_code: F01.145.813.105
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

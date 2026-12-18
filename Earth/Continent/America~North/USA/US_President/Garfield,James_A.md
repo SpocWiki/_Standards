@@ -52,7 +52,7 @@ aliases:
 - 詹姆斯·艾布拉姆·加菲尔德
 - 제임스 A. 가필드
 has_id_wikidata: Q34597
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

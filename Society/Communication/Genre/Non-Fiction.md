@@ -67,7 +67,7 @@ aliases:
 - 非虛構故仔
 - 논픽션
 has_id_wikidata: Q213051
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

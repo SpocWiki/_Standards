@@ -47,7 +47,7 @@ end_time: -307000000-01-01T00:00:00Z
 sRGB_color_hex_triplet: B3CBB9
 Commons_category: Moscovian
 ischart: MiddlePennsylvanian
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

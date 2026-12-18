@@ -2,7 +2,7 @@
 aliases:
 - Json-LD
 - யேசண்-எல்டி
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

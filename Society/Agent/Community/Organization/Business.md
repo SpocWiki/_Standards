@@ -144,7 +144,7 @@ aliases:
 - 商號
 - ꯂꯂꯣꯟ ꯏꯇꯤꯛ
 - 사업
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

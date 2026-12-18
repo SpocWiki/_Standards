@@ -254,7 +254,7 @@ dv_has_:
     zh_tw: 大猩猩屬
     zu: Igorila
 Unicode_character: 🦍
-confidential: private
+confidential: public
 cssclasses:
   - private
   - note

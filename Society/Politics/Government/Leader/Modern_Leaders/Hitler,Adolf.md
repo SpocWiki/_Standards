@@ -136,7 +136,7 @@ work_location:
 - '[[/_Standards/WikiData/WD~Strelitz_Buildings,14935914|WD~Strelitz_Buildings,14935914]]'
 - '[[/_Standards/WikiData/WD~Washington,_D.C.,61|WD~Washington,_D.C.,61]]'
 writing_language: '[[/_Standards/WikiData/WD~English,1860|WD~English,1860]]'
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

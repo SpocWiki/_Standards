@@ -102,7 +102,7 @@ aliases:
 - 철학자
 has_id_wikidata: Q4964182
 Commons_category: Philosophers
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

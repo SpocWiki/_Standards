@@ -56,7 +56,7 @@ aliases:
 - 빌 클린턴
 - 빌 클린톤
 has_id_wikidata: Q1124
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

@@ -29,7 +29,7 @@ aliases:
 - 盡責性
 - 誠実性
 - 성실성
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

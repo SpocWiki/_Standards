@@ -175,7 +175,7 @@ dv_has_:
     zh_hk: 標準狀況
     zh_sg: 标准状况
     zh_tw: 標準狀況
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Standard_Temperature_and_Pressure
 title: Standard_Temperature_and_Pressure

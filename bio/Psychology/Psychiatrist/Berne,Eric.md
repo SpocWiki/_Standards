@@ -3,7 +3,7 @@ aliases:
   - Berne,Eric
   - Eric Bernstein
   - Eric Berne
-confidential: private
+confidential: public
 license: (c)copyrighted
 linkTitle: Berne,Eric
 title: Berne,Eric

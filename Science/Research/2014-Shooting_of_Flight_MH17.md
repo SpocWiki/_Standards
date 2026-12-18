@@ -64,7 +64,7 @@ aliases:
 - 馬來西亞航空17號班機空難
 - 马来西亚航空17号班机空难
 - 말레이시아 항공 17편
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

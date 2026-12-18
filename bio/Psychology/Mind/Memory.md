@@ -142,7 +142,7 @@ Iconclass_notation: 52A3
 MeSH_tree_code: F02.463.425.540
 Krugosvet_article_archived_: gumanitarnye_nauki/psihologiya_i_pedagogika/PAMYAT.html
 Colon_Classification: S:43
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

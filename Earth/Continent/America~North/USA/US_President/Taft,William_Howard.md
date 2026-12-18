@@ -50,7 +50,7 @@ aliases:
 - 威廉·霍華德·塔虎脫
 - 윌리엄 하워드 태프트
 has_id_wikidata: Q35648
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

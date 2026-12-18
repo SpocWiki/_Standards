@@ -90,7 +90,7 @@ aliases:
 - 酢酸
 - 醋酸
 - 아세트산
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note

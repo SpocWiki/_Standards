@@ -2,7 +2,7 @@
 aliases:
   - ''
   - CC-0
-confidential: private
+confidential: public
 cssclasses: ''
 draft: false
 expiryDate: ''

@@ -56,7 +56,7 @@ aliases:
 - 吉米卡特
 - 지미 카터
 has_id_wikidata: Q23685
-confidential: private
+confidential: public
 cssclasses: private note
 draft: true
 expiryDate: ''

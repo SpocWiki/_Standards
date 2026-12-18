@@ -45,7 +45,7 @@ part_of: '[[/_Standards/WikiData/WD~ICS_Standard_Global_Chronostratigraphic_(Geo
 end_time: -486850000-01-01T00:00:00Z
 sRGB_color_hex_triplet: E6F5C9
 start_time: -491000000-01-01T00:00:00Z
-confidential: private
+confidential: public
 cssclasses:
 - private
 - note
