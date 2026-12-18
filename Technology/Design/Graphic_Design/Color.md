@@ -598,6 +598,9 @@ Obsidian provides 6 Color Highlighting:
 
 Color is a much stronger signal than Text, so you should use it to guide attention. 
 This is a proposed Semantics to apply through the whole Vault for Consistency. 
+It can be applied to both 
+- Inline \==Highlighting== for brief spans 
+- Block `>` Callouts for extensive coloring 
 
 | Color   |  C  |  S  |  H  | Obsidian callouts                                                     | association                                                  | semantics                                   | Software               | IEC 60073                  |
 | ------- | :-: | :-: | :-: | --------------------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------- | ---------------------- | -------------------------- |

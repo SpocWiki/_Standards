@@ -257,3 +257,14 @@ node_modules/
 /Earth/Continent/America~North/USA/USA~8-Pacific
 /Earth/Continent/America~Caribbean
 Timor-Leste
+
+#----- !Privacy! ----
+# Privacy order: _Standards < _public < _internal < _protect < _private < _personal < _secret
+# Ignore only files MORE private than this repo; private repos are cloned into more public ones.
+*.public.*
+*.internal.*
+*.protect.*
+*.private.*
+*.personal.*
+*.secret.*
+#-- !don't change! ----
