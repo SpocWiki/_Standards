@@ -1,4 +1,5 @@
 ---
+confidential: standard
 dv_has_/url_for_/code_repository: https://github.com/SpocWiki/_Standards
 dv_has_url_for_code_repository: https://github.com/SpocWiki/_Standards
 dv_has_:
