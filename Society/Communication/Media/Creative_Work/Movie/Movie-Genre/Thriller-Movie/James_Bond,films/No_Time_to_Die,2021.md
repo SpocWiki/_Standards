@@ -106,8 +106,10 @@ aliases:
 > No Time to Die is a 2021 spy film and the twenty-fifth in the James Bond series produced by Eon Productions, 
 > starring Daniel Craig in his final portrayal of fictional British MI6 agent James Bond. 
 > 
-> The plot follows Bond, who has left active service with MI6, and is recruited by the CIA to find a kidnapped scientist, 
-> which leads to a showdown with a powerful and vengeful adversary armed with a technology capable of killing millions.
+> The plot follows Bond, who has left active service with MI6, 
+> and is recruited by the CIA to find a kidnapped scientist, 
+> which leads to a showdown with a powerful and vengeful adversary 
+> armed with a technology capable of killing millions.
 >
 > It was directed by Cary Joji Fukunaga 
 > from a screenplay he co-wrote with Neal Purvis, Robert Wade and Phoebe Waller-Bridge, 
@@ -129,14 +131,16 @@ aliases:
 > Both left in August 2018 due to creative differences, 
 > and Fukunaga was announced as Boyle's replacement one month later. 
 > 
-> Most of the cast had signed by April 2019. Principal photography took place from April to October 2019. 
+> Most of the cast had signed by April 2019. 
+> Principal photography took place from April to October 2019. 
 > Billie Eilish performed the theme song of the same name, 
 > while Hans Zimmer scored the film, with Steve Mazzaro serving as score producer.
 >
 > After being delayed by Boyle's departure and later by the COVID-19 pandemic, 
 > No Time to Die premiered at the Royal Albert Hall in London on 28 September 2021. 
 > 
-> It was theatrically released on 30 September 2021 in the United Kingdom and on 8 October 2021 in the United States. 
+> It was theatrically released on 30 September 2021 in the United Kingdom 
+> and on 8 October 2021 in the United States. 
 > 
 > The film received positive reviews from critics and grossed over $774 million worldwide, 
 > making it the fourth-highest-grossing film of 2021 and the third-highest grossing Bond film. 
