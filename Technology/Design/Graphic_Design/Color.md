@@ -534,23 +534,6 @@ Obsidian provides 6 Color Highlighting:
 🖤💜💙🩶🩵💚🤍💛🧡🩷🤎
 ```
 
-
-| Color            |
-| ---------------- |
-| ==🔴red==        |
-| ==🟠orange==     |
-| ==🟡yellow==     |
-| ==🟢green==      |
-| ==🔵blue==       |
-| ==🟣purple==     |
-| ==🟤brown==      |
-| ==⚪white==       |
-| ==🩶grey==       |
-| ==⚫black==       |
-| ==🩵light blue== |
-| ==🩷pink==       |
-
-
 ## #has_/text_of_/abstract 
 
 > **Color** (or colour in Commonwealth English) is the visual perception produced 
