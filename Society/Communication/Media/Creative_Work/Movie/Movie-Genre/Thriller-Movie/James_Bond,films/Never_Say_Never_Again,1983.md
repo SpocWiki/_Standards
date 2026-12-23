@@ -103,6 +103,8 @@ dv_has_:
 
 # [[Never_Say_Never_Again,1983]]  
 
+#is_/same_as :: [[WD~Never_Say_Never_Again,1983,180279|WD~Never_Say_Never_Again,1983,180279]]
+
 ## #has_/text_of_/abstract 
 
 > Never Say Never Again is a 1983 spy film directed by Irvin Kershner. 
@@ -125,6 +127,20 @@ dv_has_:
 
 
 ## Confidential Links & Embeds: 
+
+### #is_/same_as :: [[/_Standards/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Never_Say_Never_Again,1983|Never_Say_Never_Again,1983]]
+
+### #is_/same_as :: [[/_public/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Never_Say_Never_Again,1983.public|Never_Say_Never_Again,1983.public]]
+
+### #is_/same_as :: [[/_internal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Never_Say_Never_Again,1983.internal|Never_Say_Never_Again,1983.internal]]
+
+### #is_/same_as :: [[/_protect/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Never_Say_Never_Again,1983.protect|Never_Say_Never_Again,1983.protect]]
+
+### #is_/same_as :: [[/_private/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Never_Say_Never_Again,1983.private|Never_Say_Never_Again,1983.private]]
+
+### #is_/same_as :: [[/_personal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Never_Say_Never_Again,1983.personal|Never_Say_Never_Again,1983.personal]]
+
+### #is_/same_as :: [[/_secret/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Never_Say_Never_Again,1983.secret|Never_Say_Never_Again,1983.secret]]
 
 ### #is_/same_as :: [[Never_Say_Never_Again,1983|Never_Say_Never_Again,1983]] 
 

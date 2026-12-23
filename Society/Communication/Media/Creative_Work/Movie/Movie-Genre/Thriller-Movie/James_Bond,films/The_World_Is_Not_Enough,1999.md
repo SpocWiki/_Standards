@@ -120,6 +120,8 @@ dv_has_:
 
 # [[The_World_Is_Not_Enough,1999]]  
 
+#is_/same_as :: [[WD~The_World_Is_Not_Enough,1999,212145|WD~The_World_Is_Not_Enough,1999,212145]]
+
 ## #has_/text_of_/abstract 
 
 > **The World Is Not Enough** is a 1999 spy film, the nineteenth in the James Bond series produced by Eon Productions 
@@ -147,6 +149,20 @@ dv_has_:
 
 
 ## Confidential Links & Embeds: 
+
+### #is_/same_as :: [[/_Standards/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/The_World_Is_Not_Enough,1999|The_World_Is_Not_Enough,1999]]
+
+### #is_/same_as :: [[/_public/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/The_World_Is_Not_Enough,1999.public|The_World_Is_Not_Enough,1999.public]]
+
+### #is_/same_as :: [[/_internal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/The_World_Is_Not_Enough,1999.internal|The_World_Is_Not_Enough,1999.internal]]
+
+### #is_/same_as :: [[/_protect/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/The_World_Is_Not_Enough,1999.protect|The_World_Is_Not_Enough,1999.protect]]
+
+### #is_/same_as :: [[/_private/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/The_World_Is_Not_Enough,1999.private|The_World_Is_Not_Enough,1999.private]]
+
+### #is_/same_as :: [[/_personal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/The_World_Is_Not_Enough,1999.personal|The_World_Is_Not_Enough,1999.personal]]
+
+### #is_/same_as :: [[/_secret/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/The_World_Is_Not_Enough,1999.secret|The_World_Is_Not_Enough,1999.secret]]
 
 ### #is_/same_as :: [[The_World_Is_Not_Enough,1999|The_World_Is_Not_Enough,1999]] 
 

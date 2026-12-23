@@ -123,6 +123,8 @@ aliases:
 
 # [[Skyfall,2012]]  
 
+#is_/same_as :: [[WD~Skyfall,2012,4941|WD~Skyfall,2012,4941]]
+
 ## #has_/text_of_/abstract 
 
 > **Skyfall** is a 2012 spy film and the twenty-third in the James Bond series produced by Eon Productions. 
@@ -169,6 +171,20 @@ aliases:
 
 
 ## Confidential Links & Embeds: 
+
+### #is_/same_as :: [[/_Standards/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Skyfall,2012|Skyfall,2012]]
+
+### #is_/same_as :: [[/_public/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Skyfall,2012.public|Skyfall,2012.public]]
+
+### #is_/same_as :: [[/_internal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Skyfall,2012.internal|Skyfall,2012.internal]]
+
+### #is_/same_as :: [[/_protect/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Skyfall,2012.protect|Skyfall,2012.protect]]
+
+### #is_/same_as :: [[/_private/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Skyfall,2012.private|Skyfall,2012.private]]
+
+### #is_/same_as :: [[/_personal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Skyfall,2012.personal|Skyfall,2012.personal]]
+
+### #is_/same_as :: [[/_secret/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Skyfall,2012.secret|Skyfall,2012.secret]]
 
 ### #is_/same_as :: [[Skyfall,2012|Skyfall,2012]] 
 

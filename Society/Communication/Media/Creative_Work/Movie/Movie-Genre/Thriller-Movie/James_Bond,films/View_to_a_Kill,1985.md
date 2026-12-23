@@ -121,6 +121,8 @@ aliases:
 
 # [[View_to_a_Kill,1985]]  
 
+#is_/same_as :: [[WD~View_to_a_Kill,1985,332368|WD~View_to_a_Kill,1985,332368]]
+
 ## #has_/text_of_/abstract 
 
 > A View to a Kill is a 1985 spy film, the fourteenth in the James Bond series produced by Eon Productions, 
@@ -148,6 +150,20 @@ aliases:
 
 
 ## Confidential Links & Embeds: 
+
+### #is_/same_as :: [[/_Standards/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/View_to_a_Kill,1985|View_to_a_Kill,1985]]
+
+### #is_/same_as :: [[/_public/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/View_to_a_Kill,1985.public|View_to_a_Kill,1985.public]]
+
+### #is_/same_as :: [[/_internal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/View_to_a_Kill,1985.internal|View_to_a_Kill,1985.internal]]
+
+### #is_/same_as :: [[/_protect/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/View_to_a_Kill,1985.protect|View_to_a_Kill,1985.protect]]
+
+### #is_/same_as :: [[/_private/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/View_to_a_Kill,1985.private|View_to_a_Kill,1985.private]]
+
+### #is_/same_as :: [[/_personal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/View_to_a_Kill,1985.personal|View_to_a_Kill,1985.personal]]
+
+### #is_/same_as :: [[/_secret/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/View_to_a_Kill,1985.secret|View_to_a_Kill,1985.secret]]
 
 ### #is_/same_as :: [[View_to_a_Kill,1985|View_to_a_Kill,1985]] 
 

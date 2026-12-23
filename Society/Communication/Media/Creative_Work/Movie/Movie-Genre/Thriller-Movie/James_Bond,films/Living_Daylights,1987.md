@@ -119,6 +119,8 @@ aliases:
 
 # [[Living_Daylights,1987]]  
 
+#is_/same_as :: [[WD~Living_Daylights,1987,272064|WD~Living_Daylights,1987,272064]]
+
 #has_/time_/started :: 1987-10 
 
 ## #has_/text_of_/abstract 
@@ -138,6 +140,20 @@ aliases:
 
 
 ## Confidential Links & Embeds: 
+
+### #is_/same_as :: [[/_Standards/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Living_Daylights,1987|Living_Daylights,1987]]
+
+### #is_/same_as :: [[/_public/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Living_Daylights,1987.public|Living_Daylights,1987.public]]
+
+### #is_/same_as :: [[/_internal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Living_Daylights,1987.internal|Living_Daylights,1987.internal]]
+
+### #is_/same_as :: [[/_protect/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Living_Daylights,1987.protect|Living_Daylights,1987.protect]]
+
+### #is_/same_as :: [[/_private/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Living_Daylights,1987.private|Living_Daylights,1987.private]]
+
+### #is_/same_as :: [[/_personal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Living_Daylights,1987.personal|Living_Daylights,1987.personal]]
+
+### #is_/same_as :: [[/_secret/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Living_Daylights,1987.secret|Living_Daylights,1987.secret]]
 
 ### #is_/same_as :: [[Living_Daylights,1987|Living_Daylights,1987]] 
 

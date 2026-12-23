@@ -120,6 +120,8 @@ aliases:
 
 # [[GoldenEye,1995]]  
 
+#is_/same_as :: [[WD~GoldenEye,1995,19089|WD~GoldenEye,1995,19089]]
+
 ## #has_/text_of_/abstract 
 
 > **GoldenEye** is a 1995 spy film, the seventeenth in the James Bond series produced by Eon Productions,
@@ -166,6 +168,20 @@ aliases:
 
 
 ## Confidential Links & Embeds: 
+
+### #is_/same_as :: [[/_Standards/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/GoldenEye,1995|GoldenEye,1995]]
+
+### #is_/same_as :: [[/_public/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/GoldenEye,1995.public|GoldenEye,1995.public]]
+
+### #is_/same_as :: [[/_internal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/GoldenEye,1995.internal|GoldenEye,1995.internal]]
+
+### #is_/same_as :: [[/_protect/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/GoldenEye,1995.protect|GoldenEye,1995.protect]]
+
+### #is_/same_as :: [[/_private/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/GoldenEye,1995.private|GoldenEye,1995.private]]
+
+### #is_/same_as :: [[/_personal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/GoldenEye,1995.personal|GoldenEye,1995.personal]]
+
+### #is_/same_as :: [[/_secret/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/GoldenEye,1995.secret|GoldenEye,1995.secret]]
 
 ### #is_/same_as :: [[GoldenEye,1995|GoldenEye,1995]] 
 

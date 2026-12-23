@@ -109,6 +109,8 @@ aliases:
 
 # [[Octopussy,1983]]  
 
+#is_/same_as :: [[WD~Octopussy,1983,204398|WD~Octopussy,1983,204398]]
+
 ## #has_/text_of_/abstract 
 
 > **Octopussy** is a 1983 spy film and the thirteenth in the James Bond series produced by Eon Productions. 
@@ -140,6 +142,20 @@ aliases:
 
 
 ## Confidential Links & Embeds: 
+
+### #is_/same_as :: [[/_Standards/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Octopussy,1983|Octopussy,1983]]
+
+### #is_/same_as :: [[/_public/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Octopussy,1983.public|Octopussy,1983.public]]
+
+### #is_/same_as :: [[/_internal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Octopussy,1983.internal|Octopussy,1983.internal]]
+
+### #is_/same_as :: [[/_protect/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Octopussy,1983.protect|Octopussy,1983.protect]]
+
+### #is_/same_as :: [[/_private/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Octopussy,1983.private|Octopussy,1983.private]]
+
+### #is_/same_as :: [[/_personal/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Octopussy,1983.personal|Octopussy,1983.personal]]
+
+### #is_/same_as :: [[/_secret/Society/Communication/Media/Creative_Work/Movie/Movie-Genre/Thriller-Movie/James_Bond,films/Octopussy,1983.secret|Octopussy,1983.secret]]
 
 ### #is_/same_as :: [[Octopussy,1983|Octopussy,1983]] 
 
