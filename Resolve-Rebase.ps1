@@ -157,6 +157,70 @@ function Complete-SupersetMerge {
     return $true
 }
 
+# Re-applies the stash $stashRef after 'git stash apply' refused it because files it changes were written again
+# between the stash push and the apply (2026-12-11: Claude Code rewrote skills/synced/*/.last-complete-round during
+# the fetch, the whole apply aborted and three edited docs stayed in the stash). The newer work-tree content of those
+# files wins; the stash's other files go through git's own merge. Returns the files whose stashed content differs
+# from the newer one (empty: the stash holds nothing the work tree lacks and may be dropped), or $null when the stash
+# could not be applied this way; then the work tree is as before, or holds conflict markers that git reported.
+function Restore-StashAroundNewerFiles {
+    param ([string]$repoPath, [string]$stashRef)
+
+    $previousEncoding = [Console]::OutputEncoding
+    [Console]::OutputEncoding = [Text.Encoding]::UTF8
+    try {
+        # -z: without it git quotes non-ASCII paths as octal escapes (see Get-UniqueLocalFiles).
+        # Out-String ends with a line break; trimmed, or it becomes a last "path" both lists share.
+        $stashed = @((git diff --name-only -z "$stashRef^1" $stashRef | Out-String).TrimEnd("`r", "`n") -split "`0" | Where-Object { $_ })
+        $changed = @((git diff --name-only -z HEAD | Out-String).TrimEnd("`r", "`n") -split "`0" | Where-Object { $_ })
+    } finally {
+        [Console]::OutputEncoding = $previousEncoding
+    }
+    $newer = @($stashed | Where-Object { $changed -ccontains $_ })
+    if ($newer.Count -eq 0 -or (git diff --name-only --diff-filter=U)) {
+        return $null
+    }
+    $pathspecs = @($newer | ForEach-Object { ":(literal)$_" })
+
+    Write-Host "Stash apply in $repoPath refused: $($newer -join ', ') changed again after the stash push. Setting that newer content aside as a second stash and applying the stash again" -ForegroundColor Yellow
+    $countBefore = (git stash list).Count
+    git stash push --quiet -m "auto-script-stash-newer" -- @pathspecs
+    if ($LASTEXITCODE -ne 0 -or (git stash list).Count -le $countBefore) {
+        Write-Host "Could not set the newer content aside in $repoPath; the work tree is unchanged" -ForegroundColor Red
+        return $null
+    }
+    $newerRef = git rev-parse "stash@{0}"
+
+    git stash apply --quiet $stashRef
+    if ($LASTEXITCODE -ne 0) {
+        if (git diff --name-only --diff-filter=U) {
+            Write-Host "Stash apply in $repoPath still conflicts; the newer content of $($newer -join ', ') is kept as $(Find-StashRefBySha $newerRef) ($newerRef)" -ForegroundColor Red
+        } else {
+            git stash pop --quiet (Find-StashRefBySha $newerRef)
+            if ($LASTEXITCODE -ne 0) {
+                Write-Host "Stash apply in $repoPath refused again and the newer content could not be put back; it is kept as $(Find-StashRefBySha $newerRef) ($newerRef)" -ForegroundColor Red
+            }
+        }
+        return $null
+    }
+
+    # The second stash was taken against the current HEAD, so its tree holds exactly the newer work-tree content.
+    git restore --source=$newerRef --worktree -- @pathspecs
+    if ($LASTEXITCODE -ne 0) {
+        Write-Host "Could not restore the newer content of $($newer -join ', ') in $repoPath; it is kept as $(Find-StashRefBySha $newerRef) ($newerRef)" -ForegroundColor Red
+        return $null
+    }
+    git stash drop --quiet (Find-StashRefBySha $newerRef)
+
+    $differing = @($newer | Where-Object {
+        $stashedBlob = git rev-parse --verify --quiet "${stashRef}:$_"
+        $currentBlob = if (Test-Path -LiteralPath $_ -PathType Leaf) { git hash-object -- $_ } else { $null }
+        $stashedBlob -ne $currentBlob
+    })
+    Write-Host "Stash re-applied in $repoPath; kept the newer content of $($newer -join ', ')" -ForegroundColor Yellow
+    return ,[string[]]$differing
+}
+
 function Invoke-SafePull {
     param ([string]$repoPath)
 
@@ -264,11 +328,20 @@ function Invoke-SafePull {
         Write-Host "Re-applying stash in $repoPath" -ForegroundColor Green
 
         git stash apply --quiet $stashRef
+        $applyFailed = $LASTEXITCODE -ne 0
+        $differing = $null
+        if ($applyFailed) {
+            $differing = Restore-StashAroundNewerFiles $repoPath $stashRef
+        }
 
-        if ($LASTEXITCODE -ne 0) {
+        if ($applyFailed -and $null -eq $differing) {
             $dropRef = Find-StashRefBySha $stashRef
-            # The conflict markers stay in the work tree; GitCommit.ps1 skips this repository until they are resolved.
+            # Conflict markers, if any, stay in the work tree and GitCommit.ps1 skips this repository until they are
+            # resolved; an apply git refused before merging ("would be overwritten") changed nothing.
             Add-SafePullFailure $repoPath "Conflict during stash apply - stash kept as $dropRef ($stashRef), resolve manually then run: git stash drop $dropRef"
+        } elseif ($differing.Count -gt 0) {
+            $dropRef = Find-StashRefBySha $stashRef
+            Add-SafePullFailure $repoPath "Stash re-applied except $($differing -join ', '), written again during the pull: the work tree keeps that newer content, the stashed version stays in $dropRef ($stashRef); compare them, then run: git stash drop $dropRef"
         } else {
             # 'git stash drop' only accepts a stash@{n} form, not a raw sha,
             # so resolve the commit we captured back to its current position.
