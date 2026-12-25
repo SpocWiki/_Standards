@@ -9,6 +9,86 @@ function Test-ExcludedRepo {
     return ($repoPath.TrimEnd('\') + '\').StartsWith($pluginsDir, [StringComparison]::OrdinalIgnoreCase)
 }
 
+# The git folder of a repository root, or $null when $repoPath is none ('.git' is a file in a worktree or submodule).
+function Get-RepoGitDir {
+    param ([string]$repoPath)
+
+    $dotGit = Join-Path $repoPath ".git"
+    if (Test-Path -LiteralPath $dotGit -PathType Container) { return $dotGit }
+    if (Test-Path -LiteralPath $dotGit -PathType Leaf) { return (git -C $repoPath rev-parse --absolute-git-dir) }
+    return $null
+}
+
+# True when $path was written within the last 24 hours. Every sign of work in progress loses its effect after a day,
+# so that a forgotten one cannot switch off the backup for ever.
+function Test-WrittenToday {
+    param ([string]$path)
+
+    $age = (Get-Date) - (Get-Item -LiteralPath $path -Force).LastWriteTime
+    return ($age.Duration() -le [TimeSpan]::FromHours(24))
+}
+
+# The marker a session sets with tools/NoAutoCommit.ps1 while it works in a repository: who, since when and why.
+function Get-NoAutoCommitMarker {
+    param ([string]$gitDir)
+
+    $path = Join-Path $gitDir "no-auto-commit"
+    $lines = @()
+    $exists = Test-Path -LiteralPath $path -PathType Leaf
+    if ($exists) {
+        $lines = @([IO.File]::ReadAllText($path) -split "\r?\n" | Where-Object { $_.Trim() })
+    }
+    $by = "$($lines | Where-Object { $_ -match '^by:' } | Select-Object -First 1)" -replace '^by:\s*', ''
+    return [pscustomobject]@{
+        Path = $path
+        Exists = $exists
+        Fresh = $exists -and (Test-WrittenToday $path)
+        By = $by.Trim()
+        Text = if ($lines.Count -gt 0) { $lines -join '; ' } else { 'no text' }
+    }
+}
+
+# Why GitSync must leave $repoPath alone in this run, or $null. The pull is skipped too: it stashes and re-applies the
+# work tree under the hands of whoever works there (SpocWeb.Maths.Functions, three times on 2026-12-24).
+# A merge in progress is no reason: Capture's git-sync resolves merges and counts on the next commit here (I167).
+function Get-RepoHold {
+    param ([string]$repoPath)
+
+    $gitDir = Get-RepoGitDir $repoPath
+    if (-not $gitDir) { return $null }
+
+    $marker = Get-NoAutoCommitMarker $gitDir
+    if ($marker.Fresh) { return "marked as work in progress ($($marker.Text))" }
+    if ($marker.Exists) {
+        Write-Host "WARNING: ignoring $($marker.Path), older than 24 hours ($($marker.Text)); remove it, or set it again with tools/NoAutoCommit.ps1" -ForegroundColor Yellow
+    }
+
+    foreach ($name in "rebase-merge", "rebase-apply") {
+        $rebase = Join-Path $gitDir $name
+        if ((Test-Path -LiteralPath $rebase) -and (Test-WrittenToday $rebase)) {
+            return "a rebase started within the last 24 hours is in progress"
+        }
+    }
+
+    # An editor's 'git status' holds the lock only for a moment, so look twice.
+    $lock = Join-Path $gitDir "index.lock"
+    if (Test-Path -LiteralPath $lock) { Start-Sleep -Seconds 3 }
+    if ((Test-Path -LiteralPath $lock) -and (Test-WrittenToday $lock)) {
+        return "another git process is writing ($lock)"
+    }
+    return $null
+}
+
+# True, with the reason on the console, when $step must leave $repoPath alone.
+function Test-RepoOnHold {
+    param ([string]$repoPath, [string]$step)
+
+    $hold = Get-RepoHold $repoPath
+    if (-not $hold) { return $false }
+    Write-Host "Skipping the $step of ${repoPath}: $hold" -ForegroundColor Yellow
+    return $true
+}
+
 # Repositories Invoke-SafePull could not bring up to date cleanly; GitPull.ps1 exits 1 when any is listed
 # (2026-10-22: GitSync used to exit 0 whatever happened, so the caller could not tell).
 $script:SafePullFailures = @()

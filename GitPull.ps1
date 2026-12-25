@@ -10,13 +10,16 @@ if (-not $parent_directory) {
 }
 
 Set-Location -Path $parent_directory
-Resolve-Rebase $parent_directory   
-Invoke-SafePull $parent_directory
+if (-not (Test-RepoOnHold $parent_directory "pull")) {
+    Resolve-Rebase $parent_directory
+    Invoke-SafePull $parent_directory
+}
 #git pull --rebase --strategy-option=theirs
 
 Get-ChildItem -Path $parent_directory -Recurse -Directory | ForEach-Object {
     $directory = $_.FullName
     if ((Test-Path "$directory/.git") -and -not (Test-ExcludedRepo $parent_directory $directory)) {
+		if (Test-RepoOnHold $directory "pull") { return }
 		try {
 			Write-Host "Pulling repository in $directory"
 			Push-Location $directory

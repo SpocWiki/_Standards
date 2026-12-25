@@ -28,11 +28,18 @@ function Test-StagedConflictMarkers {
 # Repositories skipped because of conflicts; the script exits 1 when any is listed (2026-10-22).
 $skipped = @()
 
+# Repositories left alone because somebody works in them (Get-RepoHold); named at the end, no failure.
+$onHold = @()
+
 Get-ChildItem -Recurse -Directory | ForEach-Object {
     $directory = $_.FullName
 
     if ((Test-Path "$directory\.git") -and -not (Test-ExcludedRepo $parent_directory $directory)) {
         Write-Host "Processing $directory"
+        if (Test-RepoOnHold $directory "commit") {
+            $script:onHold += $directory
+            return
+        }
         Set-Location $directory
 
         Resolve-Rebase $directory
@@ -77,9 +84,14 @@ Get-ChildItem -Recurse -Directory | ForEach-Object {
 # Root repo
 Set-Location $parent_directory
 
-Resolve-Rebase $parent_directory
+$rootOnHold = Test-RepoOnHold $parent_directory "commit"
+if (-not $rootOnHold) {
+    Resolve-Rebase $parent_directory
+}
 
-if (Has-Upstream) {
+if ($rootOnHold) {
+    $onHold += $parent_directory
+} elseif (Has-Upstream) {
 
     if (Has-Conflicts) {
         Write-Host "Skipping root (merge conflicts present)" -ForegroundColor Red
@@ -108,6 +120,9 @@ if (Has-Upstream) {
 }
 
 Set-Location $parent_directory
+if ($onHold.Count -gt 0) {
+    Write-Host "Not committed because of work in progress: $($onHold -join ', ')" -ForegroundColor Yellow
+}
 if ($skipped.Count -gt 0) {
     Write-Host "Not committed because of conflicts: $($skipped -join ', ')" -ForegroundColor Red
     exit 1
