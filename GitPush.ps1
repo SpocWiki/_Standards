@@ -21,7 +21,7 @@ function Test-NothingToPush {
 
 Set-Location -Path $parent_directory
 # A container folder that is no repository has nothing to push; a local-only repository has no target.
-if (Test-Path "$parent_directory\.git") {
+if ((Test-Path "$parent_directory\.git") -and -not (Test-RepoOnHold $parent_directory "push")) {
     if (Test-Upstream $parent_directory) {
       if (Test-NothingToPush) {
         Write-Host "Nothing to push in $parent_directory"
@@ -41,6 +41,7 @@ Get-ChildItem -Path $parent_directory -Recurse -Directory | ForEach-Object {
     $directory = $_.FullName
     if ((Test-Path "$directory\.git") -and -not (Test-ExcludedRepo $parent_directory $directory)) {
         Write-Host "Updating repository in $directory"
+        if (Test-RepoOnHold $directory "push") { return }
         Set-Location -Path $directory
         Resolve-Rebase $directory
         if (-not (Test-Upstream $directory)) {
