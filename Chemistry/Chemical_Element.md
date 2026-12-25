@@ -483,6 +483,13 @@ dv_has_:
     zh_sg: 化学元素
     zh_tw: 化學元素
     zu: Ama-elementhi
+has_mirror: Chemical_Element/README.md
+has_mirror_synced: cd9eb4a2845a
+has_:
+  mirror: Chemical_Element/README.md
+  mirror_:
+    synced: cd9eb4a2845a
+    value: Chemical_Element/README.md
 ---
 
 # [[Chemical_Element]] 

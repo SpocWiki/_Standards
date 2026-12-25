@@ -675,6 +675,13 @@ dv_is_same_as:
 - "[[/_secret/Earth/Continent/Asia/ReadMe.secret|ReadMe.secret]]"
 dv_is_instance_of:
 - Continent
+has_mirror: Asia/ReadMe.md
+has_mirror_synced: cd9eb4a2845a
+has_:
+  mirror: Asia/ReadMe.md
+  mirror_:
+    synced: cd9eb4a2845a
+    value: Asia/ReadMe.md
 ---
 
 > [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: A _Standards/Earth/Continent/Asia.md 🤖

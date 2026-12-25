@@ -255,6 +255,13 @@ dv_is_:
   - "[[/_private/bio/bio~Domain/ReadMe.private|ReadMe.private]]"
   - "[[/_personal/bio/bio~Domain/ReadMe.personal|ReadMe.personal]]"
   - "[[/_secret/bio/bio~Domain/ReadMe.secret|ReadMe.secret]]"
+has_mirror: bio~Domain/ReadMe.md
+has_mirror_synced: cd9eb4a2845a
+has_:
+  mirror: bio~Domain/ReadMe.md
+  mirror_:
+    synced: cd9eb4a2845a
+    value: bio~Domain/ReadMe.md
 ---
 
 # [[bio~Domain]] 

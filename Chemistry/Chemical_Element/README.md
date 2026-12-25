@@ -482,6 +482,13 @@ dv_has_:
     zh_sg: 化学元素
     zh_tw: 化學元素
     zu: Ama-elementhi
+has_mirror: ../Chemical_Element.md
+has_mirror_synced: cd9eb4a2845a
+has_:
+  mirror: ../Chemical_Element.md
+  mirror_:
+    synced: cd9eb4a2845a
+    value: ../Chemical_Element.md
 ---
 
 # Obsidian.Elements
