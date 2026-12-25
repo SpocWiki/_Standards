@@ -84,6 +84,7 @@ aliases:
 - ドメイン
 - 域
 - 역
+- domain
 has_id_wikidata: Q146481
 different_from:
 - '[[/_Standards/WikiData/WD~Domain,200975|WD~Domain,200975]]'
@@ -221,20 +222,81 @@ dv_has_:
     zh_sg: 域
     zh_tw: 域
     zu: Isidlangala (kumchazampilo)
+dv_is_same_as:
+- "[[../WikiData/WD~Domain,146481|WD~Domain,146481]]"
+- "[[/_Standards/bio/bio~Domain|bio~Domain]]"
+- "[[/_public/bio/bio~Domain.public|bio~Domain.public]]"
+- "[[/_internal/bio/bio~Domain.internal|bio~Domain.internal]]"
+- "[[/_protect/bio/bio~Domain.protect|bio~Domain.protect]]"
+- "[[/_private/bio/bio~Domain.private|bio~Domain.private]]"
+- "[[/_personal/bio/bio~Domain.personal|bio~Domain.personal]]"
+- "[[/_secret/bio/bio~Domain.secret|bio~Domain.secret]]"
+- "[[/_Standards/bio/bio~Domain/ReadMe|ReadMe]]"
+- "[[/_public/bio/bio~Domain/ReadMe.public|ReadMe.public]]"
+- "[[/_internal/bio/bio~Domain/ReadMe.internal|ReadMe.internal]]"
+- "[[/_protect/bio/bio~Domain/ReadMe.protect|ReadMe.protect]]"
+- "[[/_private/bio/bio~Domain/ReadMe.private|ReadMe.private]]"
+- "[[/_personal/bio/bio~Domain/ReadMe.personal|ReadMe.personal]]"
+- "[[/_secret/bio/bio~Domain/ReadMe.secret|ReadMe.secret]]"
+dv_is_:
+  same_as:
+  - "[[../WikiData/WD~Domain,146481|WD~Domain,146481]]"
+  - "[[/_Standards/bio/bio~Domain|bio~Domain]]"
+  - "[[/_public/bio/bio~Domain.public|bio~Domain.public]]"
+  - "[[/_internal/bio/bio~Domain.internal|bio~Domain.internal]]"
+  - "[[/_protect/bio/bio~Domain.protect|bio~Domain.protect]]"
+  - "[[/_private/bio/bio~Domain.private|bio~Domain.private]]"
+  - "[[/_personal/bio/bio~Domain.personal|bio~Domain.personal]]"
+  - "[[/_secret/bio/bio~Domain.secret|bio~Domain.secret]]"
+  - "[[/_Standards/bio/bio~Domain/ReadMe|ReadMe]]"
+  - "[[/_public/bio/bio~Domain/ReadMe.public|ReadMe.public]]"
+  - "[[/_internal/bio/bio~Domain/ReadMe.internal|ReadMe.internal]]"
+  - "[[/_protect/bio/bio~Domain/ReadMe.protect|ReadMe.protect]]"
+  - "[[/_private/bio/bio~Domain/ReadMe.private|ReadMe.private]]"
+  - "[[/_personal/bio/bio~Domain/ReadMe.personal|ReadMe.personal]]"
+  - "[[/_secret/bio/bio~Domain/ReadMe.secret|ReadMe.secret]]"
 ---
 
 # [[bio~Domain]] 
 
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md 🤖
+>
+> #is_/same_as :: [[../WikiData/WD~Domain,146481|WD~Domain,146481]] 
+^deletion-opus-20261225-0353
+
+> [!addition]+ +🟩🤖 opus_2026_12_25_03_53: A deleted the line and B rewrote its link, so I kept B's line because its wording looks newer and the content stays in the note. 🤖
+>
+> #is_/same_as :: [[../WikiData/WD~Domain,146481|WD~Domain,146481]] 
+^addition-opus-20261225-0353
+
 #has_/time_/started : 1990-06 
+==🟥~~#has_/next_/item ::[[../Taxon_Rank/bio~Kingdom|bio~Kingdom]]] ~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md 🤖] ==🟩#has_/next_/item ::[[../Taxon_Rank/bio~Kingdom|bio~Kingdom]] ==^[+🟩🤖 opus_2026_12_25_03_53: I preferred side B because it rewrote the link to a new Taxon_Rank target, which looks newer than A's empty passage; I also removed B's stray third closing bracket so the wikilink is valid. 🤖]
 
-#is_a_/taxon_rank  
-#is_a :: [[Taxon_Rank]] 
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: A _Standards/bio/bio~Domain.md 🤖
+> #is_a_/taxon_rank  
+> #is_a :: [[Taxon_Rank]] 
+>
+> #has_/next_/item ::[[Taxon_Rank/bio~Kingdom|bio~Kingdom]]] 
+>
+> Top-Level Distinction of [[../../_internal/Society/Agent/Management/Life_Skills.internal]], rooted at the [[LUCA(Last_Universal_Common_Ancestor)]] . 
+>
+> #is_/same_as :: [[../WikiData/WD~Domain,146481|WD~Domain,146481]] 
+^deletion-opus-20261225-0353-2
 
-#has_/next_/item ::[[Taxon_Rank/bio~Kingdom|bio~Kingdom]]] 
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md 🤖
+> Top-Level Distinction of [[../../../_internal/Society/Agent/Management/Life_Skills.internal]], rooted at the [[LUCA(Last_Universal_Common_Ancestor)]] . 
+^deletion-opus-20261225-0353-3
 
-Top-Level Distinction of [[../../_internal/Society/Agent/Management/Life_Skills.internal]], rooted at the [[LUCA(Last_Universal_Common_Ancestor)]] . 
-
-#is_/same_as :: [[../WikiData/WD~Domain,146481|WD~Domain,146481]] 
+> [!addition]+ +🟩🤖 opus_2026_12_25_03_53: Both sides retargeted the same link to Life_Skills.internal and differ only in relative depth, so A's version with its added metadata lines and its own path style is kept. 🤖
+> #is_a_/taxon_rank  
+> #is_a :: [[Taxon_Rank]] 
+>
+> #has_/next_/item ::[[Taxon_Rank/bio~Kingdom|bio~Kingdom]]] 
+>
+> Top-Level Distinction of [[../../_internal/Society/Agent/Management/Life_Skills.internal]], rooted at the [[LUCA(Last_Universal_Common_Ancestor)]] . 
+>
+> #is_/same_as :: [[../WikiData/WD~Domain,146481|WD~Domain,146481]] 
+^addition-opus-20261225-0353-2
 
 ## #has_/text_of_/abstract 
 
@@ -264,17 +326,17 @@ Top-Level Distinction of [[../../_internal/Society/Agent/Management/Life_Skills.
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/bio/bio~Domain|bio~Domain]] 
+### #is_/same_as :: [[/_Standards/bio/bio~Domain==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖]|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖] ==🟩bio~Domain==]] 
 
-### #is_/same_as :: [[/_public/bio/bio~Domain.public|bio~Domain.public]] 
+### #is_/same_as :: [[/_public/bio/bio~Domain==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖].public|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖] ==🟩bio~Domain==.public]] 
 
-### #is_/same_as :: [[/_internal/bio/bio~Domain.internal|bio~Domain.internal]] 
+### #is_/same_as :: [[/_internal/bio/bio~Domain==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖].internal|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖] ==🟩bio~Domain==.internal]] 
 
-### #is_/same_as :: [[/_protect/bio/bio~Domain.protect|bio~Domain.protect]] 
+### #is_/same_as :: [[/_protect/bio/bio~Domain==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖].protect|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖] ==🟩bio~Domain==.protect]] 
 
-### #is_/same_as :: [[/_private/bio/bio~Domain.private|bio~Domain.private]] 
+### #is_/same_as :: [[/_private/bio/bio~Domain==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖].private|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖] ==🟩bio~Domain==.private]] 
 
-### #is_/same_as :: [[/_personal/bio/bio~Domain.personal|bio~Domain.personal]] 
+### #is_/same_as :: [[/_personal/bio/bio~Domain==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖].personal|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖] ==🟩bio~Domain==.personal]] 
 
-### #is_/same_as :: [[/_secret/bio/bio~Domain.secret|bio~Domain.secret]] 
+### #is_/same_as :: [[/_secret/bio/bio~Domain==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖].secret|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/bio/bio~Domain/ReadMe.md: Both sides list the same seven equivalence links and differ only in the target note name, so I kept side A's bio~Domain targets because they name the domain rather than showing a bare ReadMe label, which fits the rule that a folder note is named after its folder. 🤖] ==🟩bio~Domain==.secret]] 
 

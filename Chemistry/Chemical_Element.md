@@ -173,6 +173,7 @@ aliases:
 - 化学元素
 - 化學元素
 - 원소
+- chemical element
 has_id_wikidata: Q11344
 Commons_category: Chemical elements
 Commons_gallery: Chemical element
@@ -243,6 +244,13 @@ dv_is_:
   - '[[/_private/Chemistry/Chemical_Element.private|Chemical_Element.private]]'
   - '[[/_personal/Chemistry/Chemical_Element.personal|Chemical_Element.personal]]'
   - '[[/_secret/Chemistry/Chemical_Element.secret|Chemical_Element.secret]]'
+  - '[[/_Standards/Chemistry/Chemical_Element/README|README]]'
+  - '[[/_public/Chemistry/Chemical_Element/README.public|README.public]]'
+  - '[[/_internal/Chemistry/Chemical_Element/README.internal|README.internal]]'
+  - '[[/_protect/Chemistry/Chemical_Element/README.protect|README.protect]]'
+  - '[[/_private/Chemistry/Chemical_Element/README.private|README.private]]'
+  - '[[/_personal/Chemistry/Chemical_Element/README.personal|README.personal]]'
+  - '[[/_secret/Chemistry/Chemical_Element/README.secret|README.secret]]'
 dv_is_same_as:
 - '[[../WikiData/WD~Chemical_element,11344|WD~Chemical_element,11344]]'
 - '[[/_Standards/Chemistry/Chemical_Element|Chemical_Element]]'
@@ -252,6 +260,13 @@ dv_is_same_as:
 - '[[/_private/Chemistry/Chemical_Element.private|Chemical_Element.private]]'
 - '[[/_personal/Chemistry/Chemical_Element.personal|Chemical_Element.personal]]'
 - '[[/_secret/Chemistry/Chemical_Element.secret|Chemical_Element.secret]]'
+- '[[/_Standards/Chemistry/Chemical_Element/README|README]]'
+- '[[/_public/Chemistry/Chemical_Element/README.public|README.public]]'
+- '[[/_internal/Chemistry/Chemical_Element/README.internal|README.internal]]'
+- '[[/_protect/Chemistry/Chemical_Element/README.protect|README.protect]]'
+- '[[/_private/Chemistry/Chemical_Element/README.private|README.private]]'
+- '[[/_personal/Chemistry/Chemical_Element/README.personal|README.personal]]'
+- '[[/_secret/Chemistry/Chemical_Element/README.secret|README.secret]]'
 dv_has_:
   name_:
     ace: Drah kimia
@@ -472,65 +487,145 @@ dv_has_:
 
 # [[Chemical_Element]] 
 
-## Primary Groups 
-8 Groups corresponding to 2 \* 4  Electrons in [[sp-Orbitals]]
-
-### [Group-01-Alkali](Chemical_Element/Group-01-Alkali)
-
-### [Group-02-Earth-Alkaline](Chemical_Element/Group-02-Earth-Alkaline)
-
-### In Period 6, the [Lanthanide](Chemical_Element/Lanthanide) appears here
-
-### In Period 7, the [Actinide](Chemical_Element/Actinide) appears here
-
-### as of Period 4, the [metallic Groups](#Metallic%20Groups) appear here
-
-### [Group-13-Boron](Chemical_Element/Group-13-Boron)
-
-### [Group-14-Carbon](Chemical_Element/Group-14-Carbon)
-
-### [Group-15-Nitrogen](Chemical_Element/Group-15-Nitrogen)
-
-### [Group-16-Chalcogene](Chemical_Element/Group-16-Chalcogene)
-
-### [Group-17-Halogen](Chemical_Element/Group-17-Halogen)
-
-### [Group-18-Nobel-Gases](Chemical_Element/Group-18-Nobel-Gases)
-
-## Metallic Groups
-10 Groups corresponding to 2 \* 5  Electrons in [[d-Orbitals]]
-
-### [Group-03-Scandium](Chemical_Element/Group-03-Scandium)
-
-### [Group-04-Titanium](Chemical_Element/Group-04-Titanium)
-
-### [Group-05-Vanadium](Chemical_Element/Group-05-Vanadium)
-
-### [Group-06-Chromium](Chemical_Element/Group-06-Chromium)
-
-### [Group-07-Manganese](Chemical_Element/Group-07-Manganese)
-
-### [Group-08-Iron](Chemical_Element/Group-08-Iron)
-
-### [Group-09-Cobalt](Chemical_Element/Group-09-Cobalt)
-
-### [Group-10-Nickel](Chemical_Element/Group-10-Nickel)
-
-### [Group-11-Copper](Chemical_Element/Group-11-Copper)
-
-### [Group-12-Zinc](Chemical_Element/Group-12-Zinc)
-
-#is_/same_as :: [[../WikiData/WD~Chemical_element,11344|WD~Chemical_element,11344]] 
-
-## #has_/text_of_/abstract 
-
-> A **Chemical element** is a chemical substance that cannot be broken down into other substances. 
-> The basic particle that constitutes a chemical element is the atom, 
-> and chemical elements are distinguished by the number of protons in the nuclei of their atoms. 
-> This is in contrast to chemical compounds and mixtures.
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md 🤖
 >
-> Almost all of the baryonic matter of the universe is composed of chemical elements 
-> (among rare exceptions are neutron stars).  When different elements undergo chemical reactions, atoms are rearranged into new compounds held together by chemical bonds. Only a minority of elements, such as silver and gold, are found uncombined as relatively pure native element minerals. Nearly all other naturally occurring elements occur in the Earth as compounds or mixtures. Air is primarily a mixture of the elements nitrogen, oxygen, and argon, though it does contain compounds including carbon dioxide and water.
+> ## Primary Groups 
+> 8 Groups corresponding to 2 \* 4  Electrons in [[sp-Orbitals]]
+>
+> ### [Group-01-Alkali](Chemical_Element/Group-01-Alkali)
+>
+> ### [Group-02-Earth-Alkaline](Chemical_Element/Group-02-Earth-Alkaline)
+>
+> ### In Period 6, the [Lanthanide](Chemical_Element/Lanthanide) appears here
+>
+> ### In Period 7, the [Actinide](Chemical_Element/Actinide) appears here
+>
+> ### as of Period 4, the [metallic Groups](#Metallic%20Groups) appear here
+>
+> ### [Group-13-Boron](Chemical_Element/Group-13-Boron)
+>
+> ### [Group-14-Carbon](Chemical_Element/Group-14-Carbon)
+>
+> ### [Group-15-Nitrogen](Chemical_Element/Group-15-Nitrogen)
+>
+> ### [Group-16-Chalcogene](Chemical_Element/Group-16-Chalcogene)
+>
+> ### [Group-17-Halogen](Chemical_Element/Group-17-Halogen)
+>
+> ### [Group-18-Nobel-Gases](Chemical_Element/Group-18-Nobel-Gases)
+>
+> ## Metallic Groups
+> 10 Groups corresponding to 2 \* 5  Electrons in [[d-Orbitals]]
+>
+> ### [Group-03-Scandium](Chemical_Element/Group-03-Scandium)
+>
+> ### [Group-04-Titanium](Chemical_Element/Group-04-Titanium)
+>
+> ### [Group-05-Vanadium](Chemical_Element/Group-05-Vanadium)
+>
+> ### [Group-06-Chromium](Chemical_Element/Group-06-Chromium)
+>
+> ### [Group-07-Manganese](Chemical_Element/Group-07-Manganese)
+>
+> ### [Group-08-Iron](Chemical_Element/Group-08-Iron)
+>
+> ### [Group-09-Cobalt](Chemical_Element/Group-09-Cobalt)
+>
+> ### [Group-10-Nickel](Chemical_Element/Group-10-Nickel)
+>
+> ### [Group-11-Copper](Chemical_Element/Group-11-Copper)
+>
+> ### [Group-12-Zinc](Chemical_Element/Group-12-Zinc)
+>
+> #is_/same_as :: [[../WikiData/WD~Chemical_element,11344|WD~Chemical_element,11344]] 
+>
+> ## #has_/text_of_/abstract 
+>
+> > A **Chemical element** is a chemical substance that cannot be broken down into other substances. 
+> > The basic particle that constitutes a chemical element is the atom, 
+> > and chemical elements are distinguished by the number of protons in the nuclei of their atoms. 
+> > This is in contrast to chemical compounds and mixtures.
+> >
+> > Almost all of the baryonic matter of the universe is composed of chemical elements 
+> > (among rare exceptions are neutron stars).  When different elements undergo chemical reactions, atoms are rearranged into new compounds held together by chemical bonds. Only a minority of elements, such as silver and gold, are found uncombined as relatively pure native element minerals. Nearly all other naturally occurring elements occur in the Earth as compounds or mixtures. Air is primarily a mixture of the elements nitrogen, oxygen, and argon, though it does contain compounds including carbon dioxide and water.
+^deletion-opus-20261225-0353
+
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: B _Standards/Chemistry/Chemical_Element/README.md 🤖
+> Shared Facts about chemical Elements
+>
+> [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+>
+> > A **Chemical element** is a chemical substance that cannot be broken down into other substances. The basic particle that constitutes a chemical element is the atom, and chemical elements are distinguished from each other by the number of protons in the nuclei of their atoms. This is in contrast to chemical compounds and mixtures.
+> >
+> > Almost all of the baryonic matter of the universe is composed of chemical elements (among rare exceptions are neutron stars).  When different elements undergo chemical reactions, atoms are rearranged into new compounds held together by chemical bonds. Only a minority of elements, such as silver and gold, are found uncombined as relatively pure native element minerals. Nearly all other naturally occurring elements occur in the Earth as compounds or mixtures. Air is primarily a mixture of the elements nitrogen, oxygen, and argon, though it does contain compounds including carbon dioxide and water.
+^deletion-opus-20261225-0353-2
+
+> [!addition]+ +🟩🤖 opus_2026_12_25_03_53: Kept B's intro line and license badge plus A's group sections and wikidata link, and used A's newer-looking abstract with its line breaks and shorter 'distinguished by' wording instead of B's 'distinguished from each other by'. 🤖
+> Shared Facts about chemical Elements
+>
+> [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+>
+> ## Primary Groups 
+> 8 Groups corresponding to 2 \* 4  Electrons in [[sp-Orbitals]]
+>
+> ### [Group-01-Alkali](Chemical_Element/Group-01-Alkali)
+>
+> ### [Group-02-Earth-Alkaline](Chemical_Element/Group-02-Earth-Alkaline)
+>
+> ### In Period 6, the [Lanthanide](Chemical_Element/Lanthanide) appears here
+>
+> ### In Period 7, the [Actinide](Chemical_Element/Actinide) appears here
+>
+> ### as of Period 4, the [metallic Groups](#Metallic%20Groups) appear here
+>
+> ### [Group-13-Boron](Chemical_Element/Group-13-Boron)
+>
+> ### [Group-14-Carbon](Chemical_Element/Group-14-Carbon)
+>
+> ### [Group-15-Nitrogen](Chemical_Element/Group-15-Nitrogen)
+>
+> ### [Group-16-Chalcogene](Chemical_Element/Group-16-Chalcogene)
+>
+> ### [Group-17-Halogen](Chemical_Element/Group-17-Halogen)
+>
+> ### [Group-18-Nobel-Gases](Chemical_Element/Group-18-Nobel-Gases)
+>
+> ## Metallic Groups
+> 10 Groups corresponding to 2 \* 5  Electrons in [[d-Orbitals]]
+>
+> ### [Group-03-Scandium](Chemical_Element/Group-03-Scandium)
+>
+> ### [Group-04-Titanium](Chemical_Element/Group-04-Titanium)
+>
+> ### [Group-05-Vanadium](Chemical_Element/Group-05-Vanadium)
+>
+> ### [Group-06-Chromium](Chemical_Element/Group-06-Chromium)
+>
+> ### [Group-07-Manganese](Chemical_Element/Group-07-Manganese)
+>
+> ### [Group-08-Iron](Chemical_Element/Group-08-Iron)
+>
+> ### [Group-09-Cobalt](Chemical_Element/Group-09-Cobalt)
+>
+> ### [Group-10-Nickel](Chemical_Element/Group-10-Nickel)
+>
+> ### [Group-11-Copper](Chemical_Element/Group-11-Copper)
+>
+> ### [Group-12-Zinc](Chemical_Element/Group-12-Zinc)
+>
+> #is_/same_as :: [[../WikiData/WD~Chemical_element,11344|WD~Chemical_element,11344]] 
+>
+> ## #has_/text_of_/abstract 
+>
+> > A **Chemical element** is a chemical substance that cannot be broken down into other substances. 
+> > The basic particle that constitutes a chemical element is the atom, 
+> > and chemical elements are distinguished by the number of protons in the nuclei of their atoms. 
+> > This is in contrast to chemical compounds and mixtures.
+> >
+> > Almost all of the baryonic matter of the universe is composed of chemical elements 
+> > (among rare exceptions are neutron stars).  When different elements undergo chemical reactions, atoms are rearranged into new compounds held together by chemical bonds. Only a minority of elements, such as silver and gold, are found uncombined as relatively pure native element minerals. Nearly all other naturally occurring elements occur in the Earth as compounds or mixtures. Air is primarily a mixture of the elements nitrogen, oxygen, and argon, though it does contain compounds including carbon dioxide and water.
+^addition-opus-20261225-0353
+
 >
 > The history of the discovery and use of the elements began with primitive human societies that discovered native minerals like carbon, sulfur, copper and gold (though the concept of a chemical element was not yet understood). Attempts to classify materials such as these resulted in the concepts of classical elements, alchemy, and various similar theories throughout human history.  Much of the modern understanding of elements developed from the work of Dmitri Mendeleev, a Russian chemist who published the first recognizable periodic table in 1869. This table organizes the elements by increasing atomic number into rows ("periods") in which the columns ("groups") share recurring ("periodic") physical and chemical properties. The periodic table summarizes various properties of the elements, allowing chemists to derive relationships between them and to make predictions about compounds and potential new ones.
 >
@@ -541,17 +636,17 @@ dv_has_:
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Chemistry/Chemical_Element|Chemical_Element]] 
+### #is_/same_as :: [[/_Standards/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] |==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==]] 
 
-### #is_/same_as :: [[/_public/Chemistry/Chemical_Element.public|Chemical_Element.public]] 
+### #is_/same_as :: [[/_public/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .public|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.public]] 
 
-### #is_/same_as :: [[/_internal/Chemistry/Chemical_Element.internal|Chemical_Element.internal]] 
+### #is_/same_as :: [[/_internal/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .internal|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.internal]] 
 
-### #is_/same_as :: [[/_protect/Chemistry/Chemical_Element.protect|Chemical_Element.protect]] 
+### #is_/same_as :: [[/_protect/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .protect|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.protect]] 
 
-### #is_/same_as :: [[/_private/Chemistry/Chemical_Element.private|Chemical_Element.private]] 
+### #is_/same_as :: [[/_private/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .private|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.private]] 
 
-### #is_/same_as :: [[/_personal/Chemistry/Chemical_Element.personal|Chemical_Element.personal]] 
+### #is_/same_as :: [[/_personal/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .personal|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.personal]] 
 
-### #is_/same_as :: [[/_secret/Chemistry/Chemical_Element.secret|Chemical_Element.secret]] 
+### #is_/same_as :: [[/_secret/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .secret|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.secret]] 
 

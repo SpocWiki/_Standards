@@ -1,6 +1,248 @@
 ---
+aliases:
+- Aferdis akruran
+- Afrḍis akimyan
+- alggaaunâs
+- algâaamnâs
+- alkuaine
+- Ama-elementhi
+- Apilẹ̀ṣẹ̀ kẹ́míkà
+- apỹi kímiko
+- bunstoo kemmigagh
+- cheemisk element
+- Cheemsch Element
+- Chemical Element
+- chemický prvek
+- chemický prvok
+- chemiese element
+- cheminis elementas
+- chemisch element
+- chemisches Element
+- chimic element
+- Curiye kimiko
+- Datu kimia
+- Drah kimia
+- dúil cheimiceach
+- Eileamaid cheimigeach
+- Eleman chimik
+- Elemen blong Kemistri
+- Elemen kimia
+- Elemende chìmeche
+- Element
+- element chimic
+- Element chimich
+- Element chìmich
+- element kimik
+- element kimiku
+- element quimic
+- element químic
+- elemente
+- elementi chimici
+- Elementi za kikemia
+- elemento
+- Elemento chimego
+- elemento chimic
+- elemento chimico
+- elemento cimical
+- Elemento kimiko
+- elemento kímiko
+- Elemento quimico
+- elemento químico
+- Elementong kimikal
+- Elementu chìmicu
+- elementu kimiko
+- elementu químicu
+- elementum
+- elementê kimyewi
+- elfen gemegol
+- Elfenn gimiek
+- elimentu chìmicu
+- Elven gymyk
+- frumefni
+- Frumevni
+- gemysk elemint
+- grundstof
+- grundämne
+- grunnstoff
+- hemijski element
+- himine element
+- himiyaviy element
+- Hoà-ha̍k goân-sò͘
+- Huá-hŏk nguòng-só
+- Hēafodgesceaft
+- Ikhemikhali
+- Keemiline element
+- kemia elemento
+- Kemijski element
+- Kemikill Element
+- kemični element
+- Kemėnis elements
+- Kimikal eliment
+- Kimiko nga elemento
+- kimyasal element
+- Kimyoviy unsur
+- Kimyəvi element
+- kule insa pi wan lili awen
+- Kumumea kemikala
+- kémiai elem
+- Lömin kiemavik
+- maadthhammoe
+- Ngièn-su
+- nguyên tố hóa học
+- Nhangande yeMushonga
+- pierwiastek chemiczny
+- Qallawa
+- Rasaenik element
+- selratni
+- Sjemisch element
+- Unsur kimia
+- vaqyoz yienzsoq
+- vuodoábnas
+- vuođđoábnas
+- vuođđoávnnas
+- Wahiyyoo(elementii)
+- Xeet
+- Éléman chimik
+- élément chimique
+- Êlément
+- ĥemia elemento
+- ķīmiskais elements
+- χημικό στοιχείο
+- унсурҳои кимёӣ
+- хімічний елемент
+- хімічны элемент
+- хімічны элемэнт
+- Хемічный елемент
+- хемијски елемент
+- хемиски елемент
+- хими ёзнэт
+- Хими элеменчĕсем
+- Химиин элемент
+- химий тӱҥлык
+- Химийн элемент
+- химик элемент
+- Химиктиг элемент
+- химион элемент
+- Химичен елемент
+- химический элемент
+- Химия элемена
+- Химиялык элемент
+- Химиялық элементтер
+- химиянь элементсь
+- քիմիական տարր
+- Քիմիական Տարրեր
+- יסוד כימי
+- כעמישער עלעמענט
+- توخمی کیمیایی
+- رساێن تۄتھ
+- عنصر
+- عنصر كيماوى
+- عنصر كيماوي
+- عنصر كيميائي
+- عنصور کيميا
+- کيمياوي توکی
+- کیمیائی عنصر
+- کیمیاسال المنتلر
+- ڪيميائي عنصر
+- ߖߎ߲ߛߊ ߝߌ߬ߛߌ
+- तत्त्वम्
+- मूलद्रव्य
+- रसायनिक तत्त्व
+- रसायनिक तत्व
+- रासायनिक तत्त्व
+- रासायनिक तत्व
+- মৌলিক পদার্থ
+- ৰাসায়নিক মৌল
+- ਰਸਾਇਣਕ ਤੱਤ
+- તત્વ
+- ରାସାୟନିକ ମୌଳିକ
+- தனிமம்
+- మూలకము
+- ಮೂಲಧಾತು
+- മൂലകം
+- රසායනික මූලද් රව් යය
+- ธาตุ
+- ဒြပ်စင်
+- ქიმიური ელემენტი
+- ንጥረ ነገር
+- ធាតុគីមី
+- ⴰⴼⵔⴷⵉⵙ ⴰⴽⵔⵓⵔⴰⵏ
+- 元素
+- 元素单子
+- 化学元素
+- 化學元素
+- 원소
+- chemical element
+has_id_wikidata: Q11344
+Commons_category: Chemical elements
+Commons_gallery: Chemical element
+described_by_source:
+- '[[../WikiData/WD~Brockhaus_and_Efron_Encyclopedic_Dictionary,602358|WD~Brockhaus_and_Efron_Encyclopedic_Dictionary,602358]]'
+- '[[/_Standards/WikiData/WD~Encyclopædia_Britannica_11th_edition,867541|WD~Encyclopædia_Britannica_11th_edition,867541]]'
+- '[[/_Standards/WikiData/WD~Armenian_Soviet_Encyclopedia,2657718|WD~Armenian_Soviet_Encyclopedia,2657718]]'
+- '[[/_Standards/WikiData/WD~Granat_Encyclopedic_Dictionary,4532138|WD~Granat_Encyclopedic_Dictionary,4532138]]'
+- '[[/_Standards/WikiData/WD~Small_Brockhaus_and_Efron_Encyclopedic_Dictionary,19180675|WD~Small_Brockhaus_and_Efron_Encyclopedic_Dictionary,19180675]]'
+- '[[/_Standards/WikiData/WD~Great_Soviet_Encyclopedia_(1926_1947),20078554|WD~Great_Soviet_Encyclopedia_(1926_1947),20078554]]'
+- '[[/_Standards/WikiData/WD~Small_Soviet_Encyclopedia,66386517|WD~Small_Soviet_Encyclopedia,66386517]]'
+different_from:
+- '[[/_Standards/WikiData/WD~elemental,1786347|WD~elemental,1786347]]'
+- '[[/_Standards/WikiData/WD~simple_substance,2512777|WD~simple_substance,2512777]]'
+has_cause: '[[/_Standards/WikiData/WD~atomic_number,23809|WD~atomic_number,23809]]'
+has_characteristic: '[[/_Standards/WikiData/WD~type_of_chemical_entity,113145171|WD~type_of_chemical_entity,113145171]]'
+has_list: '[[/_Standards/WikiData/WD~list_of_elements_by_atomic_properties,6618793|WD~list_of_elements_by_atomic_properties,6618793]]'
+icon: atom_symbol
+IEV_number: 113-05-37
+image: http://commons.wikimedia.org/wiki/Special:FilePath/Periodic%20table%20%2832-col%2C%20enwiki%29%2C%20black%20and%20white.png
+instance_of:
+- '[[/_Standards/WikiData/WD~group_or_class_of_chemical_substances,17339814|WD~group_or_class_of_chemical_substances,17339814]]'
+- '[[/_Standards/WikiData/WD~second-order_class,24017414|WD~second-order_class,24017414]]'
+is_metaclass_for: '[[/_Standards/WikiData/WD~chemical_substance,79529|WD~chemical_substance,79529]]'
+Krugosvet_article:
+- nauka_i_tehnika/himiya/ELEMENTI_HIMICHESKIE.html
+- nauka_i_tehnika/himiya/HIMICHESKIE_ELEMENTI_V_PRIRODE_–_KRUGOVOROT_I_MIGRATSIYA.html
+MeSH_tree_code: D01.268
+OmegaWiki_Defined_Meaning: 1137
+opposite_of: '[[/_Standards/WikiData/WD~chemical_anti-element,9158156|WD~chemical_anti-element,9158156]]'
+part_of:
+- '[[/_Standards/WikiData/WD~periodic_table,10693|WD~periodic_table,10693]]'
+- '[[/_Standards/WikiData/WD~chemical_compound,11173|WD~chemical_compound,11173]]'
+pronunciation_audio: http://commons.wikimedia.org/wiki/Special:FilePath/LL-Q150%20%28fra%29-Guilhelma-%C3%A9l%C3%A9ment%20chimique.wav
+properties_for_this_type:
+- time of discovery or invention
+- atomic number
+- electronegativity
+- oxidation state
+- density
+- melting point
+- boiling point
+- ionic radius
+- discoverer or inventor
+- named after
+- location of discovery
+- element symbol
+said_to_be_the_same_as: '[[/_Standards/WikiData/WD~simple_substance,2512777|WD~simple_substance,2512777]]'
+Stack_Exchange_tag:
+- https://chemistry.stackexchange.com/tags/elements
+- https://physics.stackexchange.com/tags/elements
+studied_in: '[[/_Standards/WikiData/WD~chemistry,2329|WD~chemistry,2329]]'
+subclass_of: '[[/_Standards/WikiData/WD~chemical_substance,79529|WD~chemical_substance,79529]]'
+topic_s_main_template:
+- '[[/_Standards/WikiData/WD~Template_Periodic_table_(navbox),5866775|WD~Template_Periodic_table_(navbox),5866775]]'
+- '[[/_Standards/WikiData/WD~Template_Periodic_table,6310132|WD~Template_Periodic_table,6310132]]'
+- '[[/_Standards/WikiData/WD~Template_Infobox_element,52484|WD~Template_Infobox_element,52484]]'
+UMLS_CUI: C0013879
+union_of: '[[/_Standards/WikiData/WD~list_of_values_as_qualifiers,23766486|WD~list_of_values_as_qualifiers,23766486]]'
+Wolfram_Language_entity_type: Element
 dv_is_:
   same_as:
+  - '[[../WikiData/WD~Chemical_element,11344|WD~Chemical_element,11344]]'
+  - '[[/_Standards/Chemistry/Chemical_Element|Chemical_Element]]'
+  - '[[/_public/Chemistry/Chemical_Element.public|Chemical_Element.public]]'
+  - '[[/_internal/Chemistry/Chemical_Element.internal|Chemical_Element.internal]]'
+  - '[[/_protect/Chemistry/Chemical_Element.protect|Chemical_Element.protect]]'
+  - '[[/_private/Chemistry/Chemical_Element.private|Chemical_Element.private]]'
+  - '[[/_personal/Chemistry/Chemical_Element.personal|Chemical_Element.personal]]'
+  - '[[/_secret/Chemistry/Chemical_Element.secret|Chemical_Element.secret]]'
   - '[[/_Standards/Chemistry/Chemical_Element/README|README]]'
   - '[[/_public/Chemistry/Chemical_Element/README.public|README.public]]'
   - '[[/_internal/Chemistry/Chemical_Element/README.internal|README.internal]]'
@@ -9,6 +251,14 @@ dv_is_:
   - '[[/_personal/Chemistry/Chemical_Element/README.personal|README.personal]]'
   - '[[/_secret/Chemistry/Chemical_Element/README.secret|README.secret]]'
 dv_is_same_as:
+- '[[../WikiData/WD~Chemical_element,11344|WD~Chemical_element,11344]]'
+- '[[/_Standards/Chemistry/Chemical_Element|Chemical_Element]]'
+- '[[/_public/Chemistry/Chemical_Element.public|Chemical_Element.public]]'
+- '[[/_internal/Chemistry/Chemical_Element.internal|Chemical_Element.internal]]'
+- '[[/_protect/Chemistry/Chemical_Element.protect|Chemical_Element.protect]]'
+- '[[/_private/Chemistry/Chemical_Element.private|Chemical_Element.private]]'
+- '[[/_personal/Chemistry/Chemical_Element.personal|Chemical_Element.personal]]'
+- '[[/_secret/Chemistry/Chemical_Element.secret|Chemical_Element.secret]]'
 - '[[/_Standards/Chemistry/Chemical_Element/README|README]]'
 - '[[/_public/Chemistry/Chemical_Element/README.public|README.public]]'
 - '[[/_internal/Chemistry/Chemical_Element/README.internal|README.internal]]'
@@ -16,7 +266,6 @@ dv_is_same_as:
 - '[[/_private/Chemistry/Chemical_Element/README.private|README.private]]'
 - '[[/_personal/Chemistry/Chemical_Element/README.personal|README.personal]]'
 - '[[/_secret/Chemistry/Chemical_Element/README.secret|README.secret]]'
-has_id_wikidata: Q11344
 dv_has_:
   name_:
     ace: Drah kimia
@@ -233,188 +482,149 @@ dv_has_:
     zh_sg: 化学元素
     zh_tw: 化學元素
     zu: Ama-elementhi
-aliases:
-- Aferdis akruran
-- Afrḍis akimyan
-- alggaaunâs
-- algâaamnâs
-- alkuaine
-- Ama-elementhi
-- Apilẹ̀ṣẹ̀ kẹ́míkà
-- apỹi kímiko
-- bunstoo kemmigagh
-- cheemisk element
-- Cheemsch Element
-- chemical element
-- chemický prvek
-- chemický prvok
-- chemiese element
-- cheminis elementas
-- chemisch element
-- chemisches Element
-- chimic element
-- Curiye kimiko
-- Datu kimia
-- Drah kimia
-- dúil cheimiceach
-- Eileamaid cheimigeach
-- Eleman chimik
-- Elemen blong Kemistri
-- Elemen kimia
-- Elemende chìmeche
-- Element
-- element chimic
-- Element chimich
-- Element chìmich
-- element kimik
-- element kimiku
-- element quimic
-- element químic
-- elemente
-- elementi chimici
-- Elementi za kikemia
-- elemento
-- Elemento chimego
-- elemento chimic
-- elemento chimico
-- elemento cimical
-- Elemento kimiko
-- elemento kímiko
-- Elemento quimico
-- elemento químico
-- Elementong kimikal
-- Elementu chìmicu
-- elementu kimiko
-- elementu químicu
-- elementum
-- elementê kimyewi
-- elfen gemegol
-- Elfenn gimiek
-- elimentu chìmicu
-- Elven gymyk
-- frumefni
-- Frumevni
-- gemysk elemint
-- grundstof
-- grundämne
-- grunnstoff
-- hemijski element
-- himine element
-- himiyaviy element
-- Hoà-ha̍k goân-sò͘
-- Huá-hŏk nguòng-só
-- Hēafodgesceaft
-- Ikhemikhali
-- Keemiline element
-- kemia elemento
-- Kemijski element
-- Kemikill Element
-- kemični element
-- Kemėnis elements
-- Kimikal eliment
-- Kimiko nga elemento
-- kimyasal element
-- Kimyoviy unsur
-- Kimyəvi element
-- kule insa pi wan lili awen
-- Kumumea kemikala
-- kémiai elem
-- Lömin kiemavik
-- maadthhammoe
-- Ngièn-su
-- nguyên tố hóa học
-- Nhangande yeMushonga
-- pierwiastek chemiczny
-- Qallawa
-- Rasaenik element
-- selratni
-- Sjemisch element
-- Unsur kimia
-- vaqyoz yienzsoq
-- vuodoábnas
-- vuođđoábnas
-- vuođđoávnnas
-- Wahiyyoo(elementii)
-- Xeet
-- Éléman chimik
-- élément chimique
-- Êlément
-- ĥemia elemento
-- ķīmiskais elements
-- χημικό στοιχείο
-- унсурҳои кимёӣ
-- хімічний елемент
-- хімічны элемент
-- хімічны элемэнт
-- Хемічный елемент
-- хемијски елемент
-- хемиски елемент
-- хими ёзнэт
-- Хими элеменчĕсем
-- Химиин элемент
-- химий тӱҥлык
-- Химийн элемент
-- химик элемент
-- Химиктиг элемент
-- химион элемент
-- Химичен елемент
-- химический элемент
-- Химия элемена
-- Химиялык элемент
-- Химиялық элементтер
-- химиянь элементсь
-- քիմիական տարր
-- Քիմիական Տարրեր
-- יסוד כימי
-- כעמישער עלעמענט
-- توخمی کیمیایی
-- رساێن تۄتھ
-- عنصر
-- عنصر كيماوى
-- عنصر كيماوي
-- عنصر كيميائي
-- عنصور کيميا
-- کيمياوي توکی
-- کیمیائی عنصر
-- کیمیاسال المنتلر
-- ڪيميائي عنصر
-- ߖߎ߲ߛߊ ߝߌ߬ߛߌ
-- तत्त्वम्
-- मूलद्रव्य
-- रसायनिक तत्त्व
-- रसायनिक तत्व
-- रासायनिक तत्त्व
-- रासायनिक तत्व
-- মৌলিক পদার্থ
-- ৰাসায়নিক মৌল
-- ਰਸਾਇਣਕ ਤੱਤ
-- તત્વ
-- ରାସାୟନିକ ମୌଳିକ
-- தனிமம்
-- మూలకము
-- ಮೂಲಧಾತು
-- മൂലകം
-- රසායනික මූලද් රව් යය
-- ธาตุ
-- ဒြပ်စင်
-- ქიმიური ელემენტი
-- ንጥረ ነገር
-- ធាតុគីមី
-- ⴰⴼⵔⴷⵉⵙ ⴰⴽⵔⵓⵔⴰⵏ
-- 元素
-- 元素单子
-- 化学元素
-- 化學元素
-- 원소
 ---
+
 # Obsidian.Elements
-Shared Facts about chemical Elements
 
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
-
-> A **Chemical element** is a chemical substance that cannot be broken down into other substances. The basic particle that constitutes a chemical element is the atom, and chemical elements are distinguished from each other by the number of protons in the nuclei of their atoms. This is in contrast to chemical compounds and mixtures.
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md 🤖
 >
-> Almost all of the baryonic matter of the universe is composed of chemical elements (among rare exceptions are neutron stars).  When different elements undergo chemical reactions, atoms are rearranged into new compounds held together by chemical bonds. Only a minority of elements, such as silver and gold, are found uncombined as relatively pure native element minerals. Nearly all other naturally occurring elements occur in the Earth as compounds or mixtures. Air is primarily a mixture of the elements nitrogen, oxygen, and argon, though it does contain compounds including carbon dioxide and water.
+> ## Primary Groups 
+> 8 Groups corresponding to 2 \* 4  Electrons in [[sp-Orbitals]]
+>
+> ### [Group-01-Alkali](Group-01-Alkali)
+>
+> ### [Group-02-Earth-Alkaline](Group-02-Earth-Alkaline)
+>
+> ### In Period 6, the [Lanthanide](Lanthanide) appears here
+>
+> ### In Period 7, the [Actinide](Actinide) appears here
+>
+> ### as of Period 4, the [metallic Groups](#Metallic%20Groups) appear here
+>
+> ### [Group-13-Boron](Group-13-Boron)
+>
+> ### [Group-14-Carbon](Group-14-Carbon)
+>
+> ### [Group-15-Nitrogen](Group-15-Nitrogen)
+>
+> ### [Group-16-Chalcogene](Group-16-Chalcogene)
+>
+> ### [Group-17-Halogen](Group-17-Halogen)
+>
+> ### [Group-18-Nobel-Gases](Group-18-Nobel-Gases)
+>
+> ## Metallic Groups
+> 10 Groups corresponding to 2 \* 5  Electrons in [[d-Orbitals]]
+>
+> ### [Group-03-Scandium](Group-03-Scandium)
+>
+> ### [Group-04-Titanium](Group-04-Titanium)
+>
+> ### [Group-05-Vanadium](Group-05-Vanadium)
+>
+> ### [Group-06-Chromium](Group-06-Chromium)
+>
+> ### [Group-07-Manganese](Group-07-Manganese)
+>
+> ### [Group-08-Iron](Group-08-Iron)
+>
+> ### [Group-09-Cobalt](Group-09-Cobalt)
+>
+> ### [Group-10-Nickel](Group-10-Nickel)
+>
+> ### [Group-11-Copper](Group-11-Copper)
+>
+> ### [Group-12-Zinc](Group-12-Zinc)
+>
+> #is_/same_as :: [[../WikiData/WD~Chemical_element,11344|WD~Chemical_element,11344]] 
+>
+> ## #has_/text_of_/abstract 
+>
+> > A **Chemical element** is a chemical substance that cannot be broken down into other substances. 
+> > The basic particle that constitutes a chemical element is the atom, 
+> > and chemical elements are distinguished by the number of protons in the nuclei of their atoms. 
+> > This is in contrast to chemical compounds and mixtures.
+> >
+> > Almost all of the baryonic matter of the universe is composed of chemical elements 
+> > (among rare exceptions are neutron stars).  When different elements undergo chemical reactions, atoms are rearranged into new compounds held together by chemical bonds. Only a minority of elements, such as silver and gold, are found uncombined as relatively pure native element minerals. Nearly all other naturally occurring elements occur in the Earth as compounds or mixtures. Air is primarily a mixture of the elements nitrogen, oxygen, and argon, though it does contain compounds including carbon dioxide and water.
+^deletion-opus-20261225-0353
+
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: B _Standards/Chemistry/Chemical_Element/README.md 🤖
+> Shared Facts about chemical Elements
+>
+> [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+>
+> > A **Chemical element** is a chemical substance that cannot be broken down into other substances. The basic particle that constitutes a chemical element is the atom, and chemical elements are distinguished from each other by the number of protons in the nuclei of their atoms. This is in contrast to chemical compounds and mixtures.
+> >
+> > Almost all of the baryonic matter of the universe is composed of chemical elements (among rare exceptions are neutron stars).  When different elements undergo chemical reactions, atoms are rearranged into new compounds held together by chemical bonds. Only a minority of elements, such as silver and gold, are found uncombined as relatively pure native element minerals. Nearly all other naturally occurring elements occur in the Earth as compounds or mixtures. Air is primarily a mixture of the elements nitrogen, oxygen, and argon, though it does contain compounds including carbon dioxide and water.
+^deletion-opus-20261225-0353-2
+
+> [!addition]+ +🟩🤖 opus_2026_12_25_03_53: Kept B's intro line and license badge plus A's group sections and wikidata link, and used A's newer-looking abstract with its line breaks and shorter 'distinguished by' wording instead of B's 'distinguished from each other by'. 🤖
+> Shared Facts about chemical Elements
+>
+> [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+>
+> ## Primary Groups 
+> 8 Groups corresponding to 2 \* 4  Electrons in [[sp-Orbitals]]
+>
+> ### [Group-01-Alkali](Group-01-Alkali)
+>
+> ### [Group-02-Earth-Alkaline](Group-02-Earth-Alkaline)
+>
+> ### In Period 6, the [Lanthanide](Lanthanide) appears here
+>
+> ### In Period 7, the [Actinide](Actinide) appears here
+>
+> ### as of Period 4, the [metallic Groups](#Metallic%20Groups) appear here
+>
+> ### [Group-13-Boron](Group-13-Boron)
+>
+> ### [Group-14-Carbon](Group-14-Carbon)
+>
+> ### [Group-15-Nitrogen](Group-15-Nitrogen)
+>
+> ### [Group-16-Chalcogene](Group-16-Chalcogene)
+>
+> ### [Group-17-Halogen](Group-17-Halogen)
+>
+> ### [Group-18-Nobel-Gases](Group-18-Nobel-Gases)
+>
+> ## Metallic Groups
+> 10 Groups corresponding to 2 \* 5  Electrons in [[d-Orbitals]]
+>
+> ### [Group-03-Scandium](Group-03-Scandium)
+>
+> ### [Group-04-Titanium](Group-04-Titanium)
+>
+> ### [Group-05-Vanadium](Group-05-Vanadium)
+>
+> ### [Group-06-Chromium](Group-06-Chromium)
+>
+> ### [Group-07-Manganese](Group-07-Manganese)
+>
+> ### [Group-08-Iron](Group-08-Iron)
+>
+> ### [Group-09-Cobalt](Group-09-Cobalt)
+>
+> ### [Group-10-Nickel](Group-10-Nickel)
+>
+> ### [Group-11-Copper](Group-11-Copper)
+>
+> ### [Group-12-Zinc](Group-12-Zinc)
+>
+> #is_/same_as :: [[../WikiData/WD~Chemical_element,11344|WD~Chemical_element,11344]] 
+>
+> ## #has_/text_of_/abstract 
+>
+> > A **Chemical element** is a chemical substance that cannot be broken down into other substances. 
+> > The basic particle that constitutes a chemical element is the atom, 
+> > and chemical elements are distinguished by the number of protons in the nuclei of their atoms. 
+> > This is in contrast to chemical compounds and mixtures.
+> >
+> > Almost all of the baryonic matter of the universe is composed of chemical elements 
+> > (among rare exceptions are neutron stars).  When different elements undergo chemical reactions, atoms are rearranged into new compounds held together by chemical bonds. Only a minority of elements, such as silver and gold, are found uncombined as relatively pure native element minerals. Nearly all other naturally occurring elements occur in the Earth as compounds or mixtures. Air is primarily a mixture of the elements nitrogen, oxygen, and argon, though it does contain compounds including carbon dioxide and water.
+^addition-opus-20261225-0353
+
 >
 > The history of the discovery and use of the elements began with primitive human societies that discovered native minerals like carbon, sulfur, copper and gold (though the concept of a chemical element was not yet understood). Attempts to classify materials such as these resulted in the concepts of classical elements, alchemy, and various similar theories throughout human history.  Much of the modern understanding of elements developed from the work of Dmitri Mendeleev, a Russian chemist who published the first recognizable periodic table in 1869. This table organizes the elements by increasing atomic number into rows ("periods") in which the columns ("groups") share recurring ("periodic") physical and chemical properties. The periodic table summarizes various properties of the elements, allowing chemists to derive relationships between them and to make predictions about compounds and potential new ones.
 >
@@ -425,17 +635,17 @@ Shared Facts about chemical Elements
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Chemistry/Chemical_Element/README|README]] 
+### #is_/same_as :: [[/_Standards/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] |==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==]] 
 
-### #is_/same_as :: [[/_public/Chemistry/Chemical_Element/README.public|README.public]] 
+### #is_/same_as :: [[/_public/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .public|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.public]] 
 
-### #is_/same_as :: [[/_internal/Chemistry/Chemical_Element/README.internal|README.internal]] 
+### #is_/same_as :: [[/_internal/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .internal|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.internal]] 
 
-### #is_/same_as :: [[/_protect/Chemistry/Chemical_Element/README.protect|README.protect]] 
+### #is_/same_as :: [[/_protect/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .protect|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.protect]] 
 
-### #is_/same_as :: [[/_private/Chemistry/Chemical_Element/README.private|README.private]] 
+### #is_/same_as :: [[/_private/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .private|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.private]] 
 
-### #is_/same_as :: [[/_personal/Chemistry/Chemical_Element/README.personal|README.personal]] 
+### #is_/same_as :: [[/_personal/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .personal|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.personal]] 
 
-### #is_/same_as :: [[/_secret/Chemistry/Chemical_Element/README.secret|README.secret]] 
+### #is_/same_as :: [[/_secret/Chemistry/Chemical_Element==🟩/README==^[+🟩🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] .secret|==🟥~~Chemical_Element~~==^[~🟧🤖 opus_2026_12_25_03_53: A _Standards/Chemistry/Chemical_Element.md: The two sides differ only in which file the same_as links point to (the sibling note or the README folder note), so I preferred side B's folder-note targets as the newer-looking layout, but this is a judgment call that needs review. 🤖] ==🟩README==.secret]] 
 

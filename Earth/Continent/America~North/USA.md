@@ -712,7 +712,8 @@ ethnic_group:
 - '[[/_Standards/WikiData/WD~African_Americans,49085|WD~African_Americans,49085]]'
 - '[[/_Standards/WikiData/WD~Native_Americans_in_the_United_States,49297|WD~Native_Americans_in_the_United_States,49297]]'
 executive_body: '[[/_Standards/WikiData/WD~Federal_Government_of_the_United_States,48525|WD~Federal_Government_of_the_United_States,48525]]'
-expiryDate: ''
+#🟥 expiryDate: ''  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+expiryDate:  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
 external_data_available_at_URL: https://www.data.gov/
 Facebook_username: USAGov
 female_population:
@@ -778,18 +779,21 @@ ISO_3166_1_alpha_3_code: USA
 ISO_3166_1_numeric_code: 840
 isReadOnly: false
 ITU_letter_code: USA
-keywords: ''
+#🟥 keywords: ''  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+keywords:  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
 Krugosvet_article: strany_mira/SOEDINENNIE_SHTATI_AMERIKI.html
 Languages:
 - en-US
 language_used: '[[/_Standards/WikiData/WD~English,1860|WD~English,1860]]'
-layout: ''
+#🟥 layout: ''  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+layout:  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
 legislative_body: '[[/_Standards/WikiData/WD~United_States_Congress,11268|WD~United_States_Congress,11268]]'
 Libris_URI: xv8b9vvg52nbbxp
 licence_plate_code: USA
 license: CC BY-SA 4.0
 life_expectancy: 77
-linkTitle: ''
+#🟥 linkTitle: ''  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+linkTitle:  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
 literacy_rate: 99.4
 located_in_or_next_to_body_of_water:
 - '[[/_Standards/WikiData/WD~Arctic_Ocean,788|WD~Arctic_Ocean,788]]'
@@ -957,7 +961,8 @@ public_holiday:
 - '[[/_Standards/WikiData/WD~Labor_Day,848352|WD~Labor_Day,848352]]'
 - '[[/_Standards/WikiData/WD~Thanksgiving,2913791|WD~Thanksgiving,2913791]]'
 publish: true
-publishDate: ''
+#🟥 publishDate: ''  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+publishDate:  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
 railway_traffic_side: '[[/_Standards/WikiData/WD~right,14565199|WD~right,14565199]]'
 relief_location_map: http://commons.wikimedia.org/wiki/Special:FilePath/Usa%20edcp%20%28%2BHI%20%2BAK%29%20relief%20location%20map.svg
 replaces:
@@ -1028,8 +1033,10 @@ YouTube_handle: USAgov1
 dv_has_:
   duration_: P241Y7M3W5DT21H24M3.639S
   image_for_:
-    coat_of_arms: '[[./USA/Coat_of_Arms_of_the_United_States_(obverse).svg|Coat_of_Arms_of_the_United_States_(obverse).svg|250]]'
-    flag: '[[./USA/Flag_of_the_United_States.svg|Flag_of_the_United_States.svg|200]]'
+    #🟥 coat_of_arms: '[[./USA/Coat_of_Arms_of_the_United_States_(obverse).svg|Coat_of_Arms_of_the_United_States_(obverse).svg|250]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+    coat_of_arms: '[[./Coat_of_Arms_of_the_United_States_(obverse).svg|Coat_of_Arms_of_the_United_States_(obverse).svg|250]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+    #🟥 flag: '[[./USA/Flag_of_the_United_States.svg|Flag_of_the_United_States.svg|200]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+    flag: '[[./Flag_of_the_United_States.svg|Flag_of_the_United_States.svg|200]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
   name_:
     ab: Еиду Америкатәи Аштатқәа
     ace: Amirika Carékat
@@ -1419,13 +1426,15 @@ dv_has_:
     zh_tw: 美國
     zu: IMelika
   sound_of_:
-    anthem: '[[../../../../_public/xLarge.public/National-Anthem/Anthem-United-states.mp3|Anthem-United-states.mp3]]'
+    #🟥 anthem: '[[../../../../_public/xLarge.public/National-Anthem/Anthem-United-states.mp3|Anthem-United-states.mp3]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+    anthem: '[[Anthem-United-states.mp3|Anthem-United-states.mp3]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
   telephone_:
     Prefix_:
       International: 11
       country: 1
   time_:
     started: 1776-07-04T00:00:00.000+00:53
+    created: 1776-07-04T00:00:00.000+00:53
   url_for_:
     code_repository: https://github.com/SpocWiki/America-USA
 dv_has_name_en: United States of America
@@ -1442,16 +1451,27 @@ dv_is_:
   - '[[/_private/Earth/Continent/America~North/USA.private|USA.private]]'
   - '[[/_personal/Earth/Continent/America~North/USA.personal|USA.personal]]'
   - '[[/_secret/Earth/Continent/America~North/USA.secret|USA.secret]]'
+  - '[[/_Standards/Earth/Continent/America~North/USA/ReadMe|ReadMe]]'
+  - '[[/_public/Earth/Continent/America~North/USA/ReadMe.public|ReadMe.public]]'
+  - '[[/_internal/Earth/Continent/America~North/USA/ReadMe.internal|ReadMe.internal]]'
+  - '[[/_protect/Earth/Continent/America~North/USA/ReadMe.protect|ReadMe.protect]]'
+  - '[[/_private/Earth/Continent/America~North/USA/ReadMe.private|ReadMe.private]]'
+  - '[[/_personal/Earth/Continent/America~North/USA/ReadMe.personal|ReadMe.personal]]'
+  - '[[/_secret/Earth/Continent/America~North/USA/ReadMe.secret|ReadMe.secret]]'
+  instance_of:
+  - Country
 dv_Area-Total: 9809155
 dv_Area-Land: 9573110
 dv_has_place_continent: '[[North-America]]'
 dv_VehicleCode: USA
+dv_Capital: '[[USA/USA~Eastern/District_of_Columbia/City/Washington~City|Washington~City]]'
 dv_Alcohol-l: 9.4
 dv_Language-Id: 499
 dv_has_place_longitude: -94.8153
 dv_has_place_latitude: 39.2641
 dv_has_duration_: P241Y7M3W5DT21H24M3.639S
 dv_has_url_for_code_repository: https://github.com/SpocWiki/America-USA
+dv_has_time_created: 1776-07-04
 dv_is_same_as:
 - '[[../../../WikiData/WD~United_States_of_America,30|WD~United_States_of_America,30]]'
 - '[[/_Standards/Earth/Continent/America~North/USA|USA]]'
@@ -1461,39 +1481,126 @@ dv_is_same_as:
 - '[[/_private/Earth/Continent/America~North/USA.private|USA.private]]'
 - '[[/_personal/Earth/Continent/America~North/USA.personal|USA.personal]]'
 - '[[/_secret/Earth/Continent/America~North/USA.secret|USA.secret]]'
-dv_has_image_for_coat_of_arms: '[[./USA/Coat_of_Arms_of_the_United_States_(obverse).svg|Coat_of_Arms_of_the_United_States_(obverse).svg|250]]'
-dv_has_sound_of_anthem: '[[../../../../_public/xLarge.public/National-Anthem/Anthem-United-states.mp3|Anthem-United-states.mp3]]'
-dv_has_image_for_flag: '[[./USA/Flag_of_the_United_States.svg|Flag_of_the_United_States.svg|200]]'
+- '[[/_Standards/Earth/Continent/America~North/USA/ReadMe|ReadMe]]'
+- '[[/_public/Earth/Continent/America~North/USA/ReadMe.public|ReadMe.public]]'
+- '[[/_internal/Earth/Continent/America~North/USA/ReadMe.internal|ReadMe.internal]]'
+- '[[/_protect/Earth/Continent/America~North/USA/ReadMe.protect|ReadMe.protect]]'
+- '[[/_private/Earth/Continent/America~North/USA/ReadMe.private|ReadMe.private]]'
+- '[[/_personal/Earth/Continent/America~North/USA/ReadMe.personal|ReadMe.personal]]'
+- '[[/_secret/Earth/Continent/America~North/USA/ReadMe.secret|ReadMe.secret]]'
+#🟥 dv_has_image_for_coat_of_arms: '[[./USA/Coat_of_Arms_of_the_United_States_(obverse).svg|Coat_of_Arms_of_the_United_States_(obverse).svg|250]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+dv_has_image_for_coat_of_arms: '[[./Coat_of_Arms_of_the_United_States_(obverse).svg|Coat_of_Arms_of_the_United_States_(obverse).svg|250]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+#🟥 dv_has_sound_of_anthem: '[[../../../../_public/xLarge.public/National-Anthem/Anthem-United-states.mp3|Anthem-United-states.mp3]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+dv_has_sound_of_anthem: '[[Anthem-United-states.mp3|Anthem-United-states.mp3]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+#🟥 dv_has_image_for_flag: '[[./USA/Flag_of_the_United_States.svg|Flag_of_the_United_States.svg|200]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+dv_has_image_for_flag: '[[./Flag_of_the_United_States.svg|Flag_of_the_United_States.svg|200]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
 dv_has_telephone_prefix_international: 11
 dv_has_telephone_prefix_country: 1
 Unicode_character: 🇺🇸
 hist_area_km2: {"-75": 1783.3,"-50": 1059.8,"-25": 1396.1,"0": 297744.5,"25": 365859.8,"50": 287623.6,"75": 281016.1,"100": 264403.0,"125": 255234.0,"150": 239743.6,"175": 376985.0,"200": 272985.2,"225": 280577.4,"250": 285007.3,"275": 278253.9,"300": 263539.7,"325": 244741.4,"350": 226785.4,"375": 201731.5,"400": 190656.9,"425": 166080.8,"450": 152541.2,"475": 133032.3,"500": 120903.7,"525": 111286.4,"550": 107218.1,"575": 100190.7,"600": 94920.8,"625": 89559.7,"650": 88505.0,"675": 86250.4,"700": 84333.5,"725": 80415.9,"750": 78564.0,"775": 77132.4,"800": 75755.9,"825": 75939.3,"850": 71773.1,"875": 71234.5,"900": 67177.8,"925": 64696.8,"950": 61208.4,"975": 59116.6,"1000": 57898.7,"1025": 57078.7,"1050": 54368.9,"1075": 51842.9,"1100": 51176.3,"1125": 49684.4,"1150": 51675.8,"1175": 54612.9,"1200": 57880.2,"1225": 57273.4,"1250": 58905.1,"1275": 70515.0,"1300": 65968.8,"1325": 62134.6,"1350": 60379.8,"1375": 61063.7,"1400": 59023.3,"1425": 57439.1,"1450": 58870.1,"1475": 56835.9,"1500": 54995.3,"1525": 53320.2,"1550": 52062.9,"1575": 51222.8,"1600": 50306.7,"1625": 49172.5,"1650": 46931.1,"1675": 45352.0,"1700": 46290.9,"1725": 44810.7,"1750": 43426.0,"1775": 42701.7,"1800": 41781.3,"1825": 41102.6,"1850": 40185.4,"1875": 38822.2,"1900": 38459.4,"1925": 37008.6,"1950": 36462.3,"1975": 35460.4,"2000": 35448.1,"2025": 34705.2,"2050": 33571.0,"2075": 32635.1,"2100": 30754.2,"2125": 29364.6,"2150": 28134.4,"2175": 26962.8,"2200": 25381.6,"2225": 23453.9,"2250": 21457.4,"2275": 20017.3,"2300": 21010.5,"2325": 19312.7,"2350": 17376.4,"2375": 15707.2,"2400": 14716.7,"2425": 13813.7,"2450": 13116.1,"2475": 12491.4,"2500": 11820.3,"2525": 11197.1,"2550": 10599.6,"2575": 9878.8,"2600": 9242.0,"2625": 8661.8,"2650": 8240.0,"2675": 7811.1,"2700": 7487.5,"2725": 7208.5,"2750": 6924.4,"2775": 6554.1,"2800": 6192.3,"2825": 5777.1,"2850": 5455.0,"2875": 5147.9,"2900": 4867.7,"2925": 4577.4,"2950": 4368.5,"2975": 4139.8,"3000": 3970.3,"3025": 3749.2,"3050": 3560.8,"3075": 3404.4,"3100": 3225.6,"3125": 3043.2,"3150": 2886.7,"3175": 2721.3,"3200": 2581.9,"3225": 2435.1,"3250": 2266.3,"3275": 2106.6,"3300": 1996.1,"3325": 1876.3,"3350": 1779.0,"3375": 1687.6,"3400": 1586.3,"3425": 1458.9,"3450": 1387.5,"3475": 1312.4,"3500": 1222.0,"3525": 1133.5,"3550": 1069.8,"3575": 996.1,"3600": 911.3,"3625": 831.7,"3650": 758.9,"3675": 682.8,"3700": 625.8,"3725": 553.5,"3750": 495.0,"3775": 437.0,"3800": 388.3,"3825": 341.5,"3850": 293.7,"3875": 250.7,"3900": 215.1,"3925": 179.8,"3950": 150.2,"3975": 132.1,"4000": 108.7,"4025": 87.1}
+dv_is_instance_of:
+- Country
 ---
 
 # [[USA]] 🇺🇸 
 
 
-#has_/time_/started :: 1776-07-04 
-#has_/duration_ :: `=(default(this.has_time_stopped,date(now)) - this.has_time_started)`  
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: A _Standards/Earth/Continent/America~North/USA.md 🤖
+> #has_/time_/started :: 1776-07-04 
+> #has_/duration_ :: `=(default(this.has_time_stopped,date(now)) - this.has_time_started)`  
+>
+> However,  the process of establishing the United States as a sovereign nation 
+> continued through the Revolutionary War until 1784  
+> and the subsequent drafting and ratification of the U.S. Constitution in 1787.
+>
+> For more Details, check out [this Repository](https://github.com/SpocWiki/America-USA)
+> into the Subfolder `USA` so this Link can be resolved: [[USA/ReadMe|ReadMe]] 
+>
+> has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
+>
+> has_name_en = `=this.dv_has_name_en`
+> has_name_de = `=this.dv_has_name_de`
+^deletion-opus-20261225-0353
 
-However,  the process of establishing the United States as a sovereign nation 
-continued through the Revolutionary War until 1784  
-and the subsequent drafting and ratification of the U.S. Constitution in 1787.
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md 🤖
+> has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
+>
+> has_name_en = `=this.dv_has_name_en` 
+> has_name_de = `=this.dv_has_name_de` 
+^deletion-opus-20261225-0353-2
 
-For more Details, check out [this Repository](https://github.com/SpocWiki/America-USA)
-into the Subfolder `USA` so this Link can be resolved: [[USA/ReadMe|ReadMe]] 
-
-has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
-
-has_name_en = `=this.dv_has_name_en`
-has_name_de = `=this.dv_has_name_de`
+> [!addition]+ +🟩🤖 opus_2026_12_25_03_53: There was no base, and B is just the tail of A's text with trailing spaces added, so I kept A's fuller passage, including its link relative to A's path, and dropped B's trailing spaces. 🤖
+> #has_/time_/started :: 1776-07-04 
+> #has_/duration_ :: `=(default(this.has_time_stopped,date(now)) - this.has_time_started)`  
+>
+> However,  the process of establishing the United States as a sovereign nation 
+> continued through the Revolutionary War until 1784  
+> and the subsequent drafting and ratification of the U.S. Constitution in 1787.
+>
+> For more Details, check out [this Repository](https://github.com/SpocWiki/America-USA)
+> into the Subfolder `USA` so this Link can be resolved: [[USA/ReadMe|ReadMe]] 
+>
+> has_url_for_code_repository = `=this.dv_has_url_for_code_repository`
+>
+> has_name_en = `=this.dv_has_name_en`
+> has_name_de = `=this.dv_has_name_de`
+^addition-opus-20261225-0353
 
 ISO2 = `=this.dv_ISO2` 
 ISO3 = `=this.dv_ISO3` 
 
-#is_/same_as :: [[../../../WikiData/WD~United_States_of_America,30|WD~United_States_of_America,30]] 
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: A _Standards/Earth/Continent/America~North/USA.md 🤖
+> #is_/same_as :: [[../../../WikiData/WD~United_States_of_America,30|WD~United_States_of_America,30]] 
+>
+> ## #has_/text_of_/abstract  
+>
+^deletion-opus-20261225-0353-3
 
-## #has_/text_of_/abstract  
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md 🤖
+> This Repository/Folder/Wiki/Vault contains freely usable Text and Data 
+> covering the Country of [USA](https://en.wikipedia.org/wiki/USA).   
+>
+> This Repository is intended to be shared as a common basis, 
+> by including it as a Sub-Repository in local File-Systems, 
+> specifically as part of the [\_Standards](https://github.com/SpocWiki/_Standards) Repository. 
+>
+> Check out this Repository into this Subfolder: 
+> \_Standards/geo/Continent/America~North/USA
+>
+> has_time_created = `=this.dv_has_time_created`
+>
+> However,  the process of establishing the United States as a sovereign nation 
+> continued through the Revolutionary War 
+> and the subsequent drafting and ratification of the U.S. Constitution in 1787.
+>
+>
+> ## #has_/text_of_/abstract  
+>
+>
+^deletion-opus-20261225-0353-4
+
+> [!addition]+ +🟩🤖 opus_2026_12_25_03_53: The sides added different content that does not conflict, so the merge keeps A's is_/same_as line with its own link style and all of B's intro text, followed by the shared abstract heading. 🤖
+> #is_/same_as :: [[../../../WikiData/WD~United_States_of_America,30|WD~United_States_of_America,30]] 
+>
+> This Repository/Folder/Wiki/Vault contains freely usable Text and Data 
+> covering the Country of [USA](https://en.wikipedia.org/wiki/USA).   
+>
+> This Repository is intended to be shared as a common basis, 
+> by including it as a Sub-Repository in local File-Systems, 
+> specifically as part of the [\_Standards](https://github.com/SpocWiki/_Standards) Repository. 
+>
+> Check out this Repository into this Subfolder: 
+> \_Standards/geo/Continent/America~North/USA
+>
+> has_time_created = `=this.dv_has_time_created`
+>
+> However,  the process of establishing the United States as a sovereign nation 
+> continued through the Revolutionary War 
+> and the subsequent drafting and ratification of the U.S. Constitution in 1787.
+>
+>
+> ## #has_/text_of_/abstract  
+^addition-opus-20261225-0353-2
 
 > The United States of America (U.S.A. or **USA**), 
 > commonly known as the United States (U.S. or US) or America, 
@@ -1501,16 +1608,43 @@ ISO3 = `=this.dv_ISO3`
 > 
 > It consists of 50 states, a federal district, five major unincorporated territories, 
 > nine Minor Outlying Islands, and 326 Indian reservations. 
-> 
-> The United States is the world's third-largest country by both land and total area. 
-> It shares land borders with Canada to its north and with Mexico to its south 
-> and has maritime borders with the Bahamas, Cuba, Russia, and other nations. 
-> 
-> With a population of over 333 million, it is the most populous country in the Americas 
-> and the third most populous in the world. 
-> 
-> The national capital of the United States is Washington, D.C. 
-> and its most populous city and principal financial center is [[USA/USA~Eastern/New_York,State/New_York.Cities/New_York,City|New_York,City]].
+
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: A _Standards/Earth/Continent/America~North/USA.md 🤖
+> > 
+> > The United States is the world's third-largest country by both land and total area. 
+> > It shares land borders with Canada to its north and with Mexico to its south 
+> > and has maritime borders with the Bahamas, Cuba, Russia, and other nations. 
+> > 
+> > With a population of over 333 million, it is the most populous country in the Americas 
+> > and the third most populous in the world. 
+> > 
+> > The national capital of the United States is Washington, D.C. 
+> > and its most populous city and principal financial center is [[USA/USA~Eastern/New_York,State/New_York.Cities/New_York,City|New_York,City]].
+^deletion-opus-20261225-0353-5
+
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md 🤖
+> > The United States is the world's third-largest country by both land and total area. 
+> > It shares land borders with Canada to its north and with Mexico to its south 
+> > and has maritime borders with the Bahamas, Cuba, Russia, and other nations. 
+> > With a population of over 333 million, it is the most populous country in the Americas 
+> > and the third most populous in the world. 
+> > The national capital of the United States is Washington, D.C. 
+> > and its most populous city and principal financial center is New York City.
+^deletion-opus-20261225-0353-6
+
+> [!addition]+ +🟩🤖 opus_2026_12_25_03_53: There is no base and the wording is otherwise the same, so I took side A's paragraph breaks and its wikilink to the city, which looks like the newer, more detailed version of B's plain New York City, but please check that both name the same city. 🤖
+> > 
+> > The United States is the world's third-largest country by both land and total area. 
+> > It shares land borders with Canada to its north and with Mexico to its south 
+> > and has maritime borders with the Bahamas, Cuba, Russia, and other nations. 
+> > 
+> > With a population of over 333 million, it is the most populous country in the Americas 
+> > and the third most populous in the world. 
+> > 
+> > The national capital of the United States is Washington, D.C. 
+> > and its most populous city and principal financial center is [[USA/USA~Eastern/New_York,State/New_York.Cities/New_York,City|New_York,City]].
+^addition-opus-20261225-0353-3
+
 >
 > [Wikipedia](https://en.wikipedia.org/wiki/United%20States) 
 
@@ -1527,208 +1661,467 @@ has_sound_of_anthem = `=embed(this.dv_has_sound_of_anthem)`
 
 has_image_for_flag = `=embed(this.dv_has_image_for_flag)`
 
-### #has_/map 
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: A _Standards/Earth/Continent/America~North/USA.md 🤖
+> ### #has_/map 
+>
+> ```leaflet
+> id: United States of America
+> zoomFeatures: false 
+> minZoom: 2 
+> maxZoom: 18
+> geojsonFolder: ./USA//
+> markerFolder: ./USA/
+> coordinates: [[USA]] 
+> markerFile: [[USA]] 
+> defaultZoom: 3 
+> ```
+>
+> ### #has_/map_/topologic 
+>
+> ```leaflet
+> id: USA_Topological
+> image: [[../../../../../_public/xLarge.public/Earth/Earth-Topological.png|Earth-Topological.png]]
+> bounds:
+>   - [-90, -180]
+>   - [90, 180]
+> width: 100%
+> minZoom: 2
+> maxZoom: 8
+> defaultZoom: 3
+> geojsonFolder: ./USA//
+> markerFolder: ./USA/
+> coordinates: [[USA]] 
+> markerFile: [[USA]] 
+> unit: px
+> scale: 1
+> darkMode: false
+> ```
+>
+>
+> has_telephone_prefix_international = `=this.dv_has_telephone_prefix_international`
+> has_telephone_prefix_country = `=this.dv_has_telephone_prefix_country`
+>
+> Area-Total = `=this.dv_Area-Total`
+> Area-Land = `=this.dv_Area-Land`
+> has_place_continent = `=this.dv_has_place_continent`
+> VehicleCode = `=this.dv_VehicleCode`
+> Capital :: [[USA/USA~Eastern/District_of_Columbia/City/Washington~City|Washington~City]]  
+> Alcohol-l = `=this.dv_Alcohol-l`
+> Language-Id = `=this.dv_Language-Id`
+> has_place_longitude = `=this.dv_has_place_longitude`
+> has_place_latitude = `=this.dv_has_place_latitude`
+>
+>
+> ### Area by Elevation 
+>
+> ```dataviewjs
+> await dv.view("_orga/JS/SparkLine", { histogram: dv.current().hist_area_km2
+> , scale: "lin"
+> , minRow: 0
+> , widthFrom : "all"
+> });
+> ```
+>
+>
+>
+> ```dataviewjs
+> dv.view("_orga/JS/Histogram", {
+> value: dv.current().hist_area_km2
+> , scale: "lin", width: 60
+> , minRow: 0
+> , maxRow: 60
+> , widthFrom : "all"
+> });
+> ```
+>
+>
+>
+>
+> ## #has_/place_/city   
+>
+> Major Cities with Population in 1000s as of @2020
+>
+> Cities <a id="cities"></a>: 
+>
+> | City                                                                                                                      | State                                              |  Pop/k |
+> | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | -------: |
+> | [[USA/USA~Eastern/New_York,State/counties~New_York/New_York,City\|New York,City]]                                         | [[USA/USA~Eastern/New_York,State\|New York,State]] | 8804.190 |
+> | [[USA/USA~Pacific/California/counties~California/Los_Angeles,County/cities~Los_Angeles/Los_Angeles,City\|Los Angeles]]         | [[USA/USA~Pacific/California\|California ]]        | 3898.747 |
+> | [[USA/USA~Central/Illinois/counties~Illinois/Cook,County/cities~Cook/Chicago\|Chicago]]                                   | [[USA/USA~Central/Illinois\|Illinois]]             | 2746.388 |
+> | [[USA/USA~Mountain/Texas/counties~Texas/Harris,County/cities~Harris/Houston\|Houston]]                                    | [[USA/USA~Mountain/Texas\|Texas]]                  | 2304.580 |
+> | [[USA/USA~Mountain/Arizona/counties~Arizona/Maricopa,County/cities~Maricopa/Phoenix,City\|Phoenix]]                            | [[USA/USA~Mountain/Arizona\|Arizona]]              | 1608.139 |
+> | [[USA/USA~Eastern/Pennsylvania/counties~Pennsylvania/Philadelphia,County/Philadelphia,City\|Philadelphia]]                     | [[USA/USA~Eastern/Pennsylvania\|Pennsylvania]]     | 1603.797 |
+> | [[San Antonio]]                                                                                                           | [[USA/USA~Mountain/Texas\|Texas]]                  | 1434.625 |
+> | [[USA/USA~Pacific/California/counties~California/San_Diego,County/cities~San_Diego/San_Diego\|San_Diego]]                 | [[USA/USA~Pacific/California\|California]]         | 1386.932 |
+> | [[USA/USA~Mountain/Texas/counties~Texas/Dallas,County/cities~Dallas/Dallas\|Dallas]]                                      | [[USA/USA~Mountain/Texas\|Texas]]                  | 1304.379 |
+> | [[San José]]                                                                                                              | [[USA/USA~Pacific/California\|California]]         | 1013.240 |
+> | [[USA/USA~Mountain/Texas/counties~Texas/Travis,County/cities~Travis/Austin\|Austin]]                                      | [[USA/USA~Mountain/Texas\|Texas]]                  |  961.855 |
+> | [[Jacksonville]]                                                                                                          | [[USA/USA~Eastern/Florida\|Florida]]               |  949.611 |
+> | [[USA/USA~Mountain/Texas/counties~Texas/Tarrant,County/cities~Tarrant/Fort_Worth\|Fort_Worth]]                            | [[USA/USA~Mountain/Texas\|Texas]]                  |  918.915 |
+> | [[USA/USA~Central/Ohio/counties~Ohio/Franklin,Ohio,County/cities~Franklin,Ohio/Columbus\|Columbus]]                       | [[USA/USA~Central/Ohio\|Ohio]]                     |  905.748 |
+> | [[../America~Caribbean/Lesser_Antilles/Saint_Vincent_and_Grenadines/Counties/Charlotte|Charlotte]]                                                                                                             | [[USA/USA~Eastern/North_Carolina\|North Carolina]] |  874.579 |
+> | [[USA/USA~Pacific/California/counties~California/San_Francisco,County/cities~San_Francisco/San_Francisco\|San Francisco]] | [[USA/USA~Pacific/California\|California]]         |  873.965 |
+> | [[USA/USA~Central/Indiana/counties~Indiana/Marion,County/cities~Marion/Indianapolis\|Indianapolis]]                       | [[USA/USA~Central/Indiana\|Indiana]]               |  887.642 |
+> | [[USA/USA~Pacific/Washington,State/counties~Washington/King,County/cities~King/Seattle\|Seattle]]                               | [[USA/USA~Pacific/Washington,State\|Washington]]         |  737.015 |
+> | [[USA/USA~Mountain/Colorado/counties~Colorado/Denver,County/cities~Denver/Denver\|Denver]]                                | [[USA/USA~Mountain/Colorado\|Colorado]]            |  715.522 |
+> | [[USA/USA~Eastern/District_of_Columbia/Washington,DC\|Washington,DC]]                                           | [[USA/USA~Eastern/District_of_Columbia\|District of Columbia]]                               |  689.545 |
+> | [[USA/USA~Eastern/New_England/Massachusetts/counties~Massachusetts/Suffolk,County/cities~Suffolk/Boston,MA\|Boston]]                     | [[USA/USA~Eastern/New_England/Massachusetts\|Massachusetts]]   |  675.647 |
+> | [[El Paso]]                                                                                                               | [[USA/USA~Mountain/Texas\|Texas]]                  |  678.815 |
+> | [[USA/USA~Central/Tennessee/counties~Tennessee/Davidson,County/cities~Davidson/Nashville\|Nashville]]                     | [[USA/USA~Central/Tennessee\|Tennessee]]           |  689.447 |
+> | [[USA/USA~Central/Michigan/counties~Michigan/Wayne,County/cities~Wayne/Detroit\|Detroit]]                                 | [[USA/USA~Central/Michigan\|Michigan]]             |  639.111 |
+> | Oklahoma City                                                                                                             | [[USA/USA~Central/Oklahoma\|Oklahoma]]             |  681.054 |
+> | [[USA/USA~Pacific/Oregon/counties~Oregon/Multnomah,County/cities~Multnomah/Portland\|Portland]]                           | [[USA/USA~Pacific/Oregon\|Oregon]]                 |  652.503 |
+> | [[USA/USA~Pacific/Nevada/counties~Nevada/Clark,County/Las_Vegas\|Las_Vegas]]                                              | [[USA/USA~Pacific/Nevada\|Nevada]]                 |  641.903 |
+> | [[USA/USA~Central/Tennessee/counties~Tennessee/Shelby,County/cities~Shelby/Memphis\|Memphis]]                             | [[USA/USA~Central/Tennessee\|Tennessee]]           |  633.104 |
+> | [[Louisville]]                                                                                                            | [[USA/USA~Central/Kentucky\|Kentucky]]             |  617.638 |
+> | [[../Europe/Europe~North/Ireland/City/Baltimore|Baltimore]]                                                                                                             | [[USA/USA~Eastern/Maryland\|Maryland]]             |  585.708 |
+> | [[Milwaukee]]                                                                                                             | [[USA/USA~Central/Wisconsin\|Wisconsin]]           |  577.222 |
+> | [[Albuquerque]]                                                                                                           | [[USA/USA~Mountain/New_Mexico\|New_Mexico]]        |  564.559 |
+> | [[Tucson]]                                                                                                                | [[USA/USA~Mountain/Arizona\|Arizona]]              |  542.629 |
+> | [[Fresno]]                                                                                                                | [[USA/USA~Pacific/California\|California]]         |  542.107 |
+> | Mesa                                                                                                                      | [[USA/USA~Mountain/Arizona\|Arizona]]              |  504.258 |
+> |                                                                                                                           |                                                    |            |
+>
+> ^cities
+>
+> ## #has_/parts  
+>
+> List of Constituent States with Data of 2024 
+>
+> States <a id="states"></a>: 
+>
+> | State                                                                        |  Popltn/k | Area/kkm² |   GDP/G$ | GDPpP/k$ | Notable Properties                                                        |
+> | ---------------------------------------------------------------------------- | --------: | --------: | -------: | -------: | ------------------------------------------------------------------------- |
+> | [[USA/USA~Pacific/California\|California]]                                   | 39538.223 |   423.967 | 4103.124 |  104.916 | Largest state economy; tech industry hub; significant agricultural output |
+> | [[USA/USA~Mountain/Texas\|Texas]]                                            | 29145.505 |   695.662 | 2709.393 |   86.987 | Leading in energy production; significant manufacturing sector            |
+> | [[USA/USA~Eastern/Florida\|Florida]]                                         | 21538.187 |   170.312 | 1705.565 |   73.784 | Major tourism industry; large retiree population                          |
+> | [[USA/USA~Eastern/New_York,State\|New York State]]                           | 20201.249 |   141.297 | 2297.028 |  117.332 | Financial center; diverse economy                                         |
+> | [[USA/USA~Eastern/Pennsylvania\|Pennsylvania]]                               | 13002.700 |   119.280 | 1137.244 |   90.449 | Strong manufacturing and healthcare sectors                               |
+> | [[USA/USA~Central/Illinois\|Illinois]]                                       | 12812.508 |   149.995 | 1024.206 |   78.544 | Transportation hub; significant agricultural production                   |
+> | [[USA/USA~Central/Ohio\|Ohio]]                                               | 11799.448 |   116.098 |  927.740 |   78.120 | Diverse economy; manufacturing and services                               |
+> | [[USA/USA~Eastern/Georgia,USA\|Georgia,USA]]                                 | 10711.908 |   153.910 |  882.535 |   78.754 | Growing tech sector; transportation and logistics hub                     |
+> | [[USA/USA~Eastern/North_Carolina\|North Carolina]]                           | 10439.388 |   139.391 |  854.683 |  108.468 | Banking center; strong research and education sectors                     |
+> | [[USA/USA~Central/Michigan\|Michigan]]                                       | 10077.331 |   250.487 |  846.587 |   90.272 | Automotive industry; significant manufacturing                            |
+> | [[USA/USA~Eastern/New_Jersey\|New Jersey]]                                   |  9288.994 |    22.591 |  839.122 |   75.876 | Pharmaceutical and finance industries                                     |
+> | [[USA/USA~Eastern/Virginia\|Virginia]]                                       |  8631.393 |   110.787 |  780.666 |  110.561 | Government and military presence; tech sector                             |
+> | [[USA/USA~Pacific/Washington,State\|Washington]]                                   |  7705.281 |   184.661 |  764.475 |   86.747 | Technology and aerospace industries                                       |
+> | [[USA/USA~Mountain/Arizona\|Arizona]]                                        |  7151.502 |   295.234 |  706.616 |   70.038 | Rapid population growth; tourism and mining                               |
+> | [[USA/USA~Eastern/New_England/Massachusetts\|Massachusetts]]                             |  6910.840 |    27.336 |  780.666 |  110.561 | Education and healthcare sectors; biotech industry                        |
+> | [[USA/USA~Central/Tennessee\|Tennessee]]                                     |  6910.840 |   109.153 |  553.323 |   93.026 | Music industry; healthcare and manufacturing                              |
+> | [[USA/USA~Central/Indiana\|Indiana]]                                         |  6785.528 |    94.326 |  552.167 |   73.203 | Manufacturing and agriculture                                             |
+> | [[USA/USA~Central/Missouri\|Missouri]]                                       |  6154.913 |   180.540 |  549.709 |   75.748 | Transportation and logistics; agriculture                                 |
+> | [[USA/USA~Eastern/Maryland\|Maryland]]                                       |  6177.224 |    32.131 |  542.766 |   87.021 | Biotechnology and defense industries                                      |
+> | [[USA/USA~Central/Wisconsin\|Wisconsin]]                                     |  5893.718 |   169.635 |  527.381 |   76.004 | Dairy industry; manufacturing                                             |
+> | [[USA/USA~Mountain/Colorado\|Colorado]]                                      |  5773.714 |   269.601 |  500.851 |   86.371 | Aerospace and defense; tourism                                            |
+> | [[USA/USA~Central/Minnesota\|Minnesota]]                                     |  5706.494 |   225.163 |  451.285 |   75.605 | Medical technology; agriculture                                           |
+> | [[USA/USA~Eastern/South_Carolina\|South Carolina]]                           |  5118.425 |    82.933 |  451.201 |   72.108 | Manufacturing and tourism                                                 |
+> | [[USA/USA~Central/Alabama\|Alabama]]                                         |  5024.279 |   135.767 |  365.723 |  100.235 | Aerospace and automotive industries                                       |
+> | [[USA/USA~Central/Louisiana\|Louisiana]]                                     |  4657.757 |   135.659 |  349.965 |   63.711 | Energy sector; port operations                                            |
+> | [[USA/USA~Central/Kentucky\|Kentucky]]                                       |  4505.836 |   104.656 |  331.029 |   77.916 | Automotive manufacturing; agriculture                                     |
+> | [[USA/USA~Pacific/Oregon\|Oregon]]                                           |  4237.256 |   254.799 |  327.782 |   71.642 | Technology and forestry industries                                        |
+> | [[USA/USA~Central/Oklahoma\|Oklahoma]]                                       |  3959.353 |   181.037 |  321.238 |   61.846 | Energy production; agriculture                                            |
+> | [[USA/USA~Eastern/New_England/Connecticut\|Connecticut]]                                 |  3605.944 |    14.357 |  300.904 |   86.506 | Finance and insurance sectors                                             |
+> | [[USA/USA~Central/Iowa\|Iowa]]                                               |  3190.369 |   145.746 |  293.021 |   64.110 | Agriculture and manufacturing                                             |
+> | [[USA/USA~Mountain/Utah\|Utah]]                                              |  3271.616 |   219.882 |  265.779 |   64.719 | Technology sector; tourism                                                |
+> | [[USA/USA~Pacific/Nevada\|Nevada]]                                           |  3104.614 |   286.380 |  260.728 |   80.880 | Tourism and gaming industry                                               |
+> | [[USA/USA~Central/Arkansas\|Arkansas]]                                       |  3011.524 |   137.732 |  257.021 |   79.631 | Agriculture and manufacturing                                             |
+> | [[USA/USA~Central/Mississippi\|Mississippi]]                                 |  2961.279 |   125.438 |  234.673 |   79.513 | Agriculture and manufacturing                                             |
+> | [[USA/USA~Mountain/Kansas\|Kansas]]                                          |  2937.880 |   213.100 |  188.723 |   60.276 | Agriculture and aviation industries                                       |
+> | [[USA/USA~Mountain/New_Mexico\|New Mexico]]                                  |  2117.522 |   314.917 |  185.411 |   93.145 | Energy production; federal government spending                            |
+> | [[USA/USA~Central/Nebraska\|Nebraska]]                                       |  1961.504 |   200.330 |  128.132 |   63.991 | Agriculture and insurance industries                                      |
+> | [[USA/USA~Eastern/West_Virginia\|West Virginia]]                             |  1793.716 |    62.756 |  121.189 |   85.518 | Energy production; chemical manufacturing                                 |
+> | [[USA/USA~Mountain/Idaho\|Idaho]]                                            |  1839.106 |   216.443 |  115.627 |   80.325 | Agriculture and technology sectors                                        |
+> | [[USA/USA~Pacific/Hawaii\|Hawaii]]                                           |  1455.271 |    28.311 |  107.660 |   60.783 | Tourism and military presence                                             |
+> | [[USA/USA~Eastern/New_England/Maine\|Maine]]                                             |  1354.522 |    91.646 |  103.253 |   98.055 | Forestry and fishing industries                                           |
+> | [[USA/USA~Eastern/New_England/New_Hampshire\|New Hampshire]]                             |  1377.529 |    24.214 |   98.606 |   69.803 | Manufacturing and technology sectors                                      |
+> | [[../Europe/Europe~East/Bulgaria/Provinces~Bulgaria/Montana\|Montana]]       |  1084.225 |   380.831 |   82.493 |   74.594 | Agriculture and mining industries                                         |
+> | [[USA/USA~Eastern/New_England/Rhode_Island\|Rhode Island]]                               |  1097.379 |     4.001 |   75.999 |   66.379 | Manufacturing and healthcare sectors                                      |
+> | [[USA/USA~Eastern/Delaware\|Delaware]]                                       |   989.948 |     6.446 |   75.399 |   95.982 | Finance and insurance industries                                          |
+> | [[USA/USA~Central/South_Dakota\|South Dakota]]                               |   886.667 |   199.729 |   75.179 |   80.685 | Agriculture and manufacturing                                             |
+> | [[USA/USA~Central/North_Dakota\|North Dakota]]                               |   779.094 |   183.108 |   69.969 |   95.147 | Energy production; agriculture                                            |
+> | [[/_Standards/Earth/Continent/America~North/USA/USA~Pacific/Alaska\|Alaska]] |   733.391 |  1723.337 |   69.969 |   95.147 | Oil and gas industries; fishing                                           |
+> | [[USA/USA~Eastern/New_England/Vermont\|Vermont]]                                         |   643.077 |    24.906 |   45.707 |   70.131 | Tourism and manufacturing                                                 |
+> | [[USA/USA~Mountain/Wyoming\|Wyoming]]                                        |   576.851 |   253.600 |   52.946 |   90.335 | Energy production; agriculture                                            |
+> | [[USA/USA~Eastern/District_of_Columbia\|District of Columbia]]               |   714.153 |     0.177 |  184.916 |  263.220 | Federal government; legal and lobbying industries                         |
+>
+> ^states
+>
+> *Note: Population and GDP figures are based on the most recent data available as of 2024. 
+> Sources:
+> - [U.S. Bureau of Economic Analysis (BEA)](https://apps.bea.gov/scb/issues/2024/12-december) 
+^deletion-opus-20261225-0353-7
 
-```leaflet
-id: United States of America
-zoomFeatures: false 
-minZoom: 2 
-maxZoom: 18
-geojsonFolder: ./USA//
-markerFolder: ./USA/
-coordinates: [[USA]] 
-markerFile: [[USA]] 
-defaultZoom: 3 
-```
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md 🤖
+> ### #has_/map
+>
+> ```leaflet
+> id: United States of America
+> zoomFeatures: true 
+> minZoom: 4 
+> maxZoom: 18
+> geojsonFolder: [USA~Pacific/,USA~Mountain/,USA~Islands/,USA~Eastern/,USA~Central/]
+> markerFolder: [USA~Pacific/,USA~Mountain/,USA~Islands/,USA~Eastern/,USA~Central/]
+> ```
+>
+> has_telephone_prefix_international = `=this.dv_has_telephone_prefix_international`
+> has_telephone_prefix_country = `=this.dv_has_telephone_prefix_country`
+>
+> Area-Total = `=this.dv_Area-Total` 
+> Area-Land = `=this.dv_Area-Land` 
+> has_place_continent = `=this.dv_has_place_continent`
+> VehicleCode = `=this.dv_VehicleCode` 
+> Capital = `=this.dv_Capital`
+> Alcohol-l = `=this.dv_Alcohol-l` 
+> Language-Id = `=this.dv_Language-Id` 
+> has_place_longitude = `=this.dv_has_place_longitude`
+> has_place_latitude = `=this.dv_has_place_latitude`
+>
+> ## Dates when States joined the USA 
+>
+> ```dataviewjs
+> dv.table(
+>     ["", "", "", "", "", "", ""], 
+>     await Promise.all(
+>         //dv.pages('"Knowledge/Business/Business-Entity"')
+>         dv.pages()
+>         .where(p => p.is_a_member_of_usa_since)
+>             .sort(p => -p.is_a_member_of_usa_since)
+>             .map(async d => [
+>                 d.file.link,
+>                 //d.has_parent_class,
+>                 d.is_a_member_of_usa_since,
+>                 d.Capital,
+>                 d.has_place_longitude,
+>                 d.has_place_latitude,
+>                 d["has_name_abbreviated"]
+>             ])
+>     ),
+> );
+> ``` 
+^deletion-opus-20261225-0353-8
 
-### #has_/map_/topologic 
-
-```leaflet
-id: USA_Topological
-image: [[../../../../../_public/xLarge.public/Earth/Earth-Topological.png|Earth-Topological.png]]
-bounds:
-  - [-90, -180]
-  - [90, 180]
-width: 100%
-minZoom: 2
-maxZoom: 8
-defaultZoom: 3
-geojsonFolder: ./USA//
-markerFolder: ./USA/
-coordinates: [[USA]] 
-markerFile: [[USA]] 
-unit: px
-scale: 1
-darkMode: false
-```
-
-
-has_telephone_prefix_international = `=this.dv_has_telephone_prefix_international`
-has_telephone_prefix_country = `=this.dv_has_telephone_prefix_country`
-
-Area-Total = `=this.dv_Area-Total`
-Area-Land = `=this.dv_Area-Land`
-has_place_continent = `=this.dv_has_place_continent`
-VehicleCode = `=this.dv_VehicleCode`
-Capital :: [[USA/USA~Eastern/District_of_Columbia/City/Washington~City|Washington~City]]  
-Alcohol-l = `=this.dv_Alcohol-l`
-Language-Id = `=this.dv_Language-Id`
-has_place_longitude = `=this.dv_has_place_longitude`
-has_place_latitude = `=this.dv_has_place_latitude`
-
-
-### Area by Elevation 
-
-```dataviewjs
-await dv.view("_orga/JS/SparkLine", { histogram: dv.current().hist_area_km2
-, scale: "lin"
-, minRow: 0
-, widthFrom : "all"
-});
-```
-
-
-
-```dataviewjs
-dv.view("_orga/JS/Histogram", {
-value: dv.current().hist_area_km2
-, scale: "lin", width: 60
-, minRow: 0
-, maxRow: 60
-, widthFrom : "all"
-});
-```
-
-
-
-
-## #has_/place_/city   
-
-Major Cities with Population in 1000s as of @2020
-
-Cities <a id="cities"></a>: 
-
-| City                                                                                                                      | State                                              |  Pop/k |
-| ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | -------: |
-| [[USA/USA~Eastern/New_York,State/counties~New_York/New_York,City\|New York,City]]                                         | [[USA/USA~Eastern/New_York,State\|New York,State]] | 8804.190 |
-| [[USA/USA~Pacific/California/counties~California/Los_Angeles,County/cities~Los_Angeles/Los_Angeles,City\|Los Angeles]]         | [[USA/USA~Pacific/California\|California ]]        | 3898.747 |
-| [[USA/USA~Central/Illinois/counties~Illinois/Cook,County/cities~Cook/Chicago\|Chicago]]                                   | [[USA/USA~Central/Illinois\|Illinois]]             | 2746.388 |
-| [[USA/USA~Mountain/Texas/counties~Texas/Harris,County/cities~Harris/Houston\|Houston]]                                    | [[USA/USA~Mountain/Texas\|Texas]]                  | 2304.580 |
-| [[USA/USA~Mountain/Arizona/counties~Arizona/Maricopa,County/cities~Maricopa/Phoenix,City\|Phoenix]]                            | [[USA/USA~Mountain/Arizona\|Arizona]]              | 1608.139 |
-| [[USA/USA~Eastern/Pennsylvania/counties~Pennsylvania/Philadelphia,County/Philadelphia,City\|Philadelphia]]                     | [[USA/USA~Eastern/Pennsylvania\|Pennsylvania]]     | 1603.797 |
-| [[San Antonio]]                                                                                                           | [[USA/USA~Mountain/Texas\|Texas]]                  | 1434.625 |
-| [[USA/USA~Pacific/California/counties~California/San_Diego,County/cities~San_Diego/San_Diego\|San_Diego]]                 | [[USA/USA~Pacific/California\|California]]         | 1386.932 |
-| [[USA/USA~Mountain/Texas/counties~Texas/Dallas,County/cities~Dallas/Dallas\|Dallas]]                                      | [[USA/USA~Mountain/Texas\|Texas]]                  | 1304.379 |
-| [[San José]]                                                                                                              | [[USA/USA~Pacific/California\|California]]         | 1013.240 |
-| [[USA/USA~Mountain/Texas/counties~Texas/Travis,County/cities~Travis/Austin\|Austin]]                                      | [[USA/USA~Mountain/Texas\|Texas]]                  |  961.855 |
-| [[Jacksonville]]                                                                                                          | [[USA/USA~Eastern/Florida\|Florida]]               |  949.611 |
-| [[USA/USA~Mountain/Texas/counties~Texas/Tarrant,County/cities~Tarrant/Fort_Worth\|Fort_Worth]]                            | [[USA/USA~Mountain/Texas\|Texas]]                  |  918.915 |
-| [[USA/USA~Central/Ohio/counties~Ohio/Franklin,Ohio,County/cities~Franklin,Ohio/Columbus\|Columbus]]                       | [[USA/USA~Central/Ohio\|Ohio]]                     |  905.748 |
-| [[../America~Caribbean/Lesser_Antilles/Saint_Vincent_and_Grenadines/Counties/Charlotte|Charlotte]]                                                                                                             | [[USA/USA~Eastern/North_Carolina\|North Carolina]] |  874.579 |
-| [[USA/USA~Pacific/California/counties~California/San_Francisco,County/cities~San_Francisco/San_Francisco\|San Francisco]] | [[USA/USA~Pacific/California\|California]]         |  873.965 |
-| [[USA/USA~Central/Indiana/counties~Indiana/Marion,County/cities~Marion/Indianapolis\|Indianapolis]]                       | [[USA/USA~Central/Indiana\|Indiana]]               |  887.642 |
-| [[USA/USA~Pacific/Washington,State/counties~Washington/King,County/cities~King/Seattle\|Seattle]]                               | [[USA/USA~Pacific/Washington,State\|Washington]]         |  737.015 |
-| [[USA/USA~Mountain/Colorado/counties~Colorado/Denver,County/cities~Denver/Denver\|Denver]]                                | [[USA/USA~Mountain/Colorado\|Colorado]]            |  715.522 |
-| [[USA/USA~Eastern/District_of_Columbia/Washington,DC\|Washington,DC]]                                           | [[USA/USA~Eastern/District_of_Columbia\|District of Columbia]]                               |  689.545 |
-| [[USA/USA~Eastern/New_England/Massachusetts/counties~Massachusetts/Suffolk,County/cities~Suffolk/Boston,MA\|Boston]]                     | [[USA/USA~Eastern/New_England/Massachusetts\|Massachusetts]]   |  675.647 |
-| [[El Paso]]                                                                                                               | [[USA/USA~Mountain/Texas\|Texas]]                  |  678.815 |
-| [[USA/USA~Central/Tennessee/counties~Tennessee/Davidson,County/cities~Davidson/Nashville\|Nashville]]                     | [[USA/USA~Central/Tennessee\|Tennessee]]           |  689.447 |
-| [[USA/USA~Central/Michigan/counties~Michigan/Wayne,County/cities~Wayne/Detroit\|Detroit]]                                 | [[USA/USA~Central/Michigan\|Michigan]]             |  639.111 |
-| Oklahoma City                                                                                                             | [[USA/USA~Central/Oklahoma\|Oklahoma]]             |  681.054 |
-| [[USA/USA~Pacific/Oregon/counties~Oregon/Multnomah,County/cities~Multnomah/Portland\|Portland]]                           | [[USA/USA~Pacific/Oregon\|Oregon]]                 |  652.503 |
-| [[USA/USA~Pacific/Nevada/counties~Nevada/Clark,County/Las_Vegas\|Las_Vegas]]                                              | [[USA/USA~Pacific/Nevada\|Nevada]]                 |  641.903 |
-| [[USA/USA~Central/Tennessee/counties~Tennessee/Shelby,County/cities~Shelby/Memphis\|Memphis]]                             | [[USA/USA~Central/Tennessee\|Tennessee]]           |  633.104 |
-| [[Louisville]]                                                                                                            | [[USA/USA~Central/Kentucky\|Kentucky]]             |  617.638 |
-| [[../Europe/Europe~North/Ireland/City/Baltimore|Baltimore]]                                                                                                             | [[USA/USA~Eastern/Maryland\|Maryland]]             |  585.708 |
-| [[Milwaukee]]                                                                                                             | [[USA/USA~Central/Wisconsin\|Wisconsin]]           |  577.222 |
-| [[Albuquerque]]                                                                                                           | [[USA/USA~Mountain/New_Mexico\|New_Mexico]]        |  564.559 |
-| [[Tucson]]                                                                                                                | [[USA/USA~Mountain/Arizona\|Arizona]]              |  542.629 |
-| [[Fresno]]                                                                                                                | [[USA/USA~Pacific/California\|California]]         |  542.107 |
-| Mesa                                                                                                                      | [[USA/USA~Mountain/Arizona\|Arizona]]              |  504.258 |
-|                                                                                                                           |                                                    |            |
-
-^cities
-
-## #has_/parts  
-
-List of Constituent States with Data of 2024 
-
-States <a id="states"></a>: 
-
-| State                                                                        |  Popltn/k | Area/kkm² |   GDP/G$ | GDPpP/k$ | Notable Properties                                                        |
-| ---------------------------------------------------------------------------- | --------: | --------: | -------: | -------: | ------------------------------------------------------------------------- |
-| [[USA/USA~Pacific/California\|California]]                                   | 39538.223 |   423.967 | 4103.124 |  104.916 | Largest state economy; tech industry hub; significant agricultural output |
-| [[USA/USA~Mountain/Texas\|Texas]]                                            | 29145.505 |   695.662 | 2709.393 |   86.987 | Leading in energy production; significant manufacturing sector            |
-| [[USA/USA~Eastern/Florida\|Florida]]                                         | 21538.187 |   170.312 | 1705.565 |   73.784 | Major tourism industry; large retiree population                          |
-| [[USA/USA~Eastern/New_York,State\|New York State]]                           | 20201.249 |   141.297 | 2297.028 |  117.332 | Financial center; diverse economy                                         |
-| [[USA/USA~Eastern/Pennsylvania\|Pennsylvania]]                               | 13002.700 |   119.280 | 1137.244 |   90.449 | Strong manufacturing and healthcare sectors                               |
-| [[USA/USA~Central/Illinois\|Illinois]]                                       | 12812.508 |   149.995 | 1024.206 |   78.544 | Transportation hub; significant agricultural production                   |
-| [[USA/USA~Central/Ohio\|Ohio]]                                               | 11799.448 |   116.098 |  927.740 |   78.120 | Diverse economy; manufacturing and services                               |
-| [[USA/USA~Eastern/Georgia,USA\|Georgia,USA]]                                 | 10711.908 |   153.910 |  882.535 |   78.754 | Growing tech sector; transportation and logistics hub                     |
-| [[USA/USA~Eastern/North_Carolina\|North Carolina]]                           | 10439.388 |   139.391 |  854.683 |  108.468 | Banking center; strong research and education sectors                     |
-| [[USA/USA~Central/Michigan\|Michigan]]                                       | 10077.331 |   250.487 |  846.587 |   90.272 | Automotive industry; significant manufacturing                            |
-| [[USA/USA~Eastern/New_Jersey\|New Jersey]]                                   |  9288.994 |    22.591 |  839.122 |   75.876 | Pharmaceutical and finance industries                                     |
-| [[USA/USA~Eastern/Virginia\|Virginia]]                                       |  8631.393 |   110.787 |  780.666 |  110.561 | Government and military presence; tech sector                             |
-| [[USA/USA~Pacific/Washington,State\|Washington]]                                   |  7705.281 |   184.661 |  764.475 |   86.747 | Technology and aerospace industries                                       |
-| [[USA/USA~Mountain/Arizona\|Arizona]]                                        |  7151.502 |   295.234 |  706.616 |   70.038 | Rapid population growth; tourism and mining                               |
-| [[USA/USA~Eastern/New_England/Massachusetts\|Massachusetts]]                             |  6910.840 |    27.336 |  780.666 |  110.561 | Education and healthcare sectors; biotech industry                        |
-| [[USA/USA~Central/Tennessee\|Tennessee]]                                     |  6910.840 |   109.153 |  553.323 |   93.026 | Music industry; healthcare and manufacturing                              |
-| [[USA/USA~Central/Indiana\|Indiana]]                                         |  6785.528 |    94.326 |  552.167 |   73.203 | Manufacturing and agriculture                                             |
-| [[USA/USA~Central/Missouri\|Missouri]]                                       |  6154.913 |   180.540 |  549.709 |   75.748 | Transportation and logistics; agriculture                                 |
-| [[USA/USA~Eastern/Maryland\|Maryland]]                                       |  6177.224 |    32.131 |  542.766 |   87.021 | Biotechnology and defense industries                                      |
-| [[USA/USA~Central/Wisconsin\|Wisconsin]]                                     |  5893.718 |   169.635 |  527.381 |   76.004 | Dairy industry; manufacturing                                             |
-| [[USA/USA~Mountain/Colorado\|Colorado]]                                      |  5773.714 |   269.601 |  500.851 |   86.371 | Aerospace and defense; tourism                                            |
-| [[USA/USA~Central/Minnesota\|Minnesota]]                                     |  5706.494 |   225.163 |  451.285 |   75.605 | Medical technology; agriculture                                           |
-| [[USA/USA~Eastern/South_Carolina\|South Carolina]]                           |  5118.425 |    82.933 |  451.201 |   72.108 | Manufacturing and tourism                                                 |
-| [[USA/USA~Central/Alabama\|Alabama]]                                         |  5024.279 |   135.767 |  365.723 |  100.235 | Aerospace and automotive industries                                       |
-| [[USA/USA~Central/Louisiana\|Louisiana]]                                     |  4657.757 |   135.659 |  349.965 |   63.711 | Energy sector; port operations                                            |
-| [[USA/USA~Central/Kentucky\|Kentucky]]                                       |  4505.836 |   104.656 |  331.029 |   77.916 | Automotive manufacturing; agriculture                                     |
-| [[USA/USA~Pacific/Oregon\|Oregon]]                                           |  4237.256 |   254.799 |  327.782 |   71.642 | Technology and forestry industries                                        |
-| [[USA/USA~Central/Oklahoma\|Oklahoma]]                                       |  3959.353 |   181.037 |  321.238 |   61.846 | Energy production; agriculture                                            |
-| [[USA/USA~Eastern/New_England/Connecticut\|Connecticut]]                                 |  3605.944 |    14.357 |  300.904 |   86.506 | Finance and insurance sectors                                             |
-| [[USA/USA~Central/Iowa\|Iowa]]                                               |  3190.369 |   145.746 |  293.021 |   64.110 | Agriculture and manufacturing                                             |
-| [[USA/USA~Mountain/Utah\|Utah]]                                              |  3271.616 |   219.882 |  265.779 |   64.719 | Technology sector; tourism                                                |
-| [[USA/USA~Pacific/Nevada\|Nevada]]                                           |  3104.614 |   286.380 |  260.728 |   80.880 | Tourism and gaming industry                                               |
-| [[USA/USA~Central/Arkansas\|Arkansas]]                                       |  3011.524 |   137.732 |  257.021 |   79.631 | Agriculture and manufacturing                                             |
-| [[USA/USA~Central/Mississippi\|Mississippi]]                                 |  2961.279 |   125.438 |  234.673 |   79.513 | Agriculture and manufacturing                                             |
-| [[USA/USA~Mountain/Kansas\|Kansas]]                                          |  2937.880 |   213.100 |  188.723 |   60.276 | Agriculture and aviation industries                                       |
-| [[USA/USA~Mountain/New_Mexico\|New Mexico]]                                  |  2117.522 |   314.917 |  185.411 |   93.145 | Energy production; federal government spending                            |
-| [[USA/USA~Central/Nebraska\|Nebraska]]                                       |  1961.504 |   200.330 |  128.132 |   63.991 | Agriculture and insurance industries                                      |
-| [[USA/USA~Eastern/West_Virginia\|West Virginia]]                             |  1793.716 |    62.756 |  121.189 |   85.518 | Energy production; chemical manufacturing                                 |
-| [[USA/USA~Mountain/Idaho\|Idaho]]                                            |  1839.106 |   216.443 |  115.627 |   80.325 | Agriculture and technology sectors                                        |
-| [[USA/USA~Pacific/Hawaii\|Hawaii]]                                           |  1455.271 |    28.311 |  107.660 |   60.783 | Tourism and military presence                                             |
-| [[USA/USA~Eastern/New_England/Maine\|Maine]]                                             |  1354.522 |    91.646 |  103.253 |   98.055 | Forestry and fishing industries                                           |
-| [[USA/USA~Eastern/New_England/New_Hampshire\|New Hampshire]]                             |  1377.529 |    24.214 |   98.606 |   69.803 | Manufacturing and technology sectors                                      |
-| [[../Europe/Europe~East/Bulgaria/Provinces~Bulgaria/Montana\|Montana]]       |  1084.225 |   380.831 |   82.493 |   74.594 | Agriculture and mining industries                                         |
-| [[USA/USA~Eastern/New_England/Rhode_Island\|Rhode Island]]                               |  1097.379 |     4.001 |   75.999 |   66.379 | Manufacturing and healthcare sectors                                      |
-| [[USA/USA~Eastern/Delaware\|Delaware]]                                       |   989.948 |     6.446 |   75.399 |   95.982 | Finance and insurance industries                                          |
-| [[USA/USA~Central/South_Dakota\|South Dakota]]                               |   886.667 |   199.729 |   75.179 |   80.685 | Agriculture and manufacturing                                             |
-| [[USA/USA~Central/North_Dakota\|North Dakota]]                               |   779.094 |   183.108 |   69.969 |   95.147 | Energy production; agriculture                                            |
-| [[/_Standards/Earth/Continent/America~North/USA/USA~Pacific/Alaska\|Alaska]] |   733.391 |  1723.337 |   69.969 |   95.147 | Oil and gas industries; fishing                                           |
-| [[USA/USA~Eastern/New_England/Vermont\|Vermont]]                                         |   643.077 |    24.906 |   45.707 |   70.131 | Tourism and manufacturing                                                 |
-| [[USA/USA~Mountain/Wyoming\|Wyoming]]                                        |   576.851 |   253.600 |   52.946 |   90.335 | Energy production; agriculture                                            |
-| [[USA/USA~Eastern/District_of_Columbia\|District of Columbia]]               |   714.153 |     0.177 |  184.916 |  263.220 | Federal government; legal and lobbying industries                         |
-
-^states
-
-*Note: Population and GDP figures are based on the most recent data available as of 2024. 
-Sources:
-- [U.S. Bureau of Economic Analysis (BEA)](https://apps.bea.gov/scb/issues/2024/12-december) 
+> [!addition]+ +🟩🤖 opus_2026_12_25_03_53: Took B's main map and dataview Capital line as the newer wording, and kept A's topologic map, elevation charts, cities and states tables and B's join-dates query, all with their original links. 🤖
+> ### #has_/map
+>
+> ```leaflet
+> id: United States of America
+> zoomFeatures: true 
+> minZoom: 4 
+> maxZoom: 18
+> geojsonFolder: [USA~Pacific/,USA~Mountain/,USA~Islands/,USA~Eastern/,USA~Central/]
+> markerFolder: [USA~Pacific/,USA~Mountain/,USA~Islands/,USA~Eastern/,USA~Central/]
+> ```
+>
+> ### #has_/map_/topologic 
+>
+> ```leaflet
+> id: USA_Topological
+> image: [[../../../../../_public/xLarge.public/Earth/Earth-Topological.png|Earth-Topological.png]]
+> bounds:
+>   - [-90, -180]
+>   - [90, 180]
+> width: 100%
+> minZoom: 2
+> maxZoom: 8
+> defaultZoom: 3
+> geojsonFolder: ./USA//
+> markerFolder: ./USA/
+> coordinates: [[USA]] 
+> markerFile: [[USA]] 
+> unit: px
+> scale: 1
+> darkMode: false
+> ```
+>
+> has_telephone_prefix_international = `=this.dv_has_telephone_prefix_international`
+> has_telephone_prefix_country = `=this.dv_has_telephone_prefix_country`
+>
+> Area-Total = `=this.dv_Area-Total` 
+> Area-Land = `=this.dv_Area-Land` 
+> has_place_continent = `=this.dv_has_place_continent`
+> VehicleCode = `=this.dv_VehicleCode` 
+> Capital = `=this.dv_Capital`
+> Alcohol-l = `=this.dv_Alcohol-l` 
+> Language-Id = `=this.dv_Language-Id` 
+> has_place_longitude = `=this.dv_has_place_longitude`
+> has_place_latitude = `=this.dv_has_place_latitude`
+>
+> ## Dates when States joined the USA 
+>
+> ```dataviewjs
+> dv.table(
+>     ["", "", "", "", "", "", ""], 
+>     await Promise.all(
+>         //dv.pages('"Knowledge/Business/Business-Entity"')
+>         dv.pages()
+>         .where(p => p.is_a_member_of_usa_since)
+>             .sort(p => -p.is_a_member_of_usa_since)
+>             .map(async d => [
+>                 d.file.link,
+>                 //d.has_parent_class,
+>                 d.is_a_member_of_usa_since,
+>                 d.Capital,
+>                 d.has_place_longitude,
+>                 d.has_place_latitude,
+>                 d["has_name_abbreviated"]
+>             ])
+>     ),
+> );
+> ``` 
+>
+> ### Area by Elevation 
+>
+> ```dataviewjs
+> await dv.view("_orga/JS/SparkLine", { histogram: dv.current().hist_area_km2
+> , scale: "lin"
+> , minRow: 0
+> , widthFrom : "all"
+> });
+> ```
+>
+>
+>
+> ```dataviewjs
+> dv.view("_orga/JS/Histogram", {
+> value: dv.current().hist_area_km2
+> , scale: "lin", width: 60
+> , minRow: 0
+> , maxRow: 60
+> , widthFrom : "all"
+> });
+> ```
+>
+>
+>
+>
+> ## #has_/place_/city   
+>
+> Major Cities with Population in 1000s as of @2020
+>
+> Cities <a id="cities"></a>: 
+>
+> | City                                                                                                                      | State                                              |  Pop/k |
+> | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | -------: |
+> | [[USA/USA~Eastern/New_York,State/counties~New_York/New_York,City\|New York,City]]                                         | [[USA/USA~Eastern/New_York,State\|New York,State]] | 8804.190 |
+> | [[USA/USA~Pacific/California/counties~California/Los_Angeles,County/cities~Los_Angeles/Los_Angeles,City\|Los Angeles]]         | [[USA/USA~Pacific/California\|California ]]        | 3898.747 |
+> | [[USA/USA~Central/Illinois/counties~Illinois/Cook,County/cities~Cook/Chicago\|Chicago]]                                   | [[USA/USA~Central/Illinois\|Illinois]]             | 2746.388 |
+> | [[USA/USA~Mountain/Texas/counties~Texas/Harris,County/cities~Harris/Houston\|Houston]]                                    | [[USA/USA~Mountain/Texas\|Texas]]                  | 2304.580 |
+> | [[USA/USA~Mountain/Arizona/counties~Arizona/Maricopa,County/cities~Maricopa/Phoenix,City\|Phoenix]]                            | [[USA/USA~Mountain/Arizona\|Arizona]]              | 1608.139 |
+> | [[USA/USA~Eastern/Pennsylvania/counties~Pennsylvania/Philadelphia,County/Philadelphia,City\|Philadelphia]]                     | [[USA/USA~Eastern/Pennsylvania\|Pennsylvania]]     | 1603.797 |
+> | [[San Antonio]]                                                                                                           | [[USA/USA~Mountain/Texas\|Texas]]                  | 1434.625 |
+> | [[USA/USA~Pacific/California/counties~California/San_Diego,County/cities~San_Diego/San_Diego\|San_Diego]]                 | [[USA/USA~Pacific/California\|California]]         | 1386.932 |
+> | [[USA/USA~Mountain/Texas/counties~Texas/Dallas,County/cities~Dallas/Dallas\|Dallas]]                                      | [[USA/USA~Mountain/Texas\|Texas]]                  | 1304.379 |
+> | [[San José]]                                                                                                              | [[USA/USA~Pacific/California\|California]]         | 1013.240 |
+> | [[USA/USA~Mountain/Texas/counties~Texas/Travis,County/cities~Travis/Austin\|Austin]]                                      | [[USA/USA~Mountain/Texas\|Texas]]                  |  961.855 |
+> | [[Jacksonville]]                                                                                                          | [[USA/USA~Eastern/Florida\|Florida]]               |  949.611 |
+> | [[USA/USA~Mountain/Texas/counties~Texas/Tarrant,County/cities~Tarrant/Fort_Worth\|Fort_Worth]]                            | [[USA/USA~Mountain/Texas\|Texas]]                  |  918.915 |
+> | [[USA/USA~Central/Ohio/counties~Ohio/Franklin,Ohio,County/cities~Franklin,Ohio/Columbus\|Columbus]]                       | [[USA/USA~Central/Ohio\|Ohio]]                     |  905.748 |
+> | [[../America~Caribbean/Lesser_Antilles/Saint_Vincent_and_Grenadines/Counties/Charlotte|Charlotte]]                                                                                                             | [[USA/USA~Eastern/North_Carolina\|North Carolina]] |  874.579 |
+> | [[USA/USA~Pacific/California/counties~California/San_Francisco,County/cities~San_Francisco/San_Francisco\|San Francisco]] | [[USA/USA~Pacific/California\|California]]         |  873.965 |
+> | [[USA/USA~Central/Indiana/counties~Indiana/Marion,County/cities~Marion/Indianapolis\|Indianapolis]]                       | [[USA/USA~Central/Indiana\|Indiana]]               |  887.642 |
+> | [[USA/USA~Pacific/Washington,State/counties~Washington/King,County/cities~King/Seattle\|Seattle]]                               | [[USA/USA~Pacific/Washington,State\|Washington]]         |  737.015 |
+> | [[USA/USA~Mountain/Colorado/counties~Colorado/Denver,County/cities~Denver/Denver\|Denver]]                                | [[USA/USA~Mountain/Colorado\|Colorado]]            |  715.522 |
+> | [[USA/USA~Eastern/District_of_Columbia/Washington,DC\|Washington,DC]]                                           | [[USA/USA~Eastern/District_of_Columbia\|District of Columbia]]                               |  689.545 |
+> | [[USA/USA~Eastern/New_England/Massachusetts/counties~Massachusetts/Suffolk,County/cities~Suffolk/Boston,MA\|Boston]]                     | [[USA/USA~Eastern/New_England/Massachusetts\|Massachusetts]]   |  675.647 |
+> | [[El Paso]]                                                                                                               | [[USA/USA~Mountain/Texas\|Texas]]                  |  678.815 |
+> | [[USA/USA~Central/Tennessee/counties~Tennessee/Davidson,County/cities~Davidson/Nashville\|Nashville]]                     | [[USA/USA~Central/Tennessee\|Tennessee]]           |  689.447 |
+> | [[USA/USA~Central/Michigan/counties~Michigan/Wayne,County/cities~Wayne/Detroit\|Detroit]]                                 | [[USA/USA~Central/Michigan\|Michigan]]             |  639.111 |
+> | Oklahoma City                                                                                                             | [[USA/USA~Central/Oklahoma\|Oklahoma]]             |  681.054 |
+> | [[USA/USA~Pacific/Oregon/counties~Oregon/Multnomah,County/cities~Multnomah/Portland\|Portland]]                           | [[USA/USA~Pacific/Oregon\|Oregon]]                 |  652.503 |
+> | [[USA/USA~Pacific/Nevada/counties~Nevada/Clark,County/Las_Vegas\|Las_Vegas]]                                              | [[USA/USA~Pacific/Nevada\|Nevada]]                 |  641.903 |
+> | [[USA/USA~Central/Tennessee/counties~Tennessee/Shelby,County/cities~Shelby/Memphis\|Memphis]]                             | [[USA/USA~Central/Tennessee\|Tennessee]]           |  633.104 |
+> | [[Louisville]]                                                                                                            | [[USA/USA~Central/Kentucky\|Kentucky]]             |  617.638 |
+> | [[../Europe/Europe~North/Ireland/City/Baltimore|Baltimore]]                                                                                                             | [[USA/USA~Eastern/Maryland\|Maryland]]             |  585.708 |
+> | [[Milwaukee]]                                                                                                             | [[USA/USA~Central/Wisconsin\|Wisconsin]]           |  577.222 |
+> | [[Albuquerque]]                                                                                                           | [[USA/USA~Mountain/New_Mexico\|New_Mexico]]        |  564.559 |
+> | [[Tucson]]                                                                                                                | [[USA/USA~Mountain/Arizona\|Arizona]]              |  542.629 |
+> | [[Fresno]]                                                                                                                | [[USA/USA~Pacific/California\|California]]         |  542.107 |
+> | Mesa                                                                                                                      | [[USA/USA~Mountain/Arizona\|Arizona]]              |  504.258 |
+> |                                                                                                                           |                                                    |            |
+>
+> ^cities
+>
+> ## #has_/parts  
+>
+> List of Constituent States with Data of 2024 
+>
+> States <a id="states"></a>: 
+>
+> | State                                                                        |  Popltn/k | Area/kkm² |   GDP/G$ | GDPpP/k$ | Notable Properties                                                        |
+> | ---------------------------------------------------------------------------- | --------: | --------: | -------: | -------: | ------------------------------------------------------------------------- |
+> | [[USA/USA~Pacific/California\|California]]                                   | 39538.223 |   423.967 | 4103.124 |  104.916 | Largest state economy; tech industry hub; significant agricultural output |
+> | [[USA/USA~Mountain/Texas\|Texas]]                                            | 29145.505 |   695.662 | 2709.393 |   86.987 | Leading in energy production; significant manufacturing sector            |
+> | [[USA/USA~Eastern/Florida\|Florida]]                                         | 21538.187 |   170.312 | 1705.565 |   73.784 | Major tourism industry; large retiree population                          |
+> | [[USA/USA~Eastern/New_York,State\|New York State]]                           | 20201.249 |   141.297 | 2297.028 |  117.332 | Financial center; diverse economy                                         |
+> | [[USA/USA~Eastern/Pennsylvania\|Pennsylvania]]                               | 13002.700 |   119.280 | 1137.244 |   90.449 | Strong manufacturing and healthcare sectors                               |
+> | [[USA/USA~Central/Illinois\|Illinois]]                                       | 12812.508 |   149.995 | 1024.206 |   78.544 | Transportation hub; significant agricultural production                   |
+> | [[USA/USA~Central/Ohio\|Ohio]]                                               | 11799.448 |   116.098 |  927.740 |   78.120 | Diverse economy; manufacturing and services                               |
+> | [[USA/USA~Eastern/Georgia,USA\|Georgia,USA]]                                 | 10711.908 |   153.910 |  882.535 |   78.754 | Growing tech sector; transportation and logistics hub                     |
+> | [[USA/USA~Eastern/North_Carolina\|North Carolina]]                           | 10439.388 |   139.391 |  854.683 |  108.468 | Banking center; strong research and education sectors                     |
+> | [[USA/USA~Central/Michigan\|Michigan]]                                       | 10077.331 |   250.487 |  846.587 |   90.272 | Automotive industry; significant manufacturing                            |
+> | [[USA/USA~Eastern/New_Jersey\|New Jersey]]                                   |  9288.994 |    22.591 |  839.122 |   75.876 | Pharmaceutical and finance industries                                     |
+> | [[USA/USA~Eastern/Virginia\|Virginia]]                                       |  8631.393 |   110.787 |  780.666 |  110.561 | Government and military presence; tech sector                             |
+> | [[USA/USA~Pacific/Washington,State\|Washington]]                                   |  7705.281 |   184.661 |  764.475 |   86.747 | Technology and aerospace industries                                       |
+> | [[USA/USA~Mountain/Arizona\|Arizona]]                                        |  7151.502 |   295.234 |  706.616 |   70.038 | Rapid population growth; tourism and mining                               |
+> | [[USA/USA~Eastern/New_England/Massachusetts\|Massachusetts]]                             |  6910.840 |    27.336 |  780.666 |  110.561 | Education and healthcare sectors; biotech industry                        |
+> | [[USA/USA~Central/Tennessee\|Tennessee]]                                     |  6910.840 |   109.153 |  553.323 |   93.026 | Music industry; healthcare and manufacturing                              |
+> | [[USA/USA~Central/Indiana\|Indiana]]                                         |  6785.528 |    94.326 |  552.167 |   73.203 | Manufacturing and agriculture                                             |
+> | [[USA/USA~Central/Missouri\|Missouri]]                                       |  6154.913 |   180.540 |  549.709 |   75.748 | Transportation and logistics; agriculture                                 |
+> | [[USA/USA~Eastern/Maryland\|Maryland]]                                       |  6177.224 |    32.131 |  542.766 |   87.021 | Biotechnology and defense industries                                      |
+> | [[USA/USA~Central/Wisconsin\|Wisconsin]]                                     |  5893.718 |   169.635 |  527.381 |   76.004 | Dairy industry; manufacturing                                             |
+> | [[USA/USA~Mountain/Colorado\|Colorado]]                                      |  5773.714 |   269.601 |  500.851 |   86.371 | Aerospace and defense; tourism                                            |
+> | [[USA/USA~Central/Minnesota\|Minnesota]]                                     |  5706.494 |   225.163 |  451.285 |   75.605 | Medical technology; agriculture                                           |
+> | [[USA/USA~Eastern/South_Carolina\|South Carolina]]                           |  5118.425 |    82.933 |  451.201 |   72.108 | Manufacturing and tourism                                                 |
+> | [[USA/USA~Central/Alabama\|Alabama]]                                         |  5024.279 |   135.767 |  365.723 |  100.235 | Aerospace and automotive industries                                       |
+> | [[USA/USA~Central/Louisiana\|Louisiana]]                                     |  4657.757 |   135.659 |  349.965 |   63.711 | Energy sector; port operations                                            |
+> | [[USA/USA~Central/Kentucky\|Kentucky]]                                       |  4505.836 |   104.656 |  331.029 |   77.916 | Automotive manufacturing; agriculture                                     |
+> | [[USA/USA~Pacific/Oregon\|Oregon]]                                           |  4237.256 |   254.799 |  327.782 |   71.642 | Technology and forestry industries                                        |
+> | [[USA/USA~Central/Oklahoma\|Oklahoma]]                                       |  3959.353 |   181.037 |  321.238 |   61.846 | Energy production; agriculture                                            |
+> | [[USA/USA~Eastern/New_England/Connecticut\|Connecticut]]                                 |  3605.944 |    14.357 |  300.904 |   86.506 | Finance and insurance sectors                                             |
+> | [[USA/USA~Central/Iowa\|Iowa]]                                               |  3190.369 |   145.746 |  293.021 |   64.110 | Agriculture and manufacturing                                             |
+> | [[USA/USA~Mountain/Utah\|Utah]]                                              |  3271.616 |   219.882 |  265.779 |   64.719 | Technology sector; tourism                                                |
+> | [[USA/USA~Pacific/Nevada\|Nevada]]                                           |  3104.614 |   286.380 |  260.728 |   80.880 | Tourism and gaming industry                                               |
+> | [[USA/USA~Central/Arkansas\|Arkansas]]                                       |  3011.524 |   137.732 |  257.021 |   79.631 | Agriculture and manufacturing                                             |
+> | [[USA/USA~Central/Mississippi\|Mississippi]]                                 |  2961.279 |   125.438 |  234.673 |   79.513 | Agriculture and manufacturing                                             |
+> | [[USA/USA~Mountain/Kansas\|Kansas]]                                          |  2937.880 |   213.100 |  188.723 |   60.276 | Agriculture and aviation industries                                       |
+> | [[USA/USA~Mountain/New_Mexico\|New Mexico]]                                  |  2117.522 |   314.917 |  185.411 |   93.145 | Energy production; federal government spending                            |
+> | [[USA/USA~Central/Nebraska\|Nebraska]]                                       |  1961.504 |   200.330 |  128.132 |   63.991 | Agriculture and insurance industries                                      |
+> | [[USA/USA~Eastern/West_Virginia\|West Virginia]]                             |  1793.716 |    62.756 |  121.189 |   85.518 | Energy production; chemical manufacturing                                 |
+> | [[USA/USA~Mountain/Idaho\|Idaho]]                                            |  1839.106 |   216.443 |  115.627 |   80.325 | Agriculture and technology sectors                                        |
+> | [[USA/USA~Pacific/Hawaii\|Hawaii]]                                           |  1455.271 |    28.311 |  107.660 |   60.783 | Tourism and military presence                                             |
+> | [[USA/USA~Eastern/New_England/Maine\|Maine]]                                             |  1354.522 |    91.646 |  103.253 |   98.055 | Forestry and fishing industries                                           |
+> | [[USA/USA~Eastern/New_England/New_Hampshire\|New Hampshire]]                             |  1377.529 |    24.214 |   98.606 |   69.803 | Manufacturing and technology sectors                                      |
+> | [[../Europe/Europe~East/Bulgaria/Provinces~Bulgaria/Montana\|Montana]]       |  1084.225 |   380.831 |   82.493 |   74.594 | Agriculture and mining industries                                         |
+> | [[USA/USA~Eastern/New_England/Rhode_Island\|Rhode Island]]                               |  1097.379 |     4.001 |   75.999 |   66.379 | Manufacturing and healthcare sectors                                      |
+> | [[USA/USA~Eastern/Delaware\|Delaware]]                                       |   989.948 |     6.446 |   75.399 |   95.982 | Finance and insurance industries                                          |
+> | [[USA/USA~Central/South_Dakota\|South Dakota]]                               |   886.667 |   199.729 |   75.179 |   80.685 | Agriculture and manufacturing                                             |
+> | [[USA/USA~Central/North_Dakota\|North Dakota]]                               |   779.094 |   183.108 |   69.969 |   95.147 | Energy production; agriculture                                            |
+> | [[/_Standards/Earth/Continent/America~North/USA/USA~Pacific/Alaska\|Alaska]] |   733.391 |  1723.337 |   69.969 |   95.147 | Oil and gas industries; fishing                                           |
+> | [[USA/USA~Eastern/New_England/Vermont\|Vermont]]                                         |   643.077 |    24.906 |   45.707 |   70.131 | Tourism and manufacturing                                                 |
+> | [[USA/USA~Mountain/Wyoming\|Wyoming]]                                        |   576.851 |   253.600 |   52.946 |   90.335 | Energy production; agriculture                                            |
+> | [[USA/USA~Eastern/District_of_Columbia\|District of Columbia]]               |   714.153 |     0.177 |  184.916 |  263.220 | Federal government; legal and lobbying industries                         |
+>
+> ^states
+>
+> *Note: Population and GDP figures are based on the most recent data available as of 2024. 
+> Sources:
+> - [U.S. Bureau of Economic Analysis (BEA)](https://apps.bea.gov/scb/issues/2024/12-december) 
+^addition-opus-20261225-0353-4
 
 
 ## Confidential Links & Embeds: 
 
-### #is_/same_as :: [[/_Standards/Earth/Continent/America~North/USA|USA]] 
+### #is_/same_as :: [[/_Standards/Earth/Continent/America~North/USA==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖]|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖] ==🟩USA==]] 
 
-### #is_/same_as :: [[/_public/Earth/Continent/America~North/USA.public|USA.public]] 
+### #is_/same_as :: [[/_public/Earth/Continent/America~North/USA==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖].public|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖] ==🟩USA==.public]] 
 
-### #is_/same_as :: [[/_internal/Earth/Continent/America~North/USA.internal|USA.internal]] 
+### #is_/same_as :: [[/_internal/Earth/Continent/America~North/USA==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖].internal|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖] ==🟩USA==.internal]] 
 
-### #is_/same_as :: [[/_protect/Earth/Continent/America~North/USA.protect|USA.protect]] 
+### #is_/same_as :: [[/_protect/Earth/Continent/America~North/USA==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖].protect|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖] ==🟩USA==.protect]] 
 
-### #is_/same_as :: [[/_private/Earth/Continent/America~North/USA.private|USA.private]] 
+### #is_/same_as :: [[/_private/Earth/Continent/America~North/USA==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖].private|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖] ==🟩USA==.private]] 
 
-### #is_/same_as :: [[/_personal/Earth/Continent/America~North/USA.personal|USA.personal]] 
+### #is_/same_as :: [[/_personal/Earth/Continent/America~North/USA==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖].personal|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖] ==🟩USA==.personal]] 
 
-### #is_/same_as :: [[/_secret/Earth/Continent/America~North/USA.secret|USA.secret]] 
+### #is_/same_as :: [[/_secret/Earth/Continent/America~North/USA==🟥~~/ReadMe~~==^[-🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖].secret|==🟥~~ReadMe~~==^[~🟧🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/America~North/USA/ReadMe.md: Both sides list the same seven same_as links and differ only in naming them by folder versus ReadMe, so I preferred side A because the writing rules favour the folder name over ReadMe (never ((ReadMe))) and the absolute targets work from either note. 🤖] ==🟩USA==.secret]] 
 

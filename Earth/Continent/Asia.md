@@ -647,6 +647,15 @@ dv_is_:
   - '[[/_private/Earth/Continent/Asia.private|Asia.private]]'
   - '[[/_personal/Earth/Continent/Asia.personal|Asia.personal]]'
   - '[[/_secret/Earth/Continent/Asia.secret|Asia.secret]]'
+  - "[[/_Standards/Earth/Continent/Asia/ReadMe|ReadMe]]"
+  - "[[/_public/Earth/Continent/Asia/ReadMe.public|ReadMe.public]]"
+  - "[[/_internal/Earth/Continent/Asia/ReadMe.internal|ReadMe.internal]]"
+  - "[[/_protect/Earth/Continent/Asia/ReadMe.protect|ReadMe.protect]]"
+  - "[[/_private/Earth/Continent/Asia/ReadMe.private|ReadMe.private]]"
+  - "[[/_personal/Earth/Continent/Asia/ReadMe.personal|ReadMe.personal]]"
+  - "[[/_secret/Earth/Continent/Asia/ReadMe.secret|ReadMe.secret]]"
+  instance_of:
+  - Continent
 dv_has_code: AS
 dv_is_same_as:
 - '[[../../WikiData/WD~Asia,48|WD~Asia,48]]'
@@ -657,73 +666,173 @@ dv_is_same_as:
 - '[[/_private/Earth/Continent/Asia.private|Asia.private]]'
 - '[[/_personal/Earth/Continent/Asia.personal|Asia.personal]]'
 - '[[/_secret/Earth/Continent/Asia.secret|Asia.secret]]'
+- "[[/_Standards/Earth/Continent/Asia/ReadMe|ReadMe]]"
+- "[[/_public/Earth/Continent/Asia/ReadMe.public|ReadMe.public]]"
+- "[[/_internal/Earth/Continent/Asia/ReadMe.internal|ReadMe.internal]]"
+- "[[/_protect/Earth/Continent/Asia/ReadMe.protect|ReadMe.protect]]"
+- "[[/_private/Earth/Continent/Asia/ReadMe.private|ReadMe.private]]"
+- "[[/_personal/Earth/Continent/Asia/ReadMe.personal|ReadMe.personal]]"
+- "[[/_secret/Earth/Continent/Asia/ReadMe.secret|ReadMe.secret]]"
+dv_is_instance_of:
+- Continent
 ---
 
-# [[Asia]] 
-
-## #has_/map  
-
-```leaflet
-id: Asia
-zoomFeatures: true 
-minZoom: 3 
-maxZoom: 18
-defaultZoom: 3
-long: 99.0
-lat: 40
-geojsonFolder: ./Asia/
-markerFolder: ./Asia/
-coordinates: [[Asia]] 
-markerFile: [[Asia]] 
-```
-
-has_name_en = `=this.dv_has_name_en`
-has_name_de = `=this.dv_has_name_de`
-has_code = `=this.dv_has_code`
-#is_/same_as :: [[../../WikiData/WD~Asia,48|WD~Asia,48]] 
-
-## #has_/text_of_/abstract 
-
-> **Asia** (  AY-zhə, UK also  AY-shə) is the largest continent in the world by both land area and population. 
-> It covers an area of more than 44 million square kilometres, 
-> about 30% of Earth's total land area and 8% of Earth's total surface area. 
-> The continent, which has long been home to the majority of the human population, 
-> was the site of many of the first civilisations. 
-> Its 4.7 billion people constitute roughly 60% of the world's population.
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: A _Standards/Earth/Continent/Asia.md 🤖
+> # [[Asia]] 
 >
-> Asia shares the landmass of Eurasia with Europe, and of Afro-Eurasia with both Europe and Africa. 
-> In general terms, it is bounded on the east by the Pacific Ocean, on the south by the Indian Ocean, 
-> and on the north by the Arctic Ocean. 
-> 
-> The border of Asia with Europe is a historical and cultural construct, 
-> as there is no clear physical and geographical separation between them. 
-> 
-> A commonly accepted division places Asia to the east of the Suez Canal separating it from Africa; 
-> and to the east of the Turkish straits, the Ural Mountains and Ural River, 
-> and to the south of the Caucasus Mountains and the Caspian and Black seas, separating it from Europe.
+> ## #has_/map  
 >
-> Since the concept of Asia derives from the term for the eastern region from a European perspective, Asia is the remaining vast area of Eurasia minus Europe. Therefore, Asia is a region where various independent cultures coexist rather than sharing a single culture, and the boundary between Europe is somewhat arbitrary and has moved since its first conception in classical antiquity. The division of Eurasia into two continents reflects East–West cultural differences, some of which vary on a spectrum.
+> ```leaflet
+> id: Asia
+> zoomFeatures: true 
+> minZoom: 3 
+> maxZoom: 18
+> defaultZoom: 3
+> long: 99.0
+> lat: 40
+> geojsonFolder: ./Asia/
+> markerFolder: ./Asia/
+> coordinates: [[Asia]] 
+> markerFile: [[Asia]] 
+> ```
 >
-> China and India traded places as the largest economies in the world from 1 to 1800 CE. China was a major economic power for much of recorded history, with the highest GDP per capita until 1500. The Silk Road became the main east–west trading route in the Asian hinterlands while the Straits of Malacca stood as a major sea route. Asia has exhibited economic dynamism as well as robust population growth during the 20th century, but overall population growth has since fallen. Asia was the birthplace of most of the world's mainstream religions including Hinduism, Zoroastrianism, Judaism, Jainism, Buddhism, Confucianism, Taoism, Christianity, Islam, Sikhism, and many other religions.
+> has_name_en = `=this.dv_has_name_en`
+> has_name_de = `=this.dv_has_name_de`
+> has_code = `=this.dv_has_code`
+> #is_/same_as :: [[../../WikiData/WD~Asia,48|WD~Asia,48]] 
 >
-> Asia varies greatly across and within its regions with regard to ethnic groups, cultures, environments, economics, historical ties, and government systems. It also has a mix of many different climates ranging from the equatorial south via the hot deserts in parts of West Asia, Central Asia and South Asia, temperate areas in the east and the continental centre to vast subarctic and polar areas in North Asia.
+> ## #has_/text_of_/abstract 
 >
-> [Wikipedia](https://en.wikipedia.org/wiki/Asia) 
+> > **Asia** (  AY-zhə, UK also  AY-shə) is the largest continent in the world by both land area and population. 
+> > It covers an area of more than 44 million square kilometres, 
+> > about 30% of Earth's total land area and 8% of Earth's total surface area. 
+> > The continent, which has long been home to the majority of the human population, 
+> > was the site of many of the first civilisations. 
+> > Its 4.7 billion people constitute roughly 60% of the world's population.
+> >
+> > Asia shares the landmass of Eurasia with Europe, and of Afro-Eurasia with both Europe and Africa. 
+> > In general terms, it is bounded on the east by the Pacific Ocean, on the south by the Indian Ocean, 
+> > and on the north by the Arctic Ocean. 
+> > 
+> > The border of Asia with Europe is a historical and cultural construct, 
+> > as there is no clear physical and geographical separation between them. 
+> > 
+> > A commonly accepted division places Asia to the east of the Suez Canal separating it from Africa; 
+> > and to the east of the Turkish straits, the Ural Mountains and Ural River, 
+> > and to the south of the Caucasus Mountains and the Caspian and Black seas, separating it from Europe.
+> >
+> > Since the concept of Asia derives from the term for the eastern region from a European perspective, Asia is the remaining vast area of Eurasia minus Europe. Therefore, Asia is a region where various independent cultures coexist rather than sharing a single culture, and the boundary between Europe is somewhat arbitrary and has moved since its first conception in classical antiquity. The division of Eurasia into two continents reflects East–West cultural differences, some of which vary on a spectrum.
+> >
+> > China and India traded places as the largest economies in the world from 1 to 1800 CE. China was a major economic power for much of recorded history, with the highest GDP per capita until 1500. The Silk Road became the main east–west trading route in the Asian hinterlands while the Straits of Malacca stood as a major sea route. Asia has exhibited economic dynamism as well as robust population growth during the 20th century, but overall population growth has since fallen. Asia was the birthplace of most of the world's mainstream religions including Hinduism, Zoroastrianism, Judaism, Jainism, Buddhism, Confucianism, Taoism, Christianity, Islam, Sikhism, and many other religions.
+> >
+> > Asia varies greatly across and within its regions with regard to ethnic groups, cultures, environments, economics, historical ties, and government systems. It also has a mix of many different climates ranging from the equatorial south via the hot deserts in parts of West Asia, Central Asia and South Asia, temperate areas in the east and the continental centre to vast subarctic and polar areas in North Asia.
+> >
+> > [Wikipedia](https://en.wikipedia.org/wiki/Asia) 
+>
+>
+> ## Confidential Links & Embeds: 
+>
+> ### #is_/same_as :: [[/_Standards/Earth/Continent/Asia|Asia]] 
+>
+> ### #is_/same_as :: [[/_public/Earth/Continent/Asia.public|Asia.public]] 
+>
+> ### #is_/same_as :: [[/_internal/Earth/Continent/Asia.internal|Asia.internal]] 
+>
+> ### #is_/same_as :: [[/_protect/Earth/Continent/Asia.protect|Asia.protect]] 
+>
+> ### #is_/same_as :: [[/_private/Earth/Continent/Asia.private|Asia.private]] 
+>
+> ### #is_/same_as :: [[/_personal/Earth/Continent/Asia.personal|Asia.personal]] 
+>
+> ### #is_/same_as :: [[/_secret/Earth/Continent/Asia.secret|Asia.secret]] 
+^deletion-opus-20261225-0353
 
+> [!deletion]+ -🟥🤖 opus_2026_12_25_03_53: B _Standards/Earth/Continent/Asia/ReadMe.md 🤖
+>
+> ## Confidential Links & Embeds: 
+>
+> ### #is_/same_as :: [[/_Standards/Earth/Continent/Asia/ReadMe|ReadMe]] 
+>
+> ### #is_/same_as :: [[/_public/Earth/Continent/Asia/ReadMe.public|ReadMe.public]] 
+>
+> ### #is_/same_as :: [[/_internal/Earth/Continent/Asia/ReadMe.internal|ReadMe.internal]] 
+>
+> ### #is_/same_as :: [[/_protect/Earth/Continent/Asia/ReadMe.protect|ReadMe.protect]] 
+>
+> ### #is_/same_as :: [[/_private/Earth/Continent/Asia/ReadMe.private|ReadMe.private]] 
+>
+> ### #is_/same_as :: [[/_personal/Earth/Continent/Asia/ReadMe.personal|ReadMe.personal]] 
+>
+> ### #is_/same_as :: [[/_secret/Earth/Continent/Asia/ReadMe.secret|ReadMe.secret]] 
+^deletion-opus-20261225-0353-2
 
-## Confidential Links & Embeds: 
-
-### #is_/same_as :: [[/_Standards/Earth/Continent/Asia|Asia]] 
-
-### #is_/same_as :: [[/_public/Earth/Continent/Asia.public|Asia.public]] 
-
-### #is_/same_as :: [[/_internal/Earth/Continent/Asia.internal|Asia.internal]] 
-
-### #is_/same_as :: [[/_protect/Earth/Continent/Asia.protect|Asia.protect]] 
-
-### #is_/same_as :: [[/_private/Earth/Continent/Asia.private|Asia.private]] 
-
-### #is_/same_as :: [[/_personal/Earth/Continent/Asia.personal|Asia.personal]] 
-
-### #is_/same_as :: [[/_secret/Earth/Continent/Asia.secret|Asia.secret]] 
+> [!addition]+ +🟩🤖 opus_2026_12_25_03_53: With no base, A has the full content and B has only the footer, so I kept all of A, including its own self-links and relative folder paths, because B's ReadMe self-links say the same thing in the folder note's link style. 🤖
+> # [[Asia]] 
+>
+> ## #has_/map  
+>
+> ```leaflet
+> id: Asia
+> zoomFeatures: true 
+> minZoom: 3 
+> maxZoom: 18
+> defaultZoom: 3
+> long: 99.0
+> lat: 40
+> geojsonFolder: ./Asia/
+> markerFolder: ./Asia/
+> coordinates: [[Asia]] 
+> markerFile: [[Asia]] 
+> ```
+>
+> has_name_en = `=this.dv_has_name_en`
+> has_name_de = `=this.dv_has_name_de`
+> has_code = `=this.dv_has_code`
+> #is_/same_as :: [[../../WikiData/WD~Asia,48|WD~Asia,48]] 
+>
+> ## #has_/text_of_/abstract 
+>
+> > **Asia** (  AY-zhə, UK also  AY-shə) is the largest continent in the world by both land area and population. 
+> > It covers an area of more than 44 million square kilometres, 
+> > about 30% of Earth's total land area and 8% of Earth's total surface area. 
+> > The continent, which has long been home to the majority of the human population, 
+> > was the site of many of the first civilisations. 
+> > Its 4.7 billion people constitute roughly 60% of the world's population.
+> >
+> > Asia shares the landmass of Eurasia with Europe, and of Afro-Eurasia with both Europe and Africa. 
+> > In general terms, it is bounded on the east by the Pacific Ocean, on the south by the Indian Ocean, 
+> > and on the north by the Arctic Ocean. 
+> > 
+> > The border of Asia with Europe is a historical and cultural construct, 
+> > as there is no clear physical and geographical separation between them. 
+> > 
+> > A commonly accepted division places Asia to the east of the Suez Canal separating it from Africa; 
+> > and to the east of the Turkish straits, the Ural Mountains and Ural River, 
+> > and to the south of the Caucasus Mountains and the Caspian and Black seas, separating it from Europe.
+> >
+> > Since the concept of Asia derives from the term for the eastern region from a European perspective, Asia is the remaining vast area of Eurasia minus Europe. Therefore, Asia is a region where various independent cultures coexist rather than sharing a single culture, and the boundary between Europe is somewhat arbitrary and has moved since its first conception in classical antiquity. The division of Eurasia into two continents reflects East–West cultural differences, some of which vary on a spectrum.
+> >
+> > China and India traded places as the largest economies in the world from 1 to 1800 CE. China was a major economic power for much of recorded history, with the highest GDP per capita until 1500. The Silk Road became the main east–west trading route in the Asian hinterlands while the Straits of Malacca stood as a major sea route. Asia has exhibited economic dynamism as well as robust population growth during the 20th century, but overall population growth has since fallen. Asia was the birthplace of most of the world's mainstream religions including Hinduism, Zoroastrianism, Judaism, Jainism, Buddhism, Confucianism, Taoism, Christianity, Islam, Sikhism, and many other religions.
+> >
+> > Asia varies greatly across and within its regions with regard to ethnic groups, cultures, environments, economics, historical ties, and government systems. It also has a mix of many different climates ranging from the equatorial south via the hot deserts in parts of West Asia, Central Asia and South Asia, temperate areas in the east and the continental centre to vast subarctic and polar areas in North Asia.
+> >
+> > [Wikipedia](https://en.wikipedia.org/wiki/Asia) 
+>
+>
+> ## Confidential Links & Embeds: 
+>
+> ### #is_/same_as :: [[/_Standards/Earth/Continent/Asia|Asia]] 
+>
+> ### #is_/same_as :: [[/_public/Earth/Continent/Asia.public|Asia.public]] 
+>
+> ### #is_/same_as :: [[/_internal/Earth/Continent/Asia.internal|Asia.internal]] 
+>
+> ### #is_/same_as :: [[/_protect/Earth/Continent/Asia.protect|Asia.protect]] 
+>
+> ### #is_/same_as :: [[/_private/Earth/Continent/Asia.private|Asia.private]] 
+>
+> ### #is_/same_as :: [[/_personal/Earth/Continent/Asia.personal|Asia.personal]] 
+>
+> ### #is_/same_as :: [[/_secret/Earth/Continent/Asia.secret|Asia.secret]] 
+^addition-opus-20261225-0353
 
