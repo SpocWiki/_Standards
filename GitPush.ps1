@@ -19,6 +19,24 @@ function Test-NothingToPush {
     return ($LASTEXITCODE -eq 0 -and $ahead -eq '0')
 }
 
+# Pushes the repository in the current folder. A push refused because the remote moved on (another clone of it pushed
+# first) is followed once by the canonical pull and a 2nd push (I596). Never forced; a conflict stays for the resolver.
+function Invoke-PushWithRetry {
+    param ([string]$repoPath)
+
+    $output = @(git push --porcelain 2>&1 | ForEach-Object { "$_" })
+    $pushed = $LASTEXITCODE -eq 0
+    $output | ForEach-Object { Write-Host $_ }
+    if ($pushed -or -not ($output -match '\[rejected\] \((fetch first|non-fast-forward)\)')) { return $pushed }
+
+    Write-Host "The remote of $repoPath moved on; pulling and pushing once more" -ForegroundColor Yellow
+    $failures = $script:SafePullFailures.Count
+    Invoke-SafePull $repoPath | Out-Host
+    if ($script:SafePullFailures.Count -gt $failures) { return $false }
+    git push --porcelain 2>&1 | ForEach-Object { Write-Host "$_" }
+    return ($LASTEXITCODE -eq 0)
+}
+
 Set-Location -Path $parent_directory
 # A container folder that is no repository has nothing to push; a local-only repository has no target.
 if ((Test-Path "$parent_directory\.git") -and -not (Test-RepoOnHold $parent_directory "push")) {
@@ -26,8 +44,7 @@ if ((Test-Path "$parent_directory\.git") -and -not (Test-RepoOnHold $parent_dire
       if (Test-NothingToPush) {
         Write-Host "Nothing to push in $parent_directory"
       } else {
-        git push
-        if ($LASTEXITCODE -ne 0) {
+        if (-not (Invoke-PushWithRetry $parent_directory)) {
             Write-Host "Push failed in $parent_directory - run GitPull.ps1 and retry" -ForegroundColor Red
             $failed += $parent_directory
         }
@@ -52,8 +69,7 @@ Get-ChildItem -Path $parent_directory -Recurse -Directory | ForEach-Object {
             Write-Host "Nothing to push in $directory"
             return
         }
-        git push
-        if ($LASTEXITCODE -ne 0) {
+        if (-not (Invoke-PushWithRetry $directory)) {
             Write-Host "Push failed in $directory - run GitPull.ps1 and retry" -ForegroundColor Red
             $script:failed += $directory
         }
