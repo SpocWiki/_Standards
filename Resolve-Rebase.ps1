@@ -237,71 +237,237 @@ function Complete-SupersetMerge {
     return $true
 }
 
-# Re-applies the stash $stashRef after 'git stash apply' refused it because files it changes were written again
-# between the stash push and the apply (2026-12-11: Claude Code rewrote skills/synced/*/.last-complete-round during
-# the fetch, the whole apply aborted and three edited docs stayed in the stash). The newer work-tree content of those
-# files wins; the stash's other files go through git's own merge. Returns the files whose stashed content differs
-# from the newer one (empty: the stash holds nothing the work tree lacks and may be dropped), or $null when the stash
-# could not be applied this way; then the work tree is as before, or holds conflict markers that git reported.
-function Restore-StashAroundNewerFiles {
-    param ([string]$repoPath, [string]$stashRef)
+# The paths a git command prints with -z; without it git quotes non-ASCII paths as octal escapes. The caller reads
+# git's output as UTF-8 (Invoke-SafePull). Throws when git fails, or an unreadable file would look like "no changes";
+# a file somebody is writing makes git fail for a moment only ("short read while indexing").
+function Get-GitPaths {
+    param ([string[]]$gitArguments)
 
-    $previousEncoding = [Console]::OutputEncoding
-    [Console]::OutputEncoding = [Text.Encoding]::UTF8
-    try {
-        # -z: without it git quotes non-ASCII paths as octal escapes (see Get-UniqueLocalFiles).
-        # Out-String ends with a line break; trimmed, or it becomes a last "path" both lists share.
-        $stashed = @((git diff --name-only -z "$stashRef^1" $stashRef | Out-String).TrimEnd("`r", "`n") -split "`0" | Where-Object { $_ })
-        $changed = @((git diff --name-only -z HEAD | Out-String).TrimEnd("`r", "`n") -split "`0" | Where-Object { $_ })
-    } finally {
-        [Console]::OutputEncoding = $previousEncoding
+    for ($attempt = 1; $attempt -le 5; $attempt++) {
+        $output = (git @gitArguments) -join "`n"
+        if ($LASTEXITCODE -eq 0) { return @($output -split "`0" | Where-Object { $_ }) }
+        Start-Sleep -Milliseconds 300
     }
-    $newer = @($stashed | Where-Object { $changed -ccontains $_ })
-    if ($newer.Count -eq 0 -or (git diff --name-only --diff-filter=U)) {
-        return $null
-    }
-    $pathspecs = @($newer | ForEach-Object { ":(literal)$_" })
+    throw "git $($gitArguments -join ' ') failed"
+}
 
-    Write-Host "Stash apply in $repoPath refused: $($newer -join ', ') changed again after the stash push. Setting that newer content aside as a second stash and applying the stash again" -ForegroundColor Yellow
-    $countBefore = (git stash list).Count
-    git stash push --quiet -m "auto-script-stash-newer" -- @pathspecs
-    if ($LASTEXITCODE -ne 0 -or (git stash list).Count -le $countBefore) {
-        Write-Host "Could not set the newer content aside in $repoPath; the work tree is unchanged" -ForegroundColor Red
-        return $null
-    }
-    $newerRef = git rev-parse "stash@{0}"
+# Tracked files with uncommitted changes, deleted and staged ones included.
+function Get-ChangedFiles {
+    $files = @(Get-GitPaths @('diff', '--name-only', '-z', '--no-renames', '--ignore-submodules=dirty', 'HEAD'))
+    $files += @(Get-GitPaths @('diff', '--cached', '--name-only', '-z', '--no-renames', 'HEAD'))
+    return @($files | Select-Object -Unique)
+}
 
-    git stash apply --quiet $stashRef
-    if ($LASTEXITCODE -ne 0) {
-        if (git diff --name-only --diff-filter=U) {
-            Write-Host "Stash apply in $repoPath still conflicts; the newer content of $($newer -join ', ') is kept as $(Find-StashRefBySha $newerRef) ($newerRef)" -ForegroundColor Red
-        } else {
-            git stash pop --quiet (Find-StashRefBySha $newerRef)
-            if ($LASTEXITCODE -ne 0) {
-                Write-Host "Stash apply in $repoPath refused again and the newer content could not be put back; it is kept as $(Find-StashRefBySha $newerRef) ($newerRef)" -ForegroundColor Red
-            }
-        }
-        return $null
-    }
+# True when the uncommitted changes must be stashed before $upstream is merged: it changes one of the same files, or
+# git needs a clean index (a merge with staged changes) or a clean work tree (a merge that conflicts and is aborted).
+# In every other case git merges beside the changes, and nobody can write a file between a stash push and its apply
+# (nightly of 2026-12-28: a running Obsidian did, in a repository where the pull brought nothing at all).
+# The files are compared here although git refuses to overwrite a changed file: it brings a deleted one back silently.
+function Test-StashNeeded {
+    param ([string]$base, [string]$upstream)
 
-    # The second stash was taken against the current HEAD, so its tree holds exactly the newer work-tree content.
-    git restore --source=$newerRef --worktree -- @pathspecs
-    if ($LASTEXITCODE -ne 0) {
-        Write-Host "Could not restore the newer content of $($newer -join ', ') in $repoPath; it is kept as $(Find-StashRefBySha $newerRef) ($newerRef)" -ForegroundColor Red
-        return $null
-    }
-    git stash drop --quiet (Find-StashRefBySha $newerRef)
+    $changed = @(Get-ChangedFiles)
+    if ($changed.Count -eq 0) { return $false }
+    if (-not $base) { return $true }
 
-    $differing = @($newer | Where-Object {
-        $stashedBlob = git rev-parse --verify --quiet "${stashRef}:$_"
-        $currentBlob = if (Test-Path -LiteralPath $_ -PathType Leaf) { git hash-object -- $_ } else { $null }
-        $stashedBlob -ne $currentBlob
+    $incoming = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
+    Get-GitPaths @('diff', '--name-only', '-z', '--no-renames', $base, $upstream) | ForEach-Object { [void]$incoming.Add($_) }
+    if (@($changed | Where-Object { $incoming.Contains($_) }).Count -gt 0) { return $true }
+    if ((git rev-parse HEAD) -eq $base) { return $false }
+
+    git diff --cached --quiet
+    if ($LASTEXITCODE -ne 0) { return $true }
+    git merge-tree --write-tree HEAD $upstream 2>$null | Out-Null
+    return ($LASTEXITCODE -ne 0)
+}
+
+# Fast-forwards or merges the fetched upstream. Returns nothing when that worked, else why not; HEAD and the work tree
+# are then as before.
+function Merge-Upstream {
+    param ([string]$repoPath, [string]$base)
+
+    if ((git rev-parse HEAD) -eq $base) {
+        Write-Host "Fast-forwarding"
+        git merge --ff-only "@{u}" | Out-Host
+        if ($LASTEXITCODE -ne 0) { return "Fast-forward refused (git names the reason above), nothing pulled" }
+        return
+    }
+    Write-Host "Diverged; merging $repoPath" -ForegroundColor Yellow
+    git merge "@{u}" --no-edit | Out-Host
+    if ($LASTEXITCODE -eq 0 -or (Complete-SupersetMerge $repoPath)) {
+        Write-Host "Merged $repoPath"
+        return
+    }
+    if (-not (Test-Path (Join-Path $repoPath ".git\MERGE_HEAD"))) {
+        return "Merge refused (git names the reason above), nothing pulled"
+    }
+    git merge --abort | Out-Host
+    return "Merge conflict - merge aborted, resolve manually"
+}
+
+# Files of the stash that differ from the current HEAD in the work tree: written again since the stash push. A file the
+# stash adds is untracked then, so git diff does not list it.
+function Get-FilesWrittenAgain {
+    param ([string]$stash, [string[]]$files)
+
+    $changed = [System.Collections.Generic.HashSet[string]]::new([string[]]@(Get-ChangedFiles))
+    $added = [System.Collections.Generic.HashSet[string]]::new([string[]]@(
+        Get-GitPaths @('diff', '--name-only', '-z', '--no-renames', '--diff-filter=A', 'HEAD', $stash)))
+    return @($files | Where-Object {
+        $changed.Contains($_) -or ($added.Contains($_) -and (Test-Path -LiteralPath $_ -PathType Leaf))
     })
-    Write-Host "Stash re-applied in $repoPath; kept the newer content of $($newer -join ', ')" -ForegroundColor Yellow
-    return ,[string[]]$differing
+}
+
+# A copy of the stash commit $stash without its changes to $files, or nothing when git could not make it.
+function New-StashWithout {
+    param ([string]$repoPath, [string]$stash, [string[]]$files)
+
+    $gitDir = Get-RepoGitDir $repoPath
+    $pathFile = Join-Path $gitDir "stash-without-$PID.paths"
+    $env:GIT_INDEX_FILE = Join-Path $gitDir "stash-without-$PID.index"
+    try {
+        [IO.File]::WriteAllText($pathFile, ($files -join "`0"), [Text.UTF8Encoding]::new($false))
+        git read-tree $stash
+        if ($LASTEXITCODE -ne 0) { return }
+        git --literal-pathspecs restore "--source=$stash^1" --staged "--pathspec-from-file=$pathFile" --pathspec-file-nul
+        if ($LASTEXITCODE -ne 0) { return }
+        $tree = git write-tree
+        if ($LASTEXITCODE -ne 0) { return }
+        $parents = @('-p', "$stash^1", '-p', "$stash^2")
+        if (git rev-parse --verify --quiet "$stash^3") { $parents += @('-p', "$stash^3") }
+        return (git commit-tree $tree @parents -m "auto-script-stash without the files written again")
+    } finally {
+        Remove-Item -LiteralPath $env:GIT_INDEX_FILE, $pathFile -ErrorAction SilentlyContinue
+        Remove-Item Env:GIT_INDEX_FILE
+    }
+}
+
+# The files of the stash whose content is not in the work tree: neither the stashed version nor its merge with HEAD.
+# Newer: the work tree holds something else than HEAD, so somebody wrote the file after the stash push.
+function Get-StashLeftovers {
+    param ([string]$stash, [string[]]$files, [string[]]$untracked)
+
+    # The merge 'git stash apply' makes. A git older than 2.40 cannot: then only the stashed version itself is proof.
+    $merged = git merge-tree --write-tree "--merge-base=$stash^1" HEAD $stash 2>$null | Select-Object -First 1
+    if (-not $merged) { $merged = $stash }
+    $differing = [System.Collections.Generic.HashSet[string]]::new([string[]]@(
+        Get-GitPaths @('diff', '--name-only', '-z', '--no-renames', $merged)))
+
+    foreach ($file in $files) {
+        $isUntracked = $untracked -ccontains $file
+        if (-not $isUntracked -and -not $differing.Contains($file)) { continue }
+        $source = if ($isUntracked) { "$stash^3" } else { $stash }
+        $stashed = "$(git rev-parse --verify --quiet "${source}:$file")"
+        $wanted = if ($isUntracked) { $stashed } else { "$(git rev-parse --verify --quiet "${merged}:$file")" }
+        $current = ''
+        if (Test-Path -LiteralPath $file -PathType Leaf) {
+            $current = "$(git hash-object -- $file)"
+            if (-not $current) { $current = 'unreadable' }
+        }
+        if ($current -eq $stashed -or $current -eq $wanted) { continue }
+        [pscustomobject]@{
+            Path = $file
+            Stashed = $stashed
+            Newer = $current -ne "$(git rev-parse --verify --quiet "HEAD:$file")"
+        }
+    }
+}
+
+# Applies the stash commit $stash and drops it only when every file of it is proven to be in the work tree. Files
+# written again since the stash push make git refuse the whole apply; they are left out and all others applied by git's
+# own merge. Of a file written again the newer content stays: below .obsidian*/ (settings a running Obsidian rewrites)
+# that is only logged, elsewhere the stash is kept. A 2nd stash for the newer content, as before 2026-12-28, lost the
+# race against a program that keeps writing, and then no file was re-applied.
+function Restore-Stash {
+    param ([string]$repoPath, [string]$stash)
+
+    try {
+        Restore-StashFiles $repoPath $stash
+    } catch {
+        $names = @(git diff --name-only --no-renames "$stash^1" $stash) -join ', '
+        Add-SafePullFailure $repoPath "Could not finish re-applying the stash ($_) - stash kept as $(Find-StashRefBySha $stash) ($stash), compare its files with: git diff $stash -- <file>; files: $names"
+    }
+}
+
+function Restore-StashFiles {
+    param ([string]$repoPath, [string]$stash)
+
+    Write-Host "Re-applying stash in $repoPath" -ForegroundColor Green
+    $untracked = @()
+    if (git rev-parse --verify --quiet "$stash^3") {
+        $untracked = @(Get-GitPaths @('ls-tree', '-r', '-z', '--name-only', "$stash^3"))
+    }
+    $files = @(Get-GitPaths @('diff', '--name-only', '-z', '--no-renames', "$stash^1", $stash)) + $untracked
+
+    $left = @()
+    $conflicts = @()
+    $apply = $stash
+    for ($attempt = 1; $apply; $attempt++) {
+        git stash apply --quiet $apply | Out-Host
+        if ($LASTEXITCODE -eq 0) { break }
+        $conflicts = @(Get-GitPaths @('diff', '--name-only', '-z', '--diff-filter=U'))
+        if ($conflicts.Count -gt 0 -or $attempt -ge 5) { break }
+
+        $again = @(Get-FilesWrittenAgain $stash $files | Where-Object { $left -cnotcontains $_ })
+        if ($again.Count -eq 0) {
+            Start-Sleep -Seconds 1  # another process holds the index or a file for a moment
+            continue
+        }
+        Write-Host "Changed in $repoPath since the stash push, so git refused the whole stash: $($again -join ', '). Applying its other files" -ForegroundColor Yellow
+        $left += $again
+        $apply = New-StashWithout $repoPath $stash $left
+    }
+
+    $missing = @(Get-StashLeftovers $stash $files $untracked | Where-Object { $conflicts -cnotcontains $_.Path })
+    $settings = @($missing | Where-Object { $_.Newer -and $_.Path -match '(^|/)\.obsidian[^/]*/' })
+    foreach ($file in $settings) {
+        Write-Host "Kept the newer $($file.Path) in $repoPath, written by a running Obsidian during the pull; the version before: git -C `"$repoPath`" cat-file -p $($file.Stashed)" -ForegroundColor Yellow
+    }
+    $missing = @($missing | Where-Object { $settings -notcontains $_ })
+
+    $dropRef = Find-StashRefBySha $stash
+    if ($conflicts.Count -eq 0 -and $missing.Count -eq 0) {
+        # 'git stash drop' only accepts a stash@{n} form, not a raw sha.
+        if ($dropRef) {
+            git stash drop $dropRef | Out-Host
+        } else {
+            Write-Host "Could not locate stash $stash to drop in $repoPath - leaving it in the stash list" -ForegroundColor Yellow
+        }
+        return
+    }
+
+    foreach ($file in $missing) {
+        $state = if ($file.Newer) { "written again during the pull, the work tree keeps the newer content" } else { "NOT re-applied, the edit is only in the stash" }
+        Write-Host "  $($file.Path): $state; compare: git -C `"$repoPath`" diff $stash -- `"$($file.Path)`"" -ForegroundColor Red
+    }
+    if ($missing.Count -gt 0) {
+        $kept = "Stash kept as $dropRef ($stash) for $($missing.Count) of its $($files.Count) file(s): $($missing.Path -join ', '); compare them, then run: git stash drop $dropRef"
+        # GitPull.ps1 counts a repository per failure, and a conflict below is one already.
+        if ($conflicts.Count -gt 0) { Write-Host "$kept in $repoPath" -ForegroundColor Red } else { Add-SafePullFailure $repoPath $kept }
+    }
+    if ($conflicts.Count -gt 0) {
+        # The conflict markers stay in the work tree and GitCommit.ps1 skips this repository until they are resolved.
+        Add-SafePullFailure $repoPath "Conflict during stash apply of $($conflicts -join ', ') - stash kept as $dropRef ($stash), resolve manually then run: git stash drop $dropRef"
+        Write-Host "Unresolved conflicts remain in $repoPath!" -ForegroundColor Red
+    }
 }
 
 function Invoke-SafePull {
+    param ([string]$repoPath)
+
+    # File names in git's output and in the messages here are UTF-8; Capture reads them so.
+    $previousEncoding = [Console]::OutputEncoding
+    [Console]::OutputEncoding = [Text.Encoding]::UTF8
+    try {
+        Invoke-SafePullUtf8 $repoPath
+    } catch {
+        Add-SafePullFailure $repoPath "Pull stopped ($_)"
+    } finally {
+        [Console]::OutputEncoding = $previousEncoding
+    }
+}
+
+function Invoke-SafePullUtf8 {
     param ([string]$repoPath)
 
     Set-Location $repoPath
@@ -331,110 +497,66 @@ function Invoke-SafePull {
         Add-SafePullFailure $repoPath "Pull skipped (unresolved conflicts)"
         return
     }
-
-    # git stash push (without -u) never touches untracked files, so an
-    # untracked-only tree (e.g. this repo's deliberately-uncommitted
-    # skills/synced scratch items) must not count as "has changes to stash" -
-    # otherwise the push below is a silent no-op ("No local changes to
-    # save", exit 0) and $stashRef ends up pointing at whatever unrelated
-    # stash already happened to be on top of the stack.
-    $trackedChanges = git status --porcelain | Where-Object { $_ -notmatch '^\?\? ' }
-    $stashRef = $null
-
-    if ($trackedChanges) {
-        $stashCountBefore = (git stash list).Count
-
-        Write-Host "Stashing changes in $repoPath" -ForegroundColor Green
-        $stashOutput = git stash push -m "auto-script-stash" 2>&1
-        $stashOutput | ForEach-Object { Write-Host $_ }
-        if ($LASTEXITCODE -ne 0) {
-            Add-SafePullFailure $repoPath "Stash push failed - aborting pull rather than risk operating on the wrong stash"
-            return
-        }
-
-        $stashCountAfter = (git stash list).Count
-        if ($stashCountAfter -le $stashCountBefore) {
-            # 'git status' lists a moved gitlink (nested repo recorded as mode
-            # 160000, e.g. a subfolder that is its own repo with no .gitmodules
-            # entry) as modified, but 'git stash' never stashes gitlinks and
-            # reports "No local changes to save". Nothing to protect, so the
-            # pull can proceed; $stashRef stays $null so nothing is re-applied.
-            if (($stashOutput -join "`n") -match 'No local changes to save') {
-                Write-Host "Only gitlink (nested repo) changes in $repoPath - nothing stashable, continuing pull without a stash" -ForegroundColor Yellow
-            }
-            else {
-                Add-SafePullFailure $repoPath "Stash push reported success but created no new entry - aborting pull rather than risk re-applying an unrelated stash"
-                return
-            }
-        }
-        else {
-            # Capture the exact commit this push created, rather than relying on
-            # bare 'stash@{0}' later - another process (or a concurrent skill run)
-            # can push/pop stashes on this repo in between, which previously
-            # caused an unrelated, stale stash to be re-applied and misreported
-            # as a fresh conflict.
-            $stashRef = git rev-parse "stash@{0}"
-        }
+    # A stash push would end the merge and lose its 2nd parent; GitCommit.ps1 commits it (I167).
+    if (Test-Path (Join-Path $repoPath ".git\MERGE_HEAD")) {
+        Write-Host "A resolved merge waits for its commit in $repoPath; pull skipped" -ForegroundColor Yellow
+        return
     }
 
     git fetch
 
-    $local  = git rev-parse HEAD
-	$remote = git rev-parse "@{u}"
-	$base   = git merge-base HEAD "@{u}"
-
-    if ($local -eq $remote) {
+    $upstream = git rev-parse "@{u}"
+    $base = git merge-base HEAD "@{u}"
+    if ((git rev-parse HEAD) -eq $upstream) {
         Write-Host "Up to date"
+        return
     }
-    elseif ($local -eq $base) {
-        Write-Host "Fast-forwarding"
-        git merge --ff-only "@{u}"
-    }
-    elseif ($remote -eq $base) {
+    if ($upstream -eq $base) {
         Write-Host "Ahead of upstream; nothing to pull"
-    }
-    else {
-        Write-Host "Diverged; merging $repoPath" -ForegroundColor Yellow
-        git merge "@{u}" --no-edit
-        if ($LASTEXITCODE -ne 0 -and -not (Complete-SupersetMerge $repoPath)) {
-            Add-SafePullFailure $repoPath "Merge conflict - aborting merge, resolve manually"
-            git merge --abort
-        } else {
-            Write-Host "Merged $repoPath"
-        }
+        return
     }
 
-    if ($stashRef) {
-        Write-Host "Re-applying stash in $repoPath" -ForegroundColor Green
-
-        git stash apply --quiet $stashRef
-        $applyFailed = $LASTEXITCODE -ne 0
-        $differing = $null
-        if ($applyFailed) {
-            $differing = Restore-StashAroundNewerFiles $repoPath $stashRef
-        }
-
-        if ($applyFailed -and $null -eq $differing) {
-            $dropRef = Find-StashRefBySha $stashRef
-            # Conflict markers, if any, stay in the work tree and GitCommit.ps1 skips this repository until they are
-            # resolved; an apply git refused before merging ("would be overwritten") changed nothing.
-            Add-SafePullFailure $repoPath "Conflict during stash apply - stash kept as $dropRef ($stashRef), resolve manually then run: git stash drop $dropRef"
-        } elseif ($differing.Count -gt 0) {
-            $dropRef = Find-StashRefBySha $stashRef
-            Add-SafePullFailure $repoPath "Stash re-applied except $($differing -join ', '), written again during the pull: the work tree keeps that newer content, the stashed version stays in $dropRef ($stashRef); compare them, then run: git stash drop $dropRef"
-        } else {
-            # 'git stash drop' only accepts a stash@{n} form, not a raw sha,
-            # so resolve the commit we captured back to its current position.
-            $dropRef = Find-StashRefBySha $stashRef
-            if ($dropRef) {
-                git stash drop $dropRef
-            } else {
-                Write-Host "Could not locate stash $stashRef to drop in $repoPath - leaving it in the stash list" -ForegroundColor Yellow
-            }
-        }
-
-        if (git diff --name-only --diff-filter=U) {
-            Write-Host "Unresolved conflicts remain in $repoPath!" -ForegroundColor Red
+    if (-not (Test-StashNeeded $base $upstream)) {
+        $problem = Merge-Upstream $repoPath $base
+        if (-not $problem) { return }
+        # Refused although nothing overlapped: a file may have been changed since the comparison.
+        if (-not (Test-StashNeeded $base $upstream)) {
+            Add-SafePullFailure $repoPath $problem
+            return
         }
     }
+
+    # git stash push (without -u) never touches untracked files. The commit this push creates is taken from the stash
+    # ref right away and not as 'stash@{0}' later: another process can push or pop stashes in between, which once
+    # re-applied an unrelated, stale stash and reported it as a fresh conflict.
+    Write-Host "Stashing changes in $repoPath" -ForegroundColor Green
+    $topBefore = git rev-parse --verify --quiet refs/stash
+    $stashOutput = git stash push -m "auto-script-stash" 2>&1
+    $pushFailed = $LASTEXITCODE -ne 0
+    $stashOutput | ForEach-Object { Write-Host $_ }
+    $stash = git rev-parse --verify --quiet refs/stash
+    if ($stash -eq $topBefore) { $stash = $null }
+
+    if ($pushFailed) {
+        # git writes the stash before it resets the work tree, so a file it could not reset leaves the others stashed.
+        if ($stash) { Restore-Stash $repoPath $stash }
+        Add-SafePullFailure $repoPath "Stash push failed, nothing pulled"
+        return
+    }
+    if (-not $stash) {
+        # 'git status' lists a moved gitlink (nested repo recorded as mode
+        # 160000, e.g. a subfolder that is its own repo with no .gitmodules
+        # entry) as modified, but 'git stash' never stashes gitlinks and
+        # reports "No local changes to save". Nothing to protect, so the
+        # pull can proceed and nothing is re-applied.
+        if (($stashOutput -join "`n") -notmatch 'No local changes to save') {
+            Add-SafePullFailure $repoPath "Stash push reported success but created no new entry - aborting pull rather than risk re-applying an unrelated stash"
+            return
+        }
+        Write-Host "Only gitlink (nested repo) changes in $repoPath - nothing stashable, continuing pull without a stash" -ForegroundColor Yellow
+    }
+
+    $problem = Merge-Upstream $repoPath $base
+    if ($problem) { Add-SafePullFailure $repoPath $problem }
+    if ($stash) { Restore-Stash $repoPath $stash }
 }
