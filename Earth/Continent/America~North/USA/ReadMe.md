@@ -712,8 +712,7 @@ ethnic_group:
 - '[[/_Standards/WikiData/WD~African_Americans,49085|WD~African_Americans,49085]]'
 - '[[/_Standards/WikiData/WD~Native_Americans_in_the_United_States,49297|WD~Native_Americans_in_the_United_States,49297]]'
 executive_body: '[[/_Standards/WikiData/WD~Federal_Government_of_the_United_States,48525|WD~Federal_Government_of_the_United_States,48525]]'
-#🟥 expiryDate: ''  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
-expiryDate:  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+expiryDate:
 external_data_available_at_URL: https://www.data.gov/
 Facebook_username: USAGov
 female_population:
@@ -779,21 +778,18 @@ ISO_3166_1_alpha_3_code: USA
 ISO_3166_1_numeric_code: 840
 isReadOnly: false
 ITU_letter_code: USA
-#🟥 keywords: ''  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
-keywords:  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+keywords:
 Krugosvet_article: strany_mira/SOEDINENNIE_SHTATI_AMERIKI.html
 Languages:
 - en-US
 language_used: '[[/_Standards/WikiData/WD~English,1860|WD~English,1860]]'
-#🟥 layout: ''  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
-layout:  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+layout:
 legislative_body: '[[/_Standards/WikiData/WD~United_States_Congress,11268|WD~United_States_Congress,11268]]'
 Libris_URI: xv8b9vvg52nbbxp
 licence_plate_code: USA
 license: CC BY-SA 4.0
 life_expectancy: 77
-#🟥 linkTitle: ''  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
-linkTitle:  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+linkTitle:
 literacy_rate: 99.4
 located_in_or_next_to_body_of_water:
 - '[[/_Standards/WikiData/WD~Arctic_Ocean,788|WD~Arctic_Ocean,788]]'
@@ -961,8 +957,7 @@ public_holiday:
 - '[[/_Standards/WikiData/WD~Labor_Day,848352|WD~Labor_Day,848352]]'
 - '[[/_Standards/WikiData/WD~Thanksgiving,2913791|WD~Thanksgiving,2913791]]'
 publish: true
-#🟥 publishDate: ''  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
-publishDate:  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+publishDate:
 railway_traffic_side: '[[/_Standards/WikiData/WD~right,14565199|WD~right,14565199]]'
 relief_location_map: http://commons.wikimedia.org/wiki/Special:FilePath/Usa%20edcp%20%28%2BHI%20%2BAK%29%20relief%20location%20map.svg
 replaces:
@@ -1033,10 +1028,8 @@ YouTube_handle: USAgov1
 dv_has_:
   duration_: P241Y7M3W5DT21H24M3.639S
   image_for_:
-    #🟥 coat_of_arms: '[[./USA/Coat_of_Arms_of_the_United_States_(obverse).svg|Coat_of_Arms_of_the_United_States_(obverse).svg|250]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
-    coat_of_arms: '[[./Coat_of_Arms_of_the_United_States_(obverse).svg|Coat_of_Arms_of_the_United_States_(obverse).svg|250]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
-    #🟥 flag: '[[./USA/Flag_of_the_United_States.svg|Flag_of_the_United_States.svg|200]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
-    flag: '[[./Flag_of_the_United_States.svg|Flag_of_the_United_States.svg|200]]'  #~🟧🤖 bse_2026_12_25_03_44: A _Standards/Earth/Continent/America~North/USA.md: B _Standards/Earth/Continent/America~North/USA/ReadMe.md is newer 🤖
+    coat_of_arms: '[[./Coat_of_Arms_of_the_United_States_(obverse).svg|Coat_of_Arms_of_the_United_States_(obverse).svg|250]]'
+    flag: '[[./Flag_of_the_United_States.svg|Flag_of_the_United_States.svg|200]]'
   name_:
     ab: Еиду Америкатәи Аштатқәа
     ace: Amirika Carékat
