@@ -1508,11 +1508,11 @@ hist_area_km2: {"-75": 1783.3,"-50": 1059.8,"-25": 1396.1,"0": 297744.5,"25": 36
 dv_is_instance_of:
 - Country
 has_mirror: ../USA.md
-has_mirror_synced: cd9eb4a2845a
+has_mirror_synced: 25550ec7867e
 has_:
   mirror: ../USA.md
   mirror_:
-    synced: cd9eb4a2845a
+    synced: 25550ec7867e
     value: ../USA.md
 ---
 
