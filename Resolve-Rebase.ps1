@@ -107,6 +107,23 @@ function Test-Upstream {
     return ($LASTEXITCODE -eq 0)
 }
 
+# Fetches the repository in the current folder; $false when that failed, so a stale '@{u}' is never taken for "Up to date" (G187).
+# A dropped connection is tried once more after 5 s, but only until a repository failed twice: without a network about 100 of them would wait.
+$script:FetchOutage = $false
+
+function Update-Upstream {
+    param ([string]$repoPath)
+
+    git fetch | Out-Host
+    if ($LASTEXITCODE -eq 0) { return $true }
+    if ($script:FetchOutage) { return $false }
+    Start-Sleep -Seconds 5
+    Write-Host "Fetching once more in ${repoPath}: the 1st try failed (git names the reason above)" -ForegroundColor Yellow
+    git fetch | Out-Host
+    $script:FetchOutage = $LASTEXITCODE -ne 0
+    return (-not $script:FetchOutage)
+}
+
 function Resolve-Rebase {
     param ([string]$repoPath)
 
@@ -503,7 +520,10 @@ function Invoke-SafePullUtf8 {
         return
     }
 
-    git fetch
+    if (-not (Update-Upstream $repoPath)) {
+        Add-SafePullFailure $repoPath "Fetch failed (git names the reason above), nothing pulled"
+        return
+    }
 
     $upstream = git rev-parse "@{u}"
     $base = git merge-base HEAD "@{u}"
