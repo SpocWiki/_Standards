@@ -577,7 +577,7 @@ Obsidian provides 6 Color Highlighting:
 > [Wikipedia](https://en.wikipedia.org/wiki/Color) 
 
 
-### Semantics 
+## Semantics 
 
 Color is a much stronger signal than Text, so you should use it to guide attention. 
 This is a proposed Semantics to apply through the whole Vault for Consistency. 
